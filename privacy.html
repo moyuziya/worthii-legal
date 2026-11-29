@@ -1,328 +1,265 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="zh-Hans">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Worthii Privacy Policy · 值得么隐私政策</title>
-  <link rel="stylesheet" href="./style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>隐私政策 · Privacy Policy · 值得么 Worthii</title>
+  <meta name="description" content="Worthii / 值得么 隐私政策（v2.0 StoreKit 2 + 购买记录 + CloudKit 私有空间合规更新）。本地优先、零广告、零跨应用追踪。" />
+  <meta property="og:title" content="隐私政策 · Privacy Policy · 值得么 Worthii" />
+  <meta property="og:description" content="Worthii / 值得么 隐私政策（v2.0 StoreKit 2 + 购买记录 + 免费 iCloud 私有同步合规说明）。" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+  <meta property="og:image" content="https://moyuziya.github.io/worthii-legal/assets/app-icon.png" />
+  <link rel="icon" href="./assets/app-icon.png" />
+  <link rel="apple-touch-icon" href="./assets/app-icon.png" />
+  <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <a class="brand" href="./index.html">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-            <rect x="4" y="2.5" width="16" height="3" rx="1.5" fill="currentColor"/>
-            <rect x="4" y="18.5" width="16" height="3" rx="1.5" fill="currentColor"/>
-            <path d="M6.5 5.5C6.5 9.2 10.6 10.8 10.6 12C10.6 13.2 6.5 14.8 6.5 18.5H17.5C17.5 14.8 13.4 13.2 13.4 12C13.4 10.8 17.5 9.2 17.5 5.5H6.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
-            <path d="M9.6 8.2C9.6 7.3 10.4 6.8 11.1 7.2C11.6 7.4 12 7.9 12 7.9C12 7.9 12.4 7.4 12.9 7.2C13.6 6.8 14.4 7.3 14.4 8.2C14.4 9.2 12 10.7 12 10.7C12 10.7 9.6 9.2 9.6 8.2Z" fill="currentColor"/>
-          </svg>
-        </span>
-        <span>Worthii · 值得么</span>
-      </a>
-      <nav class="lang-nav" aria-label="Language">
-        <button class="lang-btn active" data-set-lang="en">English</button>
-        <button class="lang-btn" data-set-lang="zh-Hans">简体中文</button>
-        <button class="lang-btn" data-set-lang="zh-Hant">繁體中文</button>
-        <button class="lang-btn" data-set-lang="ja">日本語</button>
-        <button class="lang-btn" data-set-lang="ko">한국어</button>
-        <button class="lang-btn" data-set-lang="es-MX">Español</button>
-      </nav>
-    </header>
+  <header class="site-header shell">
+    <a href="./index.html" class="brand" aria-label="值得么 Worthii 首页">
+      <img class="icon-light" src="./assets/app-icon.png" alt="" />
+      <img class="icon-dark" src="./assets/app-icon-dark.png" alt="" />
+      <span><strong>值得么 · Worthii</strong><small>Luminous Ceramic · Time Atelier</small></span>
+    </a>
+    <nav aria-label="主要导航">
+      <a href="./index.html">首页<span class="nav-en"> · Home</span></a>
+      <a href="./support.html">支持<span class="nav-en"> · Support</span></a>
+      <a href="./privacy.html" aria-current="page">隐私<span class="nav-en"> · Privacy</span></a>
+    </nav>
+  </header>
 
-    <main data-lang="en" class="active">
-      <section class="hero">
-        <span class="pill">Privacy Policy</span>
-        <h1>Worthii Privacy Policy</h1>
-        <p class="meta">Effective Date: November 28, 2026 · Applies to Worthii (com.moyu.worthit) and Worthii China Edition (com.moyu.worthit.cn)</p>
-      </section>
+  <main>
+    <article class="legal shell">
+      <p class="eyebrow">更新于 2026 年 11 月 29 日 · UPDATED NOVEMBER 29, 2026 · V2.0 STOREKIT 2</p>
+      <h1>隐私政策<span>Privacy Policy · Worthii &amp; 值得么</span></h1>
 
-      <article class="card">
-        <h2>1. Privacy by Design</h2>
-        <p>Worthii is built around local-first mindful spending. We do not use third-party advertising SDKs, data brokers, or cross-app tracking (<code>NSPrivacyTracking = false</code>).</p>
-      </article>
+      <div class="lang-bar" role="tablist" aria-label="Language">
+        <button class="lang-btn active" type="button" data-set-lang="bilingual">中英双语 · ZH/EN</button>
+        <button class="lang-btn" type="button" data-set-lang="zh-Hant">繁體中文</button>
+        <button class="lang-btn" type="button" data-set-lang="ja">日本語</button>
+        <button class="lang-btn" type="button" data-set-lang="ko">한국어</button>
+        <button class="lang-btn" type="button" data-set-lang="es-MX">Español</button>
+      </div>
 
-      <article class="card">
-        <h2>2. Data Stored Locally &amp; in Your Private iCloud</h2>
-        <ul>
-          <li><strong>Spending &amp; Wish Records:</strong> Salary calibration, work hours, selected currency, expenses, income, Cooling Pod wishes, and behavioral insight summaries are stored locally on your device and backed up to your private Apple iCloud (CloudKit Private Database) when signed in.</li>
-          <li><strong>On-Device Behavioral &amp; Emotion Almanac:</strong> Peak impulse time bands, resist rates, optional emotion trigger notes, and Chronicle progress are calculated strictly on-device and never transmitted to external analytics or AI servers.</li>
-          <li><strong>Widgets, Live Activities &amp; Siri Shortcuts:</strong> Where supported on your device, compact non-sensitive summaries (hourly wage rate, active Cooling Pod timer, and reclaimed workdays) stay strictly inside your local iOS device container / App Group to power Home &amp; Lock Screen Widgets, Dynamic Island Live Activities, and offline Siri App Intents, and never leave your iPhone for third-party servers.</li>
-        </ul>
-      </article>
+      <!-- Default Bilingual ZH-Hans + EN -->
+      <div data-lang="bilingual" class="active">
+        <p class="lead">值得么（Worthii）是一款本地优先的理性消费与工时换算应用。我们坚持数据最小化原则：不接入第三方广告或分析 SDK，不出售任何信息，不跨 App 跟踪用户（<code>NSPrivacyTracking = false</code>）。</p>
+        <p class="lead en">Worthii is a local-first mindful spending and work-hour calculator app. We practice strict data minimization: zero third-party ad or analytics SDKs, zero data brokers, and zero cross-app tracking (<code>NSPrivacyTracking = false</code>).</p>
 
-      <article class="card">
-        <h2>3. Edition Differences (Global vs. Mainland China)</h2>
-        <ul>
-          <li><strong>Global Edition (com.moyu.worthit):</strong> Includes optional social features (Worthii Circle, Friends, 1-to-1 Chat, Friendship Promises). Only content you explicitly choose to share or send is stored in Apple CloudKit to deliver those features. Reporting or blocking hides content immediately and records a moderation report for review.</li>
-          <li><strong>Mainland China Edition (com.moyu.worthit.cn):</strong> Operates as a standalone personal cooldown &amp; reflection journal (with personal iCloud sync) and does not upload posts to a public social feed.</li>
-        </ul>
-      </article>
+        <div class="summary-strip" aria-label="隐私核心摘要">
+          <div class="summary-tile">
+            <strong>零广告与零追踪 · Zero Tracking</strong>
+            <span>不含任何第三方广告、画像或跨应用追踪代码。</span>
+          </div>
+          <div class="summary-tile">
+            <strong>本地与私有 iCloud · Local &amp; Private</strong>
+            <span>消费、情绪与手札 100% 端侧计算，存于个人 iCloud 私有空间。</span>
+          </div>
+          <div class="summary-tile">
+            <strong>Apple StoreKit 2 结算 · Purchase History</strong>
+            <span>购买记录仅用于「应用功能」核验与恢复，绝不接触银行卡。</span>
+          </div>
+        </div>
 
-      <article class="card">
-        <h2>4. Photos &amp; Optional Media</h2>
-        <p>Photo Library access is requested only when you tap to attach a photo to a wish journal entry or optional payment QR code. Payment QR images and photos stay on-device unless you explicitly share them.</p>
-      </article>
+        <section>
+          <h2>1. 适用范围与核心隐私原则 <span>Scope &amp; Privacy by Design</span></h2>
+          <p>本隐私政策适用于 <strong>值得么 中国大陆版（<code>com.moyu.worthit.cn</code>）</strong> 与 <strong>Worthii 国际版（<code>com.moyu.worthit</code>）</strong>。您的薪资、账本、冷静期心愿和消费情绪属于高度私密的个人生活记录，因此 Worthii 从架构层即采用「设备本地优先 + Apple 个人 iCloud 私有加密库」方案，不建立开发者自营的中心化用户档案服务器。</p>
+          <p class="en">This Privacy Policy applies to both <strong>Worthii Global Edition (<code>com.moyu.worthit</code>)</strong> and <strong>值得么 Mainland China Edition (<code>com.moyu.worthit.cn</code>)</strong>. Your salary, ledger, cooling wishes, and emotional notes are deeply personal; Worthii runs local-first with optional sync to your own Apple iCloud Private Database, without any developer-run central profiling server.</p>
+        </section>
 
-      <article class="card">
-        <h2>5. In-App Purchases &amp; Subscriptions</h2>
-        <p>All payments (auto-renewing Pro subscriptions, one-time Lifetime Pro unlock, and optional GuangYin packs) are processed exclusively by Apple via StoreKit 2. Worthii never receives or stores your payment card details. Signed StoreKit transaction evidence is verified on-device to unlock your entitlements.</p>
-      </article>
+        <section>
+          <h2>2. 本地数据、个人 iCloud 与系统小组件 <span>On-Device Data, Private iCloud &amp; Widgets</span></h2>
+          <ul>
+            <li><strong>账本与冷静舱记录：</strong> 您的月薪、工时设置、币种、记账流水、结霜冷静舱心愿、工坊陈设、时光信物、成就与《光阴手札》进度均优先保存在设备本地，并在您登录 iCloud 时自动或手动同步至您个人的 <strong>Apple CloudKit 私有数据库（PrivateDB）</strong>（开发者无法读取您的私有库数据）。</li>
+            <li><strong>100% 端侧情绪年鉴与洞察：</strong> 冲动高发时段、克制成功率、可选情绪诱因标签及消费月报均完全在设备本地计算完成，绝不上传至任何外部 AI 或第三方数据分析服务器。</li>
+            <li><strong>桌面/锁屏小组件、灵动岛与 Siri 快捷指令：</strong> 仅将不含敏感身份信息的极简摘要（时薪参考倍率、当前进行中的冷静倒计时、累计守住天数）保留在您本机 iOS 沙盒 / App Group 容器中，用于驱动桌面小组件、灵动岛实时活动与离线 Siri 算工时，绝不会离开您的设备传向第三方服务器。</li>
+          </ul>
+          <p class="en"><strong>Local &amp; Private iCloud:</strong> Salary calibration, work hours, currency, expense/income logs, Cooling Pod wishes, Atelier decor, Time Keepsakes, achievements, and Chronicle progress are stored locally and synced privately via your personal <strong>Apple CloudKit Private Database</strong> (unreadable by the developer). <strong>On-Device Emotion Almanac:</strong> Impulse time bands, resist rates, optional emotion trigger notes, and monthly reports are computed 100% on-device and never sent to external AI or analytics servers. <strong>Widgets, Live Activities &amp; Siri:</strong> Compact non-sensitive summaries (hourly rate, active cooldown timer, reclaimed workdays) stay strictly inside your local iOS App Group container.</p>
+        </section>
 
-      <article class="card">
-        <h2>6. Account Deletion &amp; Data Retention</h2>
-        <p>You can delete your Worthii account at any time inside the app (Profile → Clear / Delete Data). Deleting your account permanently removes your profile, backup records, and social data, leaving only a minimal technical deletion tombstone so older devices do not resurrect deleted data. Auto-renewing Apple subscriptions must still be canceled in iOS Settings → Apple Account → Subscriptions.</p>
-      </article>
+        <section>
+          <h2>3. 国际版与大陆版数据边界 <span>Global vs. Mainland China Edition Boundaries</span></h2>
+          <ul>
+            <li><strong>中国大陆版（<code>com.moyu.worthit.cn</code>）：</strong> 纯净的个人冷静记账与私密感悟手账版本（含免费个人 iCloud 同步），<strong>不上传</strong>任何公开社区动态，也不包含公开社区社交模块。</li>
+            <li><strong>国际版（<code>com.moyu.worthit</code>）：</strong> 包含可选的 Worthii 圈子、好友互动、一对一私聊与「友情券 / 随份子」。仅当您主动点击发布或发送时，相关动态才写入 Apple CloudKit；如您在个人资料中主动填写国家/省/城市信息，仅用于国际版同城圈子筛选（对应 Privacy Manifest 粗略位置声明，不采集实时 GPS 轨迹）。一对一聊天、好友关系、收款资料与友情券受 CloudKit 好友共享权限（CKShare）与参与者访问控制保护。当您举报或拉黑某内容/用户时，系统会在本机立即隐藏内容并记录待审核证据。</li>
+          </ul>
+          <p class="en"><strong>Mainland China Edition (<code>com.moyu.worthit.cn</code>):</strong> Operates strictly as a personal cooldown &amp; private reflection journal with personal iCloud sync and does not upload posts to any public feed. <strong>Global Edition (<code>com.moyu.worthit</code>):</strong> Offers optional Worthii Circle, Friends, 1-on-1 Chat, and Friendship Promises. Only content you explicitly choose to publish or send is stored in Apple CloudKit; optional user-entered country/province/city text is used solely for regional Circle filters (coarse region label only—never background GPS). Private 1-on-1 messages, payment info, and vouchers are protected by CloudKit participant-scoped CKShare access rather than client-side filtering. Blocking or reporting hides content immediately on-device and logs a moderation report.</p>
+        </section>
 
-      <article class="card">
-        <h2>7. Contact</h2>
-        <p>For privacy inquiries or data assistance, please visit our <a href="./support.html">Support Page</a>.</p>
-      </article>
-    </main>
+        <section>
+          <h2>4. Apple 应用内购买、订阅与购买记录 <span>In-App Purchases &amp; Purchase History (StoreKit 2)</span></h2>
+          <p>值得么的核心工时换算、3 个冷静舱位、收支记账、情绪报表、全部 42 项成就、手札第 1–2 章、2 辑治愈黑胶声景、桌面小组件及 Apple iCloud 同步均<strong>免费提供</strong>。如您自愿升级 <strong>Worthii Pro</strong>（月度/年度自动续期订阅或一次性永久买断版 <code>worthit_pro_lifetime</code> / <code>worthit_pro_lifetime_cn</code>）或选购可选光阴包，所有支付均由 Apple 通过 <strong>StoreKit 2</strong> 原生应用内购买完成结算。</p>
+          <p>应用仅接收并校验 Apple 加密签名的交易与权益状态（即 App Store 隐私标签中的<strong>「购买记录 / Purchase History」</strong>，关联至您的账户且<strong>仅用于「应用功能（App Functionality）」</strong>，以发放、校验与换机恢复您的数字权益，绝不用于广告、画像或跨应用追踪）。开发者不会接触、读取或保存您的银行卡号、账单地址或任何财务凭证。订阅与购买条款适用 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Apple 标准最终用户许可协议（Standard EULA）</a>。</p>
+          <p class="en">Core work-hour conversion, 3 Cooling Pods, full reports, Emotion Almanac, all 42 achievements, Chapters 1–2, 2 vinyl soundscapes, Widgets, and iCloud sync are free. Optional <strong>Worthii Pro</strong> (Monthly/Yearly auto-renewable subscriptions or one-time Lifetime Pro <code>worthit_pro_lifetime</code> / <code>worthit_pro_lifetime_cn</code>) and optional GuangYin packs are processed exclusively by Apple via <strong>StoreKit 2</strong>. Worthii verifies Apple-signed transaction records (<strong>Purchase History</strong>, linked to your account solely for <strong>App Functionality</strong> to unlock and restore entitlements—never for ads or tracking) and never accesses or stores your payment card, billing address, or financial credentials. Purchases are governed by the <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Apple Standard EULA</a>.</p>
+        </section>
 
-    <main data-lang="zh-Hans">
-      <section class="hero">
-        <span class="pill">隐私政策</span>
-        <h1>值得么（Worthii）隐私政策</h1>
-        <p class="meta">生效日期：2026年11月28日 · 适用于 值得么（com.moyu.worthit.cn）与 Worthii 国际版（com.moyu.worthit）</p>
-      </section>
+        <section>
+          <h2>5. 相册权限与本机媒体 <span>Optional Photo Library Access</span></h2>
+          <p>仅当您主动点击为心愿手账添加配图，或主动设置本机收款二维码图片时，应用才会向系统请求相册访问权限；应用绝不会在后台静默扫描、读取或上传您的相册内容。</p>
+          <p class="en">Photo Library access is requested only when you explicitly tap to attach an image to a wish journal entry or set an optional local payment QR code. Worthii never scans or uploads your photo library in the background.</p>
+        </section>
 
-      <article class="card">
-        <h2>1. 核心隐私原则</h2>
-        <p>值得么坚持本地优先的理性消费理念。我们不接入任何第三方广告 SDK，不出售数据，不进行跨 App 行为追踪（<code>NSPrivacyTracking = false</code>）。</p>
-      </article>
+        <section>
+          <h2>6. 我们绝不做的事 <span>What We Never Do</span></h2>
+          <ul>
+            <li>不接入任何第三方广告 SDK、第三方统计分析 SDK 或数据经纪商。</li>
+            <li>不进行跨 App 或跨网站用户行为追踪（<code>NSPrivacyTracking = false</code>）。</li>
+            <li>不经由第三方支付渠道收款，不收集、读取或保存您的银行卡与财务账户信息。</li>
+            <li>不请求通讯录、麦克风或后台持续定位，不出售或出租任何用户数据。</li>
+            <li>No third-party ad or analytics SDKs, no cross-app tracking, no third-party payment gateways or bank-card collection, no contacts/microphone/background location tracking, and no sale of personal data.</li>
+          </ul>
+        </section>
 
-      <article class="card">
-        <h2>2. 本地与个人 iCloud 数据</h2>
-        <ul>
-          <li><strong>账本与心愿冷静期记录：</strong> 您的月薪、工时、币种、记账流水、冷静舱心愿与消费模式洞察均优先保存在设备本地，并通过您个人的 Apple iCloud（CloudKit 私有数据库）免费同步备份。</li>
-          <li><strong>本机冲动与情绪年鉴：</strong> 冷静成功率、高发冲动时段、可选情绪标签、光阴手札与时光信物均 100% 在设备本地计算，绝不上传至第三方分析或 AI 服务器。</li>
-          <li><strong>小组件、灵动岛与 Siri 快捷指令：</strong> 仅将不含敏感隐私的轻量摘要（时薪倍率、进行中冷静倒计时与累计守住天数）保留在本机沙盒/应用组容器内，用于支持桌面/锁屏小组件、灵动岛实时活动与离线 Siri 算工时，绝不传往第三方服务器。</li>
-        </ul>
-      </article>
+        <section>
+          <h2>7. 账号注销、防复活标记与数据保留 <span>Account Deletion, Tombstones &amp; Retention</span></h2>
+          <p>您可随时在应用内进入 <strong>「我的 → 清空 / 注销数据」</strong> 永久删除您的本地记录、个人资料、iCloud 私有备份及您发布的社交内容。删除完成后，系统仅在技术层保留极简的不可逆删除标记（Tombstone），用于防止您其他长期未联网的旧设备重新将已删数据同步复活。如您此前开通了自动续期 Pro 订阅，注销应用数据不会自动取消 Apple 账单扣费，请另前往 <strong>iOS 设置 → Apple 账户 → 订阅</strong> 中手动取消续期。</p>
+          <p class="en">You can permanently erase your profile, local records, private iCloud backups, and social posts anytime inside Worthii via <strong>Profile → Clear / Delete Data</strong>. Only a minimal technical deletion tombstone is retained so older offline devices cannot resurrect deleted data. Deleting app data does not automatically cancel an Apple auto-renewing subscription; manage or cancel active subscriptions in <strong>iOS Settings → Apple Account → Subscriptions</strong>.</p>
+        </section>
 
-      <article class="card">
-        <h2>3. 大陆版与国际版差异</h2>
-        <ul>
-          <li><strong>中国大陆版（com.moyu.worthit.cn）：</strong> 为纯净的个人冷静记账与私密感悟手账版本（含个人 iCloud 同步），不含公开社区动态上传。</li>
-          <li><strong>国际版（com.moyu.worthit）：</strong> 提供可选的 Worthii 圈子、好友与一对一消息。仅当您主动发布或发送时，相关内容才会存入 CloudKit 以提供对应功能。</li>
-        </ul>
-      </article>
+        <section>
+          <h2>8. 儿童隐私、政策更新与联系我们 <span>Children, Updates &amp; Contact</span></h2>
+          <p>本应用不以收集儿童个人信息为目的。如隐私政策发生重大变更，我们将在本页顶部更新生效日期，并在必要时于应用内向您提示。</p>
+          <p class="en">Worthii is not designed to collect personal data from children. Any material updates will revise the effective date above and be highlighted inside the app when appropriate.</p>
+          <div class="contact-card">
+            <p class="eyebrow">PRIVACY CONTACT · 隐私事务联系</p>
+            <p><strong>开发者 / Developer：</strong>Worthii Studio（曾泽竞 / Zejing Ceng）</p>
+            <p><strong>电子邮箱 / Email：</strong><a href="mailto:moyuziya@163.com?subject=Worthii%20Privacy%20Inquiry">moyuziya@163.com</a></p>
+            <p><strong>应用内与网页入口 / Channels：</strong> 国际版用户可在「圈子」页右上角好友入口联系 <strong>Worthii 官方小助手（Worthii Official）</strong>；中国大陆版及通用隐私事务请发送邮件或前往 <a href="https://github.com/moyuziya/worthii-legal/issues" target="_blank" rel="noopener noreferrer">Worthii Support Desk</a>。</p>
+          </div>
+        </section>
 
-      <article class="card">
-        <h2>4. 相册权限说明</h2>
-        <p>仅当您主动为心愿手账添加配图或设置本机收款图片时才会请求相册访问权限，应用不会在后台读取您的相册。</p>
-      </article>
+        <a class="text-link" href="./support.html">前往使用支持与常见问题 · Go to Support →</a>
+      </div>
 
-      <article class="card">
-        <h2>5. 应用内购买与订阅</h2>
-        <p>所有付费项目（自动续期 Pro 会员、一次性买断永久 Pro 及可选光阴包）均由 Apple 通过 StoreKit 2 统一结算。我们不收集也不保存您的银行卡或支付账号信息，仅在本地校验 Apple 签名的交易凭证以发放权益。</p>
-      </article>
+      <!-- Traditional Chinese -->
+      <div data-lang="zh-Hant">
+        <p class="lead">Worthii（值得么）採本機優先與資料最小化設計，不含任何第三方廣告或跨 App 追蹤 SDK（<code>NSPrivacyTracking = false</code>）。</p>
+        <section>
+          <h2>1. 本機與個人 iCloud 私有儲存</h2>
+          <p>您的薪資校準、記帳流水、結霜冷靜艙、工坊陳設、時光信物與情緒年鑑皆優先保存在裝置本機，並透過個人 <strong>Apple CloudKit 私有資料庫</strong> 免費同步。情緒年鑑與月報 100% 於裝置本機計算，絕不上傳至第三方 AI 或分析伺服器。桌面小工具、動態島與 Siri 捷徑僅於本機 App Group 容器保留極簡非敏感摘要。</p>
+        </section>
+        <section>
+          <h2>2. 國際版與大陸版資料邊界</h2>
+          <p><strong>國際版（<code>com.moyu.worthit</code>）</strong> 提供可選的 Worthii 圈子、好友、一對一私訊與友情券，僅於您主動發佈或傳送時儲存至 CloudKit，並以參與者權限（CKShare）保護私密對話與收款資訊。<strong>中國大陸版（<code>com.moyu.worthit.cn</code>）</strong> 僅為個人冷靜記帳與私密感悟手帳，不上傳任何公開社區貼文。</p>
+        </section>
+        <section>
+          <h2>3. Apple StoreKit 2 應用內購買與購買記錄</h2>
+          <p>所有 Pro 自動續訂（月訂／年訂）、買斷制永久 Pro（<code>worthit_pro_lifetime</code>）與可選光陰包皆由 Apple 透過 StoreKit 2 處理。應用僅驗證 Apple 簽名的<strong>購買記錄（Purchase History）</strong>並僅用於「應用功能」以解鎖與恢復權益，絕不接觸或保存您的付款卡片資訊。適用 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Apple 標準 EULA</a>。</p>
+        </section>
+        <section>
+          <h2>4. 相簿權限與帳號永久刪除</h2>
+          <p>相簿權限僅於您主動添加心願配圖或本機收款圖片時請求。您隨時可在 App 內「我的 → 清空/刪除資料」永久刪除個人資料與雲端備份（僅保留極簡防復活刪除標記 Tombstone）。自動續訂請另於 iOS「設定 → Apple 帳戶 → 訂閱項目」取消。</p>
+        </section>
+        <section>
+          <h2>5. 聯絡我們</h2>
+          <p>如有隱私諮詢，請寫信至 <a href="mailto:moyuziya@163.com?subject=Worthii%20Privacy">moyuziya@163.com</a>，或透過 App 內「Worthii 官方小幫手」及 <a href="./support.html">使用支援頁面</a> 聯繫我們。</p>
+        </section>
+      </div>
 
-      <article class="card">
-        <h2>6. 账号注销与数据删除</h2>
-        <p>您可随时在应用内「我的 → 清空/注销数据」永久删除您的个人资料与云端备份。系统仅保留极简的防复活删除标记（Tombstone），防止旧设备重新覆盖已删除数据。若您开通了自动续期订阅，请同时在 iOS「设置 → Apple 账户 → 订阅」中取消续费。</p>
-      </article>
+      <!-- Japanese -->
+      <div data-lang="ja">
+        <p class="lead">Worthii はローカル優先・データ最小化で設計されており、第三者広告 SDK、データブローカー、アプリ横断トラッキングを一切使用しません（<code>NSPrivacyTracking = false</code>）。</p>
+        <section>
+          <h2>1. 端末内および個人 iCloud でのデータ保管</h2>
+          <p>給料設定、収支ログ、冷却ポッド、アトリエ装飾、タイムキープセイク、感情年鑑は端末内およびお客様個人の <strong>Apple CloudKit プライベートデータベース</strong> に保存されます。感情年鑑・レポートは 100% 端末内で完結し、外部 AI や分析サーバーへ送信されません。ウィジェット・ライブアクティビティ・Siri ショートカット用の軽量サマリーも端末内 App Group にのみ保持されます。</p>
+        </section>
+        <section>
+          <h2>2. グローバル版と中国本土版の機能差</h2>
+          <p><strong>グローバル版（<code>com.moyu.worthit</code>）</strong> は任意の Worthii サークル、フレンド、1対1チャット、友情チケットを含み、明示的に共有した内容のみ CloudKit に保存されます（1対1チャットや友情チケットは参加者限定 CKShare で保護）。<strong>中国本土版（<code>com.moyu.worthit.cn</code>）</strong> は公開フィードのない純粋な個人用ジャーナルです。</p>
+        </section>
+        <section>
+          <h2>3. Apple StoreKit 2 課金および購入履歴</h2>
+          <p>Pro サブスクリプション（月額／年額）、買い切り永久 Pro（<code>worthit_pro_lifetime</code>）、光陰パックはすべて Apple StoreKit 2 で処理されます。アプリが参照する<strong>購入履歴（Purchase History）</strong>は権利の認証と復元という「App の機能」のみに使用され、広告・トラッキングには一切使用しません。カード情報は取得・保存しません。<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Apple 標準 EULA</a> が適用されます。</p>
+        </section>
+        <section>
+          <h2>4. 写真ライブラリおよびアカウント削除</h2>
+          <p>写真アクセスはウィッシュ画像や任意 QR を追加する操作時のみ要求します。アプリ内「プロフィール → データを消去／削除」からいつでも永久削除できます（古い端末からの復活防止マーカーのみ保持）。自動更新の解約は iOS「設定 → Apple Account → サブスクリプション」で行ってください。</p>
+        </section>
+        <section>
+          <h2>5. お問い合わせ</h2>
+          <p>プライバシーに関するご質問は <a href="mailto:moyuziya@163.com?subject=Worthii%20Privacy">moyuziya@163.com</a> または <a href="./support.html">サポートページ</a> よりご連絡ください。</p>
+        </section>
+      </div>
 
-      <article class="card">
-        <h2>7. 联系与支持</h2>
-        <p>如需隐私咨询或账号协助，请访问 <a href="./support.html">使用支持页面</a>。</p>
-      </article>
-    </main>
+      <!-- Korean -->
+      <div data-lang="ko">
+        <p class="lead">Worthii는 로컬 우선·데이터 최소화 원칙으로 설계되었으며 제3자 광고 SDK, 데이터 브로커 및 교차 앱 추적을 사용하지 않습니다(<code>NSPrivacyTracking = false</code>).</p>
+        <section>
+          <h2>1. 기기 및 개인 iCloud 비공개 저장</h2>
+          <p>급여 설정, 가계부 기록, 냉각 포드, 아틀리에 소품, 타임 킵세이크 및 감정 연감은 기기 내부와 개인 <strong>Apple CloudKit 비공개 데이터베이스</strong>에 저장됩니다. 감정 연감과 리포트는 100% 온디바이스로 계산되며 외부 AI·분석 서버로 전송되지 않습니다. 위젯·실시간 현황·Siri 단축어 요약 또한 로컬 iOS App Group에만 보관됩니다.</p>
+        </section>
+        <section>
+          <h2>2. 글로벌 버전과 중국 본토 버전 경계</h2>
+          <p><strong>글로벌 버전(<code>com.moyu.worthit</code>)</strong>은 선택형 Worthii 서클, 친구, 1:1 채팅 및 우정 티켓을 제공하며 사용자가 직접 공유한 항목만 CloudKit에 저장됩니다(1:1 채팅·티켓은 참여자 전용 CKShare 보호). <strong>중국 본토 버전(<code>com.moyu.worthit.cn</code>)</strong>은 공개 피드 업로드가 없는 개인 전용 저널입니다.</p>
+        </section>
+        <section>
+          <h2>3. Apple StoreKit 2 인앱 구입 및 구입 내역</h2>
+          <p>월간·연간 Pro 구독, 평생 소장 Pro(<code>worthit_pro_lifetime</code>), 광음 팩은 모두 Apple StoreKit 2로 처리됩니다. <strong>구입 내역(Purchase History)</strong>은 오직 권한 인증 및 복원(앱 기능) 목적으로만 사용되며 광고·추적에 쓰이지 않습니다. 결제 카드 정보는 절대 수집·저장하지 않으며 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Apple 표준 EULA</a>가 적용됩니다.</p>
+        </section>
+        <section>
+          <h2>4. 사진 접근 권한 및 계정 영구 삭제</h2>
+          <p>사진 보관함 권한은 위시 사진이나 선택형 QR 이미지를 직접 첨부할 때만 요청합니다. 앱 내 「프로필 → 데이터 초기화/삭제」에서 언제든 영구 삭제할 수 있으며(구 기기 부활 방지 최소 표시만 유지), 자동 갱신 구독은 iOS 「설정 → Apple 계정 → 구독」에서 해지해야 합니다.</p>
+        </section>
+        <section>
+          <h2>5. 문의하기</h2>
+          <p>개인정보 관련 문의는 <a href="mailto:moyuziya@163.com?subject=Worthii%20Privacy">moyuziya@163.com</a> 또는 <a href="./support.html">지원 페이지</a>로 연락해 주세요.</p>
+        </section>
+      </div>
 
-    <main data-lang="zh-Hant">
-      <section class="hero">
-        <span class="pill">隱私權政策</span>
-        <h1>Worthii 隱私權政策</h1>
-        <p class="meta">生效日期：2026年11月28日 · 適用於 Worthii（com.moyu.worthit）與大陸版（com.moyu.worthit.cn）</p>
-      </section>
-      <article class="card">
-        <h2>1. 本機優先與零廣告追蹤</h2>
-        <p>Worthii 採本機優先設計，不含第三方廣告追蹤 SDK、資料仲介商或跨 App 追蹤（<code>NSPrivacyTracking = false</code>）。</p>
-      </article>
-      <article class="card">
-        <h2>2. 本機與個人 iCloud 儲存</h2>
-        <ul>
-          <li><strong>帳本與冷靜期紀錄：</strong> 您的薪資設定、記帳流水、冷靜艙心願與衝動洞察教練數據皆優先儲存在裝置本機，並透過個人 Apple iCloud（CloudKit 私有資料庫）免費同步。</li>
-          <li><strong>本機情緒年鑑與光陰手札：</strong> 衝動高發時段、可選情緒標籤、光陰手札進度與防禦率 100% 於裝置本機計算，絕不上傳至第三方分析或 AI 伺服器。</li>
-          <li><strong>桌面小工具、動態島與 Siri 捷徑：</strong> 僅將不含敏感隱私的輕量摘要（時薪倍率、冷靜倒數與累計守住天數）保留在本機 iOS 容器與 App Group 內，絕不傳往第三方伺服器。</li>
-        </ul>
-      </article>
-      <article class="card">
-        <h2>3. 國際版與大陸版邊界</h2>
-        <ul>
-          <li><strong>國際版（com.moyu.worthit）：</strong> 提供可選的 Worthii 圈子、好友、一對一私訊與友情券，僅於您主動發佈或傳送時儲存至 CloudKit；檢舉或封鎖會立即隱藏內容並留存審核記錄。</li>
-          <li><strong>大陸版（com.moyu.worthit.cn）：</strong> 為純粹的個人冷靜記帳與私密感悟手帳（含個人 iCloud 同步），不上傳任何公開社區貼文。</li>
-        </ul>
-      </article>
-      <article class="card">
-        <h2>4. 相簿權限與選用媒體</h2>
-        <p>僅於您主動為心願手帳添加圖片或設定本機收款圖片時才會請求相簿權限，除非您明確分享，圖片皆僅保留在裝置本機。</p>
-      </article>
-      <article class="card">
-        <h2>5. 應用內購買與訂閱</h2>
-        <p>所有 Pro 自動續訂、買斷制永久 Pro 與光陰包皆由 Apple 透過 StoreKit 2 統一處理，我們不接觸亦不儲存您的付款卡片資訊。</p>
-      </article>
-      <article class="card">
-        <h2>6. 帳號註銷與資料留存</h2>
-        <p>您隨時可在 App 內「我的 → 清空/刪除資料」永久刪除個人資料與雲端備份，僅保留極簡防復活刪除標記（Tombstone）。自動續訂請另於 iOS「設定 → Apple 帳戶 → 訂閱項目」取消。</p>
-      </article>
-      <article class="card">
-        <h2>7. 聯絡與支援</h2>
-        <p>如需隱私諮詢或協助，請前往 <a href="./support.html">使用支援頁面</a>。</p>
-      </article>
-    </main>
+      <!-- Spanish (es-MX) -->
+      <div data-lang="es-MX">
+        <p class="lead">Worthii está diseñado bajo el principio de privacidad local. No incluimos SDKs publicitarios de terceros, intermediarios de datos ni rastreo entre apps (<code>NSPrivacyTracking = false</code>).</p>
+        <section>
+          <h2>1. Almacenamiento local y iCloud privado</h2>
+          <p>Tu salario, registros de gastos e ingresos, cápsulas de enfriamiento, objetos del Atelier y el Almanaque Emocional se guardan localmente y se sincronizan en tu <strong>Apple CloudKit Private Database</strong> personal. El análisis emocional ocurre 100% en tu iPhone y nunca se envía a servidores externos de analítica o IA. Los resúmenes para Widgets, Actividades en Vivo y Siri permanecen en tu contenedor local App Group.</p>
+        </section>
+        <section>
+          <h2>2. Ediciones Global y China continental</h2>
+          <p><strong>Edición Global (<code>com.moyu.worthit</code>):</strong> ofrece funciones sociales opcionales (Worthii Circle, Amigos, Chat 1-a-1 y Promesas de amistad) protegidas con CKShare privado entre participantes. <strong>Edición China continental (<code>com.moyu.worthit.cn</code>):</strong> opera como diario personal sin publicaciones públicas.</p>
+        </section>
+        <section>
+          <h2>3. Compras en la app y Historial de compras (StoreKit 2)</h2>
+          <p>Las suscripciones Pro (Mensual/Anual), el pase Vitalicio único (<code>worthit_pro_lifetime</code>) y los paquetes de GuangYin son procesados exclusivamente por Apple mediante StoreKit 2. El <strong>Historial de compras (Purchase History)</strong> se utiliza únicamente para la <strong>funcionalidad de la app</strong> (desbloquear y restaurar compras), nunca para publicidad ni rastreo. Nunca accedemos ni guardamos datos bancarios. Aplica el <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Apple Standard EULA</a>.</p>
+        </section>
+        <section>
+          <h2>4. Fotos y eliminación permanente</h2>
+          <p>El acceso a Fotos solo se solicita cuando adjuntas una imagen a un deseo o un QR opcional. Puedes borrar tu cuenta y respaldos permanentemente en <strong>Perfil → Borrar / Eliminar datos</strong> (conservando solo una marca técnica mínima). Las suscripciones activas se cancelan en Configuración de iOS → Cuenta de Apple → Suscripciones.</p>
+        </section>
+        <section>
+          <h2>5. Contacto</h2>
+          <p>Escríbenos a <a href="mailto:moyuziya@163.com?subject=Worthii%20Privacy">moyuziya@163.com</a> o visita nuestra <a href="./support.html">Página de soporte</a>.</p>
+        </section>
+      </div>
+    </article>
+  </main>
 
-    <main data-lang="ja">
-      <section class="hero">
-        <span class="pill">プライバシーポリシー</span>
-        <h1>Worthii プライバシーポリシー</h1>
-        <p class="meta">発効日：2026年11月28日 · 対象：Worthii（com.moyu.worthit / com.moyu.worthit.cn）</p>
-      </section>
-      <article class="card">
-        <h2>1. ローカル優先・広告トラッキングなし</h2>
-        <p>Worthii はローカル優先で設計されており、第三者広告トラッキング SDK、データブローカー、アプリ横断トラッキングを使用しません（<code>NSPrivacyTracking = false</code>）。</p>
-      </article>
-      <article class="card">
-        <h2>2. 端末内および個人 iCloud でのデータ保管</h2>
-        <ul>
-          <li><strong>収支・冷却ポッド記録：</strong> 給料設定、家計簿、冷却ポッドのウィッシュ、衝動傾向コーチの分析は端末内およびお客様個人の Apple iCloud プライベート領域に保存されます。</li>
-          <li><strong>端末内感情年鑑＆クロニクル：</strong> 衝動時間帯、任意の感情タグ、光陰クロニクルの進捗や見送り率は 100% 端末内で完結し、外部の分析・AI サーバーには送信されません。</li>
-          <li><strong>ウィジェット・ライブアクティビティ・Siri：</strong> 時給換算レートや冷却タイマーなどの軽量サマリーは iOS の端末内コンテナ／App Group のみに留まり、外部サーバーへ送信されません。</li>
-        </ul>
-      </article>
-      <article class="card">
-        <h2>3. グローバル版と中国本土版の機能差</h2>
-        <ul>
-          <li><strong>グローバル版（com.moyu.worthit）：</strong> 任意の Worthii サークル、フレンド、1対1チャット、友情チケットを含み、ご自身が明示的に共有・送信した内容のみ CloudKit に保存されます。通報・ブロック時は即座に非表示となります。</li>
-          <li><strong>中国本土版（com.moyu.worthit.cn）：</strong> 個人用 iCloud 同期付きの完全な個人用ジャーナルとして動作し、公開フィードへの投稿はありません。</li>
-        </ul>
-      </article>
-      <article class="card">
-        <h2>4. 写真ライブラリへのアクセス</h2>
-        <p>写真ライブラリへのアクセスは、ウィッシュ記録に写真を添付したり任意のQR画像を設定する際に操作された場合のみ要求され、バックグラウンドで読み取ることはありません。</p>
-      </article>
-      <article class="card">
-        <h2>5. アプリ内課金とサブスクリプション</h2>
-        <p>すべての課金（月額・年額 Pro、買い切り永久 Pro、光陰パック）は Apple StoreKit 2 を通じて処理され、決済カード情報は当方に送信・保存されません。</p>
-      </article>
-      <article class="card">
-        <h2>6. アカウント削除とデータ保持</h2>
-        <p>アプリ内「プロフィール → データを消去／削除」からいつでもアカウントとクラウドバックアップを永久削除できます（古い端末からの復活を防ぐ最小限の削除マーカーのみ保持）。自動更新サブスクリプションの解約は iOS「設定 → Apple Account → サブスクリプション」から行ってください。</p>
-      </article>
-      <article class="card">
-        <h2>7. お問い合わせ</h2>
-        <p>プライバシーに関するご質問は <a href="./support.html">サポートページ</a> よりご連絡ください。</p>
-      </article>
-    </main>
-
-    <main data-lang="ko">
-      <section class="hero">
-        <span class="pill">개인정보 처리방침</span>
-        <h1>Worthii 개인정보 처리방침</h1>
-        <p class="meta">시행일: 2026년 11월 28일 · 적용 대상: Worthii (com.moyu.worthit / com.moyu.worthit.cn)</p>
-      </section>
-      <article class="card">
-        <h2>1. 로컬 우선 설계 및 광고 추적 없음</h2>
-        <p>Worthii는 로컬 우선 원칙으로 설계되었으며 제3자 광고 추적 SDK, 데이터 브로커 및 교차 앱 추적을 사용하지 않습니다(<code>NSPrivacyTracking = false</code>).</p>
-      </article>
-      <article class="card">
-        <h2>2. 기기 및 개인 iCloud 데이터 저장</h2>
-        <ul>
-          <li><strong>소비 및 냉각 포드 기록:</strong> 급여 설정, 가계부 내역, 냉각 포드 위시 및 소비 습관 코치 데이터는 기기 및 개인 Apple iCloud 비공개 영역에 저장됩니다.</li>
-          <li><strong>온디바이스 감정 연감 &amp; 연대기:</strong> 충동 시간대, 선택형 감정 태그, 시간의 연대기 진행도 및 방어율 분석은 100% 기기 내부에서만 계산되며 외부 분석·AI 서버로 전송되지 않습니다.</li>
-          <li><strong>위젯·실시간 현황·Siri 단축어:</strong> 시급 환산 비율, 냉각 타이머, 되찾은 근무일 요약은 기기 내 로컬 iOS 컨테이너/App Group에만 보관되며 제3자 서버로 유출되지 않습니다.</li>
-        </ul>
-      </article>
-      <article class="card">
-        <h2>3. 글로벌 버전과 중국 본토 버전의 차이</h2>
-        <ul>
-          <li><strong>글로벌 버전(com.moyu.worthit):</strong> 선택형 Worthii 서클, 친구, 1:1 채팅 및 우정 티켓을 포함하며 사용자가 직접 공유·전송한 항목만 CloudKit에 저장됩니다. 신고 또는 차단 시 즉시 숨김 처리됩니다.</li>
-          <li><strong>중국 본토 버전(com.moyu.worthit.cn):</strong> 개인 iCloud 동기화가 포함된 순수 개인용 냉각 저널로 동작하며 공개 피드 업로드 기능이 없습니다.</li>
-        </ul>
-      </article>
-      <article class="card">
-        <h2>4. 사진 보관함 접근 권한</h2>
-        <p>사진 보관함 권한은 위시 기록에 사진을 첨부하거나 선택형 QR 이미지를 등록할 때만 요청되며, 명시적으로 공유하지 않는 한 기기 내부에만 보관됩니다.</p>
-      </article>
-      <article class="card">
-        <h2>5. 인앱 구입 및 구독</h2>
-        <p>모든 결제(월간·연간 Pro 구독, 평생 소장 Pro 일회성 구매, 광음 팩)는 Apple StoreKit 2로 처리되며 결제 카드 정보는 앱에 수집·저장되지 않습니다.</p>
-      </article>
-      <article class="card">
-        <h2>6. 계정 영구 삭제 및 데이터 보관</h2>
-        <p>앱 내 「프로필 → 데이터 초기화/삭제」에서 언제든 계정과 클라우드 백업을 영구 삭제할 수 있습니다(이전 기기의 데이터 부활을 막기 위한 최소 삭제 표시만 유지). 자동 갱신 구독 해지는 iOS 「설정 → Apple 계정 → 구독」에서 직접 관리해야 합니다.</p>
-      </article>
-      <article class="card">
-        <h2>7. 문의 및 지원</h2>
-        <p>개인정보 관련 문의는 <a href="./support.html">지원 페이지</a>를 방문해 주세요.</p>
-      </article>
-    </main>
-
-    <main data-lang="es-MX">
-      <section class="hero">
-        <span class="pill">Política de privacidad</span>
-        <h1>Política de privacidad de Worthii</h1>
-        <p class="meta">Vigente desde: 28 de noviembre de 2026 · Aplica a Worthii (com.moyu.worthit / com.moyu.worthit.cn)</p>
-      </section>
-      <article class="card">
-        <h2>1. Privacidad desde el diseño</h2>
-        <p>Worthii prioriza tus datos locales. No utilizamos SDKs publicitarios de terceros, intermediarios de datos ni rastreo entre apps (<code>NSPrivacyTracking = false</code>).</p>
-      </article>
-      <article class="card">
-        <h2>2. Almacenamiento local y iCloud privado</h2>
-        <ul>
-          <li><strong>Registros de gastos y deseos:</strong> Tu salario, horarios, registros de gastos e ingresos, deseos en enfriamiento y resúmenes de hábitos se almacenan localmente y se respaldan en tu espacio privado de Apple iCloud (CloudKit Private Database).</li>
-          <li><strong>Almanaque emocional y Crónica en el dispositivo:</strong> Los horarios pico de impulso, notas emocionales opcionales y tu progreso de la Crónica se calculan 100% en tu dispositivo y nunca se envían a servidores externos de analítica o IA.</li>
-          <li><strong>Widgets, Actividades en Vivo y Atajos de Siri:</strong> Los resúmenes compactos sin datos sensibles (tarifa por hora, temporizador activo y días recuperados) permanecen estrictamente dentro de tu contenedor local / App Group de iOS.</li>
-        </ul>
-      </article>
-      <article class="card">
-        <h2>3. Diferencias entre ediciones (Global y China continental)</h2>
-        <ul>
-          <li><strong>Edición Global (com.moyu.worthit):</strong> Incluye funciones sociales opcionales (Worthii Circle, Amigos, Chat 1-a-1 y Promesas de amistad). Solo el contenido que elijas compartir o enviar explícitamente se guarda en Apple CloudKit; reportar o bloquear oculta el contenido de inmediato.</li>
-          <li><strong>Edición China continental (com.moyu.worthit.cn):</strong> Funciona como un diario personal independiente de enfriamiento y reflexión (con respaldo privado en iCloud) sin publicaciones públicas.</li>
-        </ul>
-      </article>
-      <article class="card">
-        <h2>4. Fotos y contenido multimedia opcional</h2>
-        <p>El acceso a la fototeca se solicita únicamente cuando eliges adjuntar una foto a un deseo o una imagen QR opcional, permaneciendo en tu dispositivo salvo que decidas compartirla.</p>
-      </article>
-      <article class="card">
-        <h2>5. Compras dentro de la app y suscripciones</h2>
-        <p>Todas las suscripciones Pro, la compra única Vitalicia y los paquetes de GuangYin son procesados exclusivamente por Apple mediante StoreKit 2. Worthii nunca recibe ni almacena los datos de tu tarjeta.</p>
-      </article>
-      <article class="card">
-        <h2>6. Eliminación de cuenta y retención</h2>
-        <p>Puedes eliminar tu cuenta permanentemente en cualquier momento desde la app (Perfil → Borrar / Eliminar datos), conservando solo una marca técnica mínima para evitar que dispositivos antiguos restauren datos borrados. Las suscripciones activas se cancelan en Configuración de iOS → Cuenta de Apple → Suscripciones.</p>
-      </article>
-      <article class="card">
-        <h2>7. Contacto y soporte</h2>
-        <p>Para consultas sobre privacidad o asistencia de datos, visita nuestra <a href="./support.html">Página de soporte</a>.</p>
-      </article>
-    </main>
-
-    <footer>
-      <span>© 2026 Worthii</span>
-      <span><a href="./index.html">Home</a> · <a href="./support.html">Support</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Apple EULA</a></span>
-    </footer>
-  </div>
+  <footer class="footer shell">
+    <span>© 2026 Worthii · 值得么</span>
+    <nav aria-label="页脚导航">
+      <a href="./index.html">首页 · Home</a>
+      <a href="./support.html">使用支持 · Support</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Apple Standard EULA</a>
+      <a href="mailto:moyuziya@163.com?subject=Worthii%20Privacy">联系 · Contact</a>
+    </nav>
+  </footer>
 
   <script>
     (function () {
-      const buttons = document.querySelectorAll('[data-set-lang]');
-      const sections = document.querySelectorAll('[data-lang]');
+      var buttons = document.querySelectorAll("[data-set-lang]");
+      var sections = document.querySelectorAll("[data-lang]");
       function activate(lang) {
-        buttons.forEach(b => b.classList.toggle('active', b.dataset.setLang === lang));
-        sections.forEach(s => s.classList.toggle('active', s.dataset.lang === lang));
+        buttons.forEach(function (b) { b.classList.toggle("active", b.getAttribute("data-set-lang") === lang); });
+        sections.forEach(function (s) { s.classList.toggle("active", s.getAttribute("data-lang") === lang); });
       }
-      buttons.forEach(b => b.addEventListener('click', () => activate(b.dataset.setLang)));
-      const nav = (navigator.language || 'en').toLowerCase();
-      if (nav.startsWith('zh-tw') || nav.startsWith('zh-hk') || nav.startsWith('zh-hant')) activate('zh-Hant');
-      else if (nav.startsWith('zh')) activate('zh-Hans');
-      else if (nav.startsWith('ja')) activate('ja');
-      else if (nav.startsWith('ko')) activate('ko');
-      else if (nav.startsWith('es')) activate('es-MX');
+      buttons.forEach(function (b) {
+        b.addEventListener("click", function () { activate(b.getAttribute("data-set-lang")); });
+      });
+      var nav = (navigator.language || "zh").toLowerCase();
+      if (nav.startsWith("zh-tw") || nav.startsWith("zh-hk") || nav.startsWith("zh-hant")) activate("zh-Hant");
+      else if (nav.startsWith("ja")) activate("ja");
+      else if (nav.startsWith("ko")) activate("ko");
+      else if (nav.startsWith("es")) activate("es-MX");
+      else activate("bilingual");
     })();
   </script>
 </body>
