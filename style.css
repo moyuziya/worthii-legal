@@ -610,6 +610,14 @@ html[lang="ko"] .hero h1 {
   line-height: 1.24;
 }
 
+html[lang="ko"] h1,
+html[lang="ko"] h2,
+html[lang="ko"] h3,
+html[lang="ko"] p {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
 .hero h1 em {
   font-style: normal;
   white-space: nowrap;
