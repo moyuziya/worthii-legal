@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-root="." data-page="404">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>页面走失了 · 值得么 Worthii</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="./assets/app-icon.png" />
+  <link rel="apple-touch-icon" href="./assets/app-icon.png" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="site-header-wrap">
+    <header class="site-header shell">
+      <div class="header-left">
+        <a href="./" class="brand" aria-label="值得么 Worthii 首页">
+          <img class="icon-light" src="./assets/app-icon.png" alt="" width="40" height="40" />
+          <img class="icon-dark" src="./assets/app-icon-dark.png" alt="" width="40" height="40" />
+          <span class="brand-text">
+            <strong data-i18n="brandName">值得么 · Worthii</strong>
+            <small data-i18n="brandSub">Kyoto Ceramic · Time Atelier</small>
+          </span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary Navigation">
+          <a href="./" data-i18n="nav.home">首页</a>
+          <a href="./support/" data-i18n="nav.support">支持</a>
+          <a href="./privacy/" data-i18n="nav.privacy">隐私</a>
+        </nav>
+      </div>
+
+      <div class="header-controls">
+        <div class="lang-switcher" role="group" aria-label="Language Switcher">
+          <button class="lang-pill active" type="button" data-set-lang="zh-Hans" aria-pressed="true">简</button>
+          <button class="lang-pill" type="button" data-set-lang="en" aria-pressed="false">EN</button>
+          <button class="lang-pill" type="button" data-set-lang="ko" aria-pressed="false">한</button>
+          <button class="lang-pill" type="button" data-set-lang="ja" aria-pressed="false">日</button>
+          <button class="lang-pill" type="button" data-set-lang="zh-Hant" aria-pressed="false">繁</button>
+        </div>
+
+        <div class="audio-widget">
+          <button id="audio-toggle-btn" class="audio-pill" type="button" aria-pressed="false" aria-label="Toggle Atelier Vinyl Audio">
+            <span class="vinyl-disc-mini" aria-hidden="true">
+              <img id="vinyl-mini-art" src="./assets/vinyl/dawn.webp" alt="" width="15" height="15" />
+            </span>
+            <span class="audio-status-dot" aria-hidden="true"></span>
+            <span id="audio-label" class="audio-label-text">声景 · 静音</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-subbar">
+        <nav class="mobile-nav-inline" aria-label="Mobile Navigation">
+          <a href="./" data-i18n="nav.home">首页</a>
+          <a href="./support/" data-i18n="nav.support">支持</a>
+          <a href="./privacy/" data-i18n="nav.privacy">隐私</a>
+        </nav>
+        <div class="lang-switcher" role="group" aria-label="Mobile Language Switcher">
+          <button class="lang-pill active" type="button" data-set-lang="zh-Hans" aria-pressed="true">简</button>
+          <button class="lang-pill" type="button" data-set-lang="en" aria-pressed="false">EN</button>
+          <button class="lang-pill" type="button" data-set-lang="ko" aria-pressed="false">한</button>
+          <button class="lang-pill" type="button" data-set-lang="ja" aria-pressed="false">日</button>
+          <button class="lang-pill" type="button" data-set-lang="zh-Hant" aria-pressed="false">繁</button>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <main class="shell">
+    <section class="notfound-card">
+      <img src="./assets/companions/shiba-haori.webp" alt="Worthii Shiba Companion" width="140" height="140" />
+      <p class="eyebrow" data-i18n="notfound.eyebrow">404 · 时间迷途</p>
+      <h1 data-i18n="notfound.h1">这页滑出沙漏之外了。</h1>
+      <p data-i18n="notfound.body">别急，你的工时和冷静舱都稳稳在原处。回首页逛逛京都水彩工坊，或直接查看使用支持与隐私政策。</p>
+      <div class="notfound-actions">
+        <a class="btn-link primary" href="./" data-i18n="notfound.homeBtn">回到首页</a>
+        <a class="btn-link" href="./support/" data-i18n="notfound.supportBtn">使用支持</a>
+        <a class="btn-link" href="./privacy/" data-i18n="notfound.privacyBtn">隐私政策</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div class="footer-brand">
+        <strong data-i18n="footer.copy">© 2026 Worthii · 值得么 · Kyoto Ceramic Studio</strong>
+        <small data-i18n="footer.tagline">零广告 · 本地优先 · 免费 iCloud 同步</small>
+      </div>
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="./" data-i18n="footer.home">首页</a>
+        <a href="./support/" data-i18n="footer.support">使用支持</a>
+        <a href="./privacy/" data-i18n="footer.privacy">隐私政策</a>
+        <a href="mailto:moyuziya@163.com?subject=Worthii%20Support" data-i18n="footer.contact">联系我们</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="./i18n.js"></script>
+  <script src="./site.js"></script>
+</body>
+</html>

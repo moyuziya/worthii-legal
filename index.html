@@ -1,336 +1,721 @@
 <!DOCTYPE html>
-<html lang="zh-Hans">
+<html lang="zh-Hans" data-root="." data-page="home">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>值得么 · Worthii — 下单前，先算算要打多久工</title>
-  <meta name="description" content="Worthii / 值得么：把任何商品价格实时换算成真实工时与工作天数，搭配结霜冷静舱、实景光阴工坊与治愈黑胶声景。本地优先、零广告、免费 iCloud 同步。" />
-  <meta property="og:title" content="值得么 · Worthii — Turn Price Tags Into Real Life Hours" />
-  <meta property="og:description" content="下单前，先看清这笔钱要用多少小时的真实人生去换。A Luminous Ceramic mindful spending sanctuary for iPhone." />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>值得么 · Worthii 2.1 — 下单前，先算清值你多久人生</title>
+  <meta name="description" content="值得么 / Worthii 2.1：3 秒把任何商品价格倒进流沙沙漏换算成真实工时，搭配结霜冷静舱、14 只京都水彩萌宠、42 枚白瓷金缮勋章与治愈黑胶声景。本地优先、零广告、免费 iCloud 同步。" />
+  <link rel="canonical" href="https://moyuziya.github.io/worthii-legal/" />
+  <meta property="og:title" content="值得么 · Worthii 2.1 — Turn Price Tags Into Real Life Hours" />
+  <meta property="og:description" content="Before you tap Buy, see how much real life it costs. Kyoto-watercolor companions, frosted Cooling Pods, 42 porcelain kintsugi medals & healing vinyl soundscapes." />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://moyuziya.github.io/worthii-legal/" />
+  <meta property="og:image" content="https://moyuziya.github.io/worthii-legal/assets/art/og-worthii-21.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta property="og:image" content="https://moyuziya.github.io/worthii-legal/assets/atelier-hero.webp" />
-  <meta name="twitter:image" content="https://moyuziya.github.io/worthii-legal/assets/atelier-hero.webp" />
+  <meta name="twitter:title" content="值得么 · Worthii 2.1 — Kyoto-Watercolor Mindful Spending Atelier" />
+  <meta name="twitter:description" content="Drop any price into molten gold sand, freeze impulse buys behind frosted glass, and collect 42 porcelain kintsugi medals." />
+  <meta name="twitter:image" content="https://moyuziya.github.io/worthii-legal/assets/art/og-worthii-21.jpg" />
+  <meta name="theme-color" content="#f7f2e8" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0f1515" media="(prefers-color-scheme: dark)" />
   <link rel="icon" href="./assets/app-icon.png" />
   <link rel="apple-touch-icon" href="./assets/app-icon.png" />
   <link rel="stylesheet" href="./style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Worthii · 值得么",
+    "alternateName": ["Worthii", "值得么", "值得嗎"],
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "iOS, iPadOS",
+    "softwareVersion": "2.1",
+    "url": "https://moyuziya.github.io/worthii-legal/",
+    "downloadUrl": [
+      "https://apps.apple.com/app/id6758259130",
+      "https://apps.apple.com/cn/app/id6759552701"
+    ],
+    "image": "https://moyuziya.github.io/worthii-legal/assets/art/og-worthii-21.jpg",
+    "description": "Local-first work-hour calculator and Kyoto-watercolor mindful spending atelier with frosted Cooling Pods, 14 companions, 42 porcelain kintsugi medals, 6 vinyl soundscapes, and free Apple iCloud sync.",
+    "inLanguage": ["zh-Hans", "en", "ko", "ja", "zh-Hant"],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "category": "Free with optional Worthii Pro via Apple StoreKit 2"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Worthii Studio",
+      "email": "moyuziya@163.com"
+    }
+  }
+  </script>
 </head>
 <body>
-  <header class="site-header shell">
-    <a href="./" class="brand" aria-label="值得么 Worthii 首页">
-      <img class="icon-light" src="./assets/app-icon.png" alt="" />
-      <img class="icon-dark" src="./assets/app-icon-dark.png" alt="" />
-      <span><strong>值得么 · Worthii</strong><small>Luminous Ceramic · Time Atelier</small></span>
-    </a>
-    <nav aria-label="主要导航">
-      <a href="./" aria-current="page">首页<span class="nav-en"> · Home</span></a>
-      <a href="./support/">支持<span class="nav-en"> · Support</span></a>
-      <a href="./privacy/">隐私<span class="nav-en"> · Privacy</span></a>
-    </nav>
-  </header>
+  <div class="site-header-wrap">
+    <header class="site-header shell">
+      <div class="header-left">
+        <a href="./" class="brand" aria-label="值得么 Worthii 首页">
+          <img class="icon-light" src="./assets/app-icon.png" alt="" width="40" height="40" />
+          <img class="icon-dark" src="./assets/app-icon-dark.png" alt="" width="40" height="40" />
+          <span class="brand-text">
+            <strong data-i18n="brandName">值得么 · Worthii</strong>
+            <small data-i18n="brandSub">Kyoto Ceramic · Time Atelier</small>
+          </span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary Navigation">
+          <a href="./" aria-current="page" data-i18n="nav.home">首页</a>
+          <a href="./support/" data-i18n="nav.support">支持</a>
+          <a href="./privacy/" data-i18n="nav.privacy">隐私</a>
+        </nav>
+      </div>
+
+      <div class="header-controls">
+        <div class="lang-switcher" role="group" aria-label="Language Switcher">
+          <button class="lang-pill active" type="button" data-set-lang="zh-Hans" aria-pressed="true">简</button>
+          <button class="lang-pill" type="button" data-set-lang="en" aria-pressed="false">EN</button>
+          <button class="lang-pill" type="button" data-set-lang="ko" aria-pressed="false">한</button>
+          <button class="lang-pill" type="button" data-set-lang="ja" aria-pressed="false">日</button>
+          <button class="lang-pill" type="button" data-set-lang="zh-Hant" aria-pressed="false">繁</button>
+        </div>
+
+        <div class="audio-widget">
+          <button id="audio-toggle-btn" class="audio-pill" type="button" aria-pressed="false" aria-label="Toggle Atelier Vinyl Audio">
+            <span class="vinyl-disc-mini" aria-hidden="true">
+              <img id="vinyl-mini-art" src="./assets/vinyl/dawn.webp" alt="" width="15" height="15" />
+            </span>
+            <span class="audio-status-dot" aria-hidden="true"></span>
+            <span id="audio-label" class="audio-label-text">声景 · 静音</span>
+          </button>
+          <button id="audio-drawer-btn" class="audio-drawer-btn" type="button" aria-expanded="false" aria-controls="audio-drawer" aria-label="Choose Vinyl Track">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+
+          <div id="audio-drawer" class="audio-drawer" role="region" aria-label="Vinyl Soundscape Selector">
+            <div class="audio-drawer-head">
+              <strong data-i18n="audio.drawerTitle">治愈黑胶声景</strong>
+              <span data-i18n="audio.drawerHint">默认静音 · 点击落针</span>
+            </div>
+            <div class="track-list">
+              <button class="track-item active" type="button" data-track-pick="dawn" aria-pressed="false">
+                <img src="./assets/vinyl/dawn.webp" alt="" width="40" height="40" />
+                <span class="track-meta">
+                  <strong data-track-title="dawn">晨露初醒</strong>
+                  <small data-track-mood="dawn">清透木琴与窗台早光</small>
+                </span>
+              </button>
+              <button class="track-item" type="button" data-track-pick="rain" aria-pressed="false">
+                <img src="./assets/vinyl/rain.webp" alt="" width="40" height="40" />
+                <span class="track-meta">
+                  <strong data-track-title="rain">檐下听雨</strong>
+                  <small data-track-mood="rain">玻璃雨滴与轻柔风铃</small>
+                </span>
+              </button>
+              <button class="track-item" type="button" data-track-pick="dusk" aria-pressed="false">
+                <img src="./assets/vinyl/dusk.webp" alt="" width="40" height="40" />
+                <span class="track-meta">
+                  <strong data-track-title="dusk">琥珀黄昏</strong>
+                  <small data-track-mood="dusk">暖调电钢与归家暮色</small>
+                </span>
+              </button>
+              <button class="track-item" type="button" data-track-pick="harp" aria-pressed="false">
+                <img src="./assets/vinyl/harp.webp" alt="" width="40" height="40" />
+                <span class="track-meta">
+                  <strong data-track-title="harp">静室竖琴</strong>
+                  <small data-track-mood="harp">温润拨弦与安静呼吸</small>
+                </span>
+              </button>
+            </div>
+            <div class="audio-drawer-foot">
+              <label for="audio-volume" data-i18n="audio.volume">音量</label>
+              <input id="audio-volume" type="range" min="10" max="100" value="42" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mobile-subbar">
+        <nav class="mobile-nav-inline" aria-label="Mobile Navigation">
+          <a href="./" aria-current="page" data-i18n="nav.home">首页</a>
+          <a href="./support/" data-i18n="nav.support">支持</a>
+          <a href="./privacy/" data-i18n="nav.privacy">隐私</a>
+        </nav>
+        <div class="lang-switcher" role="group" aria-label="Mobile Language Switcher">
+          <button class="lang-pill active" type="button" data-set-lang="zh-Hans" aria-pressed="true">简</button>
+          <button class="lang-pill" type="button" data-set-lang="en" aria-pressed="false">EN</button>
+          <button class="lang-pill" type="button" data-set-lang="ko" aria-pressed="false">한</button>
+          <button class="lang-pill" type="button" data-set-lang="ja" aria-pressed="false">日</button>
+          <button class="lang-pill" type="button" data-set-lang="zh-Hant" aria-pressed="false">繁</button>
+        </div>
+      </div>
+    </header>
+  </div>
 
   <main>
+    <!-- Hero Section -->
     <section class="hero shell">
       <div class="hero-copy">
         <div class="badge-row">
-          <span class="chip">值得么 · WORTHII</span>
-          <span class="chip gold">光阴瓷釉 · LUMINOUS CERAMIC</span>
+          <span class="chip" data-i18n="home.chip1">WORTHII 2.1 · 京都水彩重塑</span>
+          <span class="chip gold" data-i18n="home.chip2">光阴瓷釉 · 白瓷金缮</span>
         </div>
-        <h1>下单前，先算清<br />要拿<em>多少人生</em>去换。</h1>
-        <p class="hero-sub">3 秒把任何商品价格倒进液态流沙沙漏，换算成真实的打工小时与工作天数——把冲动封入结霜玻璃冷静舱，在治愈光阴工坊里攒回属于自己的时间。</p>
-        <p class="hero-en">Before you tap Buy, watch how many hours of your real life a price tag pours away. Freeze temptations in frosted glass, forge glowing Time Keepsakes, and build a calm sanctuary with your companion.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#try-hours">立刻体验工时换算 · Try Live</a>
-          <a class="button ghost" href="./support/">使用支持 · Support</a>
+        <h1 data-i18n="home.heroH1">下单前，先算清<br />要拿<em>多久人生</em>去换。</h1>
+        <p class="hero-lead" data-i18n="home.heroLead">3 秒把商品标价倒进液态流沙沙漏，换算成真实的打工小时与工作日——把一时上头封进结霜玻璃冷静舱，让 14 只京都水彩萌宠替你守住时间。</p>
+
+        <div class="channel-dock" aria-label="Download Channels">
+          <a class="channel-btn live-global" href="https://apps.apple.com/app/id6758259130" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-1.15 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33"/></svg>
+            <span class="channel-btn-text">
+              <small data-i18n="channels.globalSmall">App Store · 国际版</small>
+              <strong data-i18n="channels.globalMain">下载 Worthii</strong>
+            </span>
+          </a>
+
+          <a class="channel-btn live-cn" href="https://apps.apple.com/cn/app/id6759552701" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-1.15 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33"/></svg>
+            <span class="channel-btn-text">
+              <small data-i18n="channels.cnSmall">App Store · 中国大陆</small>
+              <strong data-i18n="channels.cnMain">下载 值得么</strong>
+            </span>
+          </a>
+
+          <div class="planned-anchor">
+            <button class="channel-btn planned" type="button" aria-expanded="false" aria-describedby="macos-tip-hero">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>
+              <span class="channel-btn-text">
+                <small data-i18n="channels.macSmall">macOS 桌面版</small>
+                <strong><span data-i18n="channels.macMain">macOS</span> <span class="planned-tag" data-i18n="channels.macBadge">规划中</span></strong>
+              </span>
+            </button>
+            <div id="macos-tip-hero" class="planned-tooltip" role="tooltip">
+              <strong data-i18n="channels.macTipTitle">macOS 桌面端 · 规划中</strong>
+              <p data-i18n="channels.macTipBody">macOS 原生版已在工坊路线图上排期，暂未上架。正式发布当天，这里会第一时间亮起并同步开放下载。</p>
+            </div>
+          </div>
         </div>
-        <p class="release-note">支持 iPhone · 桌面小组件 · 灵动岛 · Siri 快捷指令 · 免费 iCloud 同步 · 零广告追踪</p>
+
+        <div id="hero-trust-strip" class="hero-trust-strip" aria-label="Supported Features">
+          <span><i class="trust-dot" aria-hidden="true"></i>iPhone &amp; iPad</span>
+          <span><i class="trust-dot" aria-hidden="true"></i>桌面小组件 &amp; 灵动岛</span>
+          <span><i class="trust-dot" aria-hidden="true"></i>Siri 算工时</span>
+          <span><i class="trust-dot" aria-hidden="true"></i>Apple Watch 规划中</span>
+          <span><i class="trust-dot" aria-hidden="true"></i>免费 iCloud</span>
+          <span><i class="trust-dot" aria-hidden="true"></i>零广告追踪</span>
+        </div>
       </div>
 
-      <div class="icon-stage" aria-label="值得么心形沙漏应用图标">
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-        <img class="hero-app-icon icon-light" src="./assets/app-icon.png" alt="Worthii 值得么 心形沙漏图标" />
-        <img class="hero-app-icon icon-dark" src="./assets/app-icon-dark.png" alt="Worthii 值得么 深色心形沙漏图标" />
-        <span class="spark spark-one" aria-hidden="true">✦</span>
-        <span class="spark spark-two" aria-hidden="true">✦</span>
-        <span class="stage-pill">Zero Ads · Local-First · Free iCloud</span>
+      <div class="hero-art-stage">
+        <div class="porcelain-frame">
+          <div class="porcelain-frame-inner">
+            <img src="./assets/art/hero-kyoto-atelier.webp" alt="Worthii 2.1 京都水彩光阴工坊：黄铜心形流金沙漏、水彩柴犬、白瓷金缮勋章、结霜冷静舱与黑胶唱机" width="1600" height="686" fetchpriority="high" />
+          </div>
+        </div>
+
+        <div class="hero-float-bar">
+          <div class="hero-metric">
+            <img src="./assets/companions/shiba-classic.webp" alt="" width="42" height="42" />
+            <div class="hero-metric-copy">
+              <strong data-i18n="home.heroMetricTitle">¥1,299 ≈ 19.1 小时 · 2.4 个工作日</strong>
+              <span data-i18n="home.heroMetricSub">水彩小柴帮你看住钱包 · 本地即时换算</span>
+            </div>
+          </div>
+          <button id="hero-audio-btn" class="hero-audio-cta" type="button" aria-pressed="false">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.2"/></svg>
+            <span id="hero-audio-text">放张黑胶试听</span>
+          </button>
+        </div>
       </div>
     </section>
 
-    <section class="sandbox-section shell" id="try-hours" aria-label="在线工时换算体验">
-      <div class="sandbox-card">
-        <div>
-          <p class="eyebrow">LIVE HOURGLASS PREVIEW · 3 秒算工时</p>
-          <h2>这件心动物件，值你多久的班？</h2>
-          <p class="sandbox-desc">所有计算仅在你的浏览器本地即时完成，不上传任何数据。点选常见消费或输入任意价格与月薪，感受 Worthii 的第一秒清醒。</p>
-          <div class="preset-row" role="group" aria-label="常见消费快捷试算">
-            <button class="preset-btn" type="button" data-price="38" data-name="手冲咖啡">¥38 · 手冲咖啡</button>
-            <button class="preset-btn active" type="button" data-price="1999" data-name="降噪耳机">¥1,999 · 降噪耳机</button>
-            <button class="preset-btn" type="button" data-price="7999" data-name="旗舰手机">¥7,999 · 旗舰手机</button>
-            <button class="preset-btn" type="button" data-price="12800" data-name="轻奢包包">¥12,800 · 轻奢包包</button>
-          </div>
-          <div class="input-grid">
-            <div class="field">
-              <label for="calc-price">商品价格 (¥ / $)</label>
-              <input id="calc-price" type="number" min="1" step="1" value="1999" inputmode="decimal" />
-            </div>
-            <div class="field">
-              <label for="calc-salary">月薪参考（22天 × 8h）</label>
-              <input id="calc-salary" type="number" min="100" step="100" value="12000" inputmode="decimal" />
-            </div>
-          </div>
-        </div>
-
-        <div class="sandbox-readout" aria-live="polite">
+    <!-- Interactive Life-Cost Calculator -->
+    <section class="calc-section shell reveal" id="calculator" aria-label="Life Cost Calculator">
+      <div class="calc-card">
+        <div class="calc-grid">
           <div>
-            <span class="readout-label">YOUR LIFE COST · 真实生命成本</span>
-            <p class="readout-main" id="out-hours">29.3 小时</p>
-            <p class="readout-sub" id="out-detail">约 3.7 个工作日 · 占月薪 16.7%（时薪参考 68.2）</p>
+            <p class="eyebrow" data-i18n="home.calcEyebrow">3 秒工时试算 · LIVE HOURGLASS</p>
+            <h2 data-i18n="home.calcTitle">这件心动物件，要拿多久的班去换？</h2>
+            <p class="calc-desc" data-i18n="home.calcDesc">完全在浏览器本地演算，不传任何数据。选一个日常消费或填上真实价格与月薪，感受下单前那一秒的清醒。</p>
+            <div id="calc-presets" class="preset-row" role="group" aria-label="Item Presets"></div>
+
+            <div class="calc-inputs">
+              <div class="field has-prefix">
+                <label for="calc-price" data-i18n="home.calcPriceLabel">心动物件价格</label>
+                <div class="input-box">
+                  <span id="calc-sym-price" class="input-prefix">¥</span>
+                  <input id="calc-price" type="number" min="1" step="1" value="1499" inputmode="decimal" />
+                </div>
+              </div>
+              <div class="field has-prefix">
+                <label for="calc-salary" data-i18n="home.calcSalaryLabel">税后月薪参考</label>
+                <div class="input-box">
+                  <span id="calc-sym-salary" class="input-prefix">¥</span>
+                  <input id="calc-salary" type="number" min="100" step="100" value="12000" inputmode="decimal" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="calc-days" data-i18n="home.calcDaysLabel">月工作日（8h/天）</label>
+                <div class="input-box">
+                  <input id="calc-days" type="number" min="1" max="31" step="1" value="22" inputmode="numeric" />
+                </div>
+              </div>
+            </div>
           </div>
-          <div class="sand-meter" aria-hidden="true">
-            <div class="sand-fill" id="out-bar"></div>
-          </div>
-          <div class="verdict-box" id="out-verdict">
-            放入结霜玻璃冷静舱 48 小时：如果两天后依然心动，再买也不迟；如果决定放弃，立刻为你铸造一枚「时光信物」。
+
+          <div class="calc-readout" aria-live="polite">
+            <div>
+              <span class="readout-label" data-i18n="home.calcReadoutLabel">真实生命成本 · LIFE COST</span>
+              <p id="calc-out-main" class="readout-main">21 小时 59 分钟</p>
+              <p id="calc-out-sub" class="readout-sub">约 2.7 个工作日 · 占月薪 12.5% · 时薪参考 ¥68.2</p>
+            </div>
+
+            <div class="sand-meter-wrap">
+              <div class="sand-meter" aria-hidden="true">
+                <div id="calc-out-bar" class="sand-fill"></div>
+              </div>
+              <div class="sand-scale">
+                <span data-i18n="home.calcScaleLeft">轻盈小开销</span>
+                <span data-i18n="home.calcScaleMid">建议先冷静</span>
+                <span data-i18n="home.calcScaleRight">半月以上工时</span>
+              </div>
+            </div>
+
+            <div class="companion-verdict">
+              <img id="calc-out-avatar" src="./assets/companions/foxy-snow.webp" alt="" width="58" height="58" />
+              <p id="calc-out-verdict">白狐栖月：这可是整整几天专注工作的时间。冷静 72 小时，如果忍住了，立马为你凝结一枚时光宝石。</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="pillars-band" aria-label="核心体验亮点">
-      <div class="shell">
+    <!-- 4-Tab Kyoto-Watercolor & Kintsugi Craft Gallery -->
+    <section class="gallery-section shell reveal" id="atelier" aria-label="Kyoto Watercolor & Kintsugi Craft Gallery">
+      <div class="gallery-head-row">
         <div class="section-head">
-          <p class="eyebrow">SIX PILLARS OF WORTHII · 旗舰体验</p>
-          <h2>不像冰冷账本，更像一座替你守住时间的瓷釉工坊。</h2>
-          <p>Every interaction pairs quiet editorial calm with real-time tactile craft—so resisting an impulse feels genuinely rewarding.</p>
+          <p class="eyebrow" data-i18n="home.galleryEyebrow">KYOTO WATERCOLOR &amp; KINTSUGI · 2.1 手绘瓷釉展馆</p>
+          <h2 data-i18n="home.galleryTitle">每一只伙伴、每一枚勋章，都按器物标准重绘。</h2>
+          <p data-i18n="home.gallerySub">告别千篇一律的系统图标。Worthii 2.1 全面实装京都水彩萌宠、奢华手绘礼物、3D 窑变白瓷金缮勋章与切面宝石时光信物。</p>
         </div>
-        <div class="feature-grid">
-          <article class="feature">
-            <span>01</span>
-            <h3>GPU 液态流沙工时主卡</h3>
-            <p>输入金额即刻触发流金倾泻、五声音阶瓷触音效与 CoreHaptics 精细震动，一键记录此刻的情绪诱因。</p>
-            <small>Real-time molten-sand shader converts any price into exact work hours and pay share, paired with pentatonic ceramic sound and optional 1-tap Emotion Triggers.</small>
-          </article>
-          <article class="feature">
-            <span>02</span>
-            <h3>结霜冷静舱 &amp; 灵动岛</h3>
-            <p>把冲动封入 24 小时至 14 天结霜玻璃舱，冰霜随倒计时渐融；支持桌面/锁屏小组件与灵动岛实时守护。</p>
-            <small>Freeze tempting buys as frost clears in real time. Follow active cooldowns right on your Home Screen Widget, Lock Screen, and Dynamic Island.</small>
-          </article>
-          <article class="feature">
-            <span>03</span>
-            <h3>实景光阴工坊 &amp; 14 宠人格</h3>
-            <p>14 只治愈小宠各具独立性格、Lv.1–10 羁绊与亲笔水彩来信；18 件手绘瓷铜器物直接摆上工坊木架与长案。</p>
-            <small>14 companions with distinct voices and handwritten watercolor postcards, plus a spatial sunlit Living Atelier decorated with 18 tactile studio objects.</small>
-          </article>
-          <article class="feature">
-            <span>04</span>
-            <h3>8 章《光阴手札》&amp; 42 枚勋章</h3>
-            <p>真实克制解锁 8 章主线手札、42 枚瓷金浮雕成就（含 10 项隐藏彩蛋）、8 阶光阴段位与 7–30 天自律航海。</p>
-            <small>Unlock 8 Chronicle chapters, 42 sculpted porcelain-and-kintsugi medals with claimable rewards, 8 Time Alchemist Ranks, and Mindful Voyages.</small>
-          </article>
-          <article class="feature">
-            <span>05</span>
-            <h3>6 辑自适应治愈黑胶</h3>
-            <p>晨露、午后、暮色、深夜、雨窗与工坊竖琴 6 辑原创黑胶声景，可随昼夜天光无缝流转。</p>
-            <small>Six seamless studio soundscapes with illustrated album sleeves that adapt automatically from dawn sunlight to midnight lantern glow.</small>
-          </article>
-          <article class="feature">
-            <span>06</span>
-            <h3>100% 端侧隐私 &amp; 免费 iCloud</h3>
-            <p>情绪诱因年鉴、消费报表与 Siri 算工时全部在设备本地完成，个人 iCloud 同步永久免费，零广告追踪。</p>
-            <small>Emotion Almanac insights, full reports, and Siri App Intents run strictly on-device. Private Apple iCloud sync is free for every user—with zero ad trackers.</small>
-          </article>
+
+        <div class="craft-tabs" role="tablist" aria-label="Gallery Categories">
+          <button class="craft-tab active" type="button" role="tab" aria-selected="true" data-tab="companions" data-i18n="home.tabs.companions">14 只水彩伙伴 · 42 皮肤</button>
+          <button class="craft-tab" type="button" role="tab" aria-selected="false" data-tab="gifts" data-i18n="home.tabs.gifts">6 款奢华手绘礼物</button>
+          <button class="craft-tab" type="button" role="tab" aria-selected="false" data-tab="medals" data-i18n="home.tabs.medals">42 枚白瓷金缮勋章</button>
+          <button class="craft-tab" type="button" role="tab" aria-selected="false" data-tab="keepsakes" data-i18n="home.tabs.keepsakes">时光宝石与实景工坊</button>
         </div>
       </div>
+
+      <!-- Tab 1: Companions -->
+      <div class="craft-panel active" data-panel="companions" role="tabpanel">
+        <div class="gallery-grid">
+          <article class="art-card">
+            <div class="art-thumb"><img src="./assets/companions/shiba-haori.webp" alt="Shiba Haori" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="companions-0-tag">忠诚守护 · 羽织皮肤</span><strong data-gallery="companions-0-name">柴犬 · 糯米</strong><p data-gallery="companions-0-desc">穿京都靛蓝羽织，四爪蹲在冷静舱门前替你把关冲动。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb"><img src="./assets/companions/foxy-snow.webp" alt="Snow Fox" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="companions-1-tag">清冷智囊 · 针织雪狐</span><strong data-gallery="companions-1-name">雪狐 · 栖月</strong><p data-gallery="companions-1-desc">一眼看穿凑单套路，只在真正值得的好物前点头。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb"><img src="./assets/companions/capybara-yuzu.webp" alt="Yuzu Capybara" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="companions-2-tag">佛系稳态 · 顶橘经典</span><strong data-gallery="companions-2-name">水豚 · 橘柚</strong><p data-gallery="companions-2-desc">万物不急，大促也不慌；顶着橘子陪你慢慢想清楚。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb"><img src="./assets/companions/cat-cream.webp" alt="Cream Cat" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="companions-3-tag">温柔品味 · 格纹白猫</span><strong data-gallery="companions-3-name">奶油猫 · 绵绵</strong><p data-gallery="companions-3-desc">偏爱质感与留白，帮你把钱花在每天都用得上的器物。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb"><img src="./assets/companions/panda-tang.webp" alt="Tang Panda" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="companions-4-tag">沉稳大厨 · 唐装熊猫</span><strong data-gallery="companions-4-name">熊猫 · 团子</strong><p data-gallery="companions-4-desc">把每次省下的小钱攒进金缮存钱罐，日积月累特别踏实。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb"><img src="./assets/companions/raccoon-kyoto.webp" alt="Kyoto Raccoon" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="companions-5-tag">精打细算 · 红袍浣熊</span><strong data-gallery="companions-5-name">浣熊 · 拾光</strong><p data-gallery="companions-5-desc">货比三家小能手，最擅长帮你算清隐形成本。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb"><img src="./assets/companions/bunny-scarf.webp" alt="Scarf Bunny" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="companions-6-tag">治愈系 · 围巾垂耳兔</span><strong data-gallery="companions-6-name">垂耳兔 · 绒绒</strong><p data-gallery="companions-6-desc">每次克制住深夜冲动，都会寄来一封亲笔水彩明信片。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb"><img src="./assets/companions/koala-vest.webp" alt="Waistcoat Koala" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="companions-7-tag">慢节奏 · 绅士马甲考拉</span><strong data-gallery="companions-7-name">考拉 · 桉桉</strong><p data-gallery="companions-7-desc">提醒你先喘口气，不要拿疲惫时的情绪替钱包做决定。</p></div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Tab 2: Gifts -->
+      <div class="craft-panel" data-panel="gifts" role="tabpanel">
+        <div class="gallery-grid cols-3">
+          <article class="art-card">
+            <div class="art-thumb obsidian-stage"><img src="./assets/gifts/gift_rocket.webp" alt="Giant Atelier Rocket" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="gifts-0-tag">满屏庆典 · 1888 光阴</span><strong data-gallery="gifts-0-name">黄金工坊巨型火箭</strong><p data-gallery="gifts-0-desc">在烛光夜色工坊里一键升空，把自律克制玩成治愈仪式。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb obsidian-stage"><img src="./assets/gifts/gift_crown.webp" alt="Velvet Crown" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="gifts-1-tag">尊荣礼遇 · 300 光阴</span><strong data-gallery="gifts-1-name">丝绒宝石皇冠</strong><p data-gallery="gifts-1-desc">给替你守住整周预算的小宠加冕，触发专属好感互动。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb obsidian-stage"><img src="./assets/gifts/gift_diamond.webp" alt="Starlight Diamond" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="gifts-2-tag">璀璨嘉奖 · 520 光阴</span><strong data-gallery="gifts-2-name">星芒切面钻</strong><p data-gallery="gifts-2-desc">手绘水彩晶面折射暖光，记录一次漂亮的大额冷静。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb"><img src="./assets/gifts/gift_sakura.webp" alt="Sakura Petals" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="gifts-3-tag">京都春色 · 66 光阴</span><strong data-gallery="gifts-3-name">初樱花瓣雨</strong><p data-gallery="gifts-3-desc">轻拂屏幕落满手绘樱瓣，治愈又克制的小小嘉奖。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb"><img src="./assets/gifts/gift_coffee.webp" alt="Celadon Latte" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="gifts-4-tag">晨间小憩 · 20 光阴</span><strong data-gallery="gifts-4-name">青瓷拿铁拉花</strong><p data-gallery="gifts-4-desc">一杯温热青瓷杯手冲，陪你开启清醒的一天。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb"><img src="./assets/gifts/gift_donut.webp" alt="Strawberry Donut" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="gifts-5-tag">甜意轻享 · 30 光阴</span><strong data-gallery="gifts-5-name">草莓糖霜甜甜圈</strong><p data-gallery="gifts-5-desc">喂一口手绘甜点，小宠摇尾眨眼立刻回你满满情绪价值。</p></div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Tab 3: Porcelain Kintsugi Medals -->
+      <div class="craft-panel" data-panel="medals" role="tabpanel">
+        <div class="gallery-grid">
+          <article class="art-card">
+            <div class="art-thumb obsidian-stage"><img src="./assets/medals/rank_8_master.webp" alt="Rank 8 Master" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="medals-0-tag">最高段位 · 8 阶大师</span><strong data-gallery="medals-0-name">翼时金缮宗师</strong><p data-gallery="medals-0-desc">黑釉窑变配 24K 金缮裂纹，献给真正掌握自己时间的人。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb obsidian-stage"><img src="./assets/medals/medal_imperial_crown.webp" alt="Imperial Crown Medal" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="medals-1-tag">里程碑成就 · 瓷金浮雕</span><strong data-gallery="medals-1-name">光阴皇冠</strong><p data-gallery="medals-1-desc">累计守住可观工时，解锁主页荣耀展台高光陈列。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb obsidian-stage"><img src="./assets/medals/medal_kintsugi_compass.webp" alt="Kintsugi Compass" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="medals-2-tag">自律航海 · 30 天</span><strong data-gallery="medals-2-name">金缮星盘罗盘</strong><p data-gallery="medals-2-desc">完成长周期清醒航海挑战，在喧嚣促销季保持航向。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb"><img src="./assets/medals/medal_hourglass.webp" alt="Hourglass Medal" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="medals-3-tag">核心守护 · 青瓷黄铜</span><strong data-gallery="medals-3-name">流金沙漏勋章</strong><p data-gallery="medals-3-desc">第一次亲手把冲动封进冷静舱并稳稳赢下自己。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb"><img src="./assets/medals/medal_celadon_teapot.webp" alt="Celadon Teapot Medal" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="medals-4-tag">工坊器物 · 温润青瓷</span><strong data-gallery="medals-4-name">青瓷茶壶</strong><p data-gallery="medals-4-desc">将多件手绘器物摆满实景光阴工坊木架与长案。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb"><img src="./assets/medals/medal_calm_lotus.webp" alt="Calm Lotus Medal" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="medals-5-tag">情绪觉察 · 丁香瓷釉</span><strong data-gallery="medals-5-name">澄心金莲</strong><p data-gallery="medals-5-desc">连续记录情绪诱因，看清自己为什么总在深夜想下单。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb"><img src="./assets/medals/medal_vinyl_wave.webp" alt="Vinyl Wave Medal" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="medals-6-tag">黑胶收藏 · 钴蓝暗釉</span><strong data-gallery="medals-6-name">黑胶声浪</strong><p data-gallery="medals-6-desc">在治愈黑胶的陪伴下安静度过多次冲动窗口期。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb"><img src="./assets/medals/medal_wax_letter.webp" alt="Wax Letter Medal" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="medals-7-tag">羁绊来信 · 象牙火漆</span><strong data-gallery="medals-7-name">火漆来信</strong><p data-gallery="medals-7-desc">与萌宠升至挚友羁绊，拆封手绘水彩亲笔明信片。</p></div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Tab 4: Keepsakes & Living Atelier -->
+      <div class="craft-panel" data-panel="keepsakes" role="tabpanel">
+        <div class="gallery-grid">
+          <article class="art-card">
+            <div class="art-thumb obsidian-stage"><img src="./assets/keepsakes/indigo_sapphire.webp" alt="Indigo Sapphire" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="keepsakes-0-tag">大额克制信物</span><strong data-gallery="keepsakes-0-name">星芒靛蓝宝石</strong><p data-gallery="keepsakes-0-desc">每一次忍住不买，都会为你凝结一枚独一无二的切面宝石。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb obsidian-stage"><img src="./assets/keepsakes/celadon_jade.webp" alt="Celadon Jade" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="keepsakes-1-tag">温润玉雕信物</span><strong data-gallery="keepsakes-1-name">金缮青瓷玉璧</strong><p data-gallery="keepsakes-1-desc">以 24K 金丝扣合玉环，记录一次干脆利落的理性决定。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb obsidian-stage"><img src="./assets/keepsakes/moonstone_orb.webp" alt="Moonstone Orb" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="keepsakes-2-tag">月光仪态信物</span><strong data-gallery="keepsakes-2-name">黄铜月光石</strong><p data-gallery="keepsakes-2-desc">安放在丝绒宝石柜里，随时回看自己守住的每一小时。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb obsidian-stage"><img src="./assets/keepsakes/amber_teardrop.webp" alt="Amber Teardrop" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="keepsakes-3-tag">凝脂暖光信物</span><strong data-gallery="keepsakes-3-name">琥珀流金泪滴</strong><p data-gallery="keepsakes-3-desc">透亮暖金封存下当时的念头，过后再看只剩轻松。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb obsidian-stage"><img src="./assets/keepsakes/frost_prism.webp" alt="Frost Prism" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="keepsakes-4-tag">冰晶冷静信物</span><strong data-gallery="keepsakes-4-name">霜花水晶棱柱</strong><p data-gallery="keepsakes-4-desc">经历完整结霜冷静倒计时后方能凝结的通透冰晶。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb"><img src="./assets/atelier/piggy-bank.webp" alt="Kintsugi Ceramic Piggy Bank" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="keepsakes-5-tag">窑变储蓄器物</span><strong data-gallery="keepsakes-5-name">白瓷金缮存钱罐</strong><p data-gallery="keepsakes-5-desc">实景工坊里的核心陈设，替你蓄满每一次克制攒下的光阴。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb full-bleed"><img src="./assets/atelier/room-day.webp" alt="Sunlit Day Atelier" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="keepsakes-6-tag">实景日间工坊</span><strong data-gallery="keepsakes-6-name">朝光木案工坊</strong><p data-gallery="keepsakes-6-desc">推窗见晨光，18 件手绘瓷铜器物随心摆设，昼夜自然呼吸。</p></div>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb full-bleed"><img src="./assets/atelier/room-night.webp" alt="Candlelit Night Atelier" loading="lazy" /></div>
+            <div class="art-card-meta"><span class="art-tag" data-gallery="keepsakes-7-tag">实景夜间工坊</span><strong data-gallery="keepsakes-7-name">星夜烛光工坊</strong><p data-gallery="keepsakes-7-desc">夜幕降临自动切入深蓝月色与柔暖台灯，安放睡前焦虑。</p></div>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section class="craft-section shell" aria-label="美术工艺实景一览">
-      <div class="section-head">
-        <p class="eyebrow">MUSEUM-GRADE STUDIO CRAFT · 实景手绘工艺</p>
-        <h2>告别廉价图标，每一件器物都值得被珍藏。</h2>
-        <p>Hand-painted Atelier rooms, faceted Time Keepsake crystals, kiln-fired porcelain medals, and studio vinyl covers—crafted directly inside Worthii.</p>
-      </div>
+    <!-- Evening Vinyl Sanctuary Band -->
+    <section class="vinyl-band reveal" id="vinyl" aria-label="Healing Vinyl Soundscapes">
+      <div class="shell vinyl-layout">
+        <div class="dusk-canvas">
+          <img src="./assets/art/dusk-sanctuary-duo.webp" alt="Worthii 2.1 夜色光阴工坊：黄铜心形沙漏、水彩柴犬与白狐伴随白瓷金缮勋章" loading="lazy" width="1400" height="933" />
+        </div>
 
-      <figure class="craft-hero-frame">
-        <img src="./assets/atelier-hero.webp" alt="Worthii 值得么 光阴瓷釉主视觉：黄铜玻璃心形流金沙漏与琥珀光阴晶体" loading="lazy" />
-      </figure>
-
-      <div class="craft-grid">
-        <article class="craft-card">
-          <div class="craft-thumb full">
-            <img src="./assets/craft-atelier.webp" alt="实景日光光阴工坊室内场景" loading="lazy" />
-          </div>
-          <div>
-            <strong>实景光阴工坊 · Living Atelier</strong>
-            <span>6 处可自由陈设的实景木架、窗台与长案，昼夜光影自然呼吸。</span>
-          </div>
-        </article>
-        <article class="craft-card">
-          <div class="craft-thumb">
-            <img src="./assets/craft-keepsake.webp" alt="蓝宝石星芒时光信物晶体" loading="lazy" />
-          </div>
-          <div>
-            <strong>时光信物 · Time Keepsakes</strong>
-            <span>每一次忍住不买，都会为你凝结一枚可珍藏的切面宝石信物。</span>
-          </div>
-        </article>
-        <article class="craft-card">
-          <div class="craft-thumb">
-            <img src="./assets/craft-medal.webp" alt="白瓷金缮浮雕成就勋章" loading="lazy" />
-          </div>
-          <div>
-            <strong>瓷金浮雕勋章 · 42 Medals</strong>
-            <span>42 枚窑变白瓷与 24K 金缮工艺勋章，记录每一次清醒选择。</span>
-          </div>
-        </article>
-        <article class="craft-card">
-          <div class="craft-thumb full">
-            <img src="./assets/craft-vinyl.webp" alt="晨露初醒黑胶专辑封面" loading="lazy" />
-          </div>
-          <div>
-            <strong>6 辑治愈黑胶 · Healing Vinyl</strong>
-            <span>每辑配备手绘实体唱片封套与自适应声景，陪你安放焦虑。</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="screens-section shell" aria-label="多主题真机实屏画廊">
-      <div class="section-head">
-        <p class="eyebrow">REAL iOS SCREENS &amp; 10 THEMES · 多主题真机实屏</p>
-        <h2>10 套质感美学主题，每一屏都是实机直出。</h2>
-        <p>From sunlit Luminous Ceramic and Obsidian Luxury Black to Living Time Atelier, 42 Porcelain Medals, and photo-rich Circle cards.</p>
-      </div>
-      <div class="screens-grid">
-        <figure class="phone-shot">
-          <div class="phone-frame">
-            <img src="./assets/screen-ceramic.webp" alt="值得么 光阴瓷釉默认主题工时主卡实屏" loading="lazy" />
-          </div>
-          <figcaption><strong>光阴瓷釉 · 默认</strong><span>流沙工时主卡</span></figcaption>
-        </figure>
-        <figure class="phone-shot">
-          <div class="phone-frame">
-            <img src="./assets/screen-luxury.webp" alt="值得么 暗夜黑金奢华主题实屏" loading="lazy" />
-          </div>
-          <figcaption><strong>暗夜黑金 · Luxury</strong><span>10 套主题随心切</span></figcaption>
-        </figure>
-        <figure class="phone-shot">
-          <div class="phone-frame">
-            <img src="./assets/screen-atelier.webp" alt="值得么 实景光阴工坊与 18 件可陈设器物实屏" loading="lazy" />
-          </div>
-          <figcaption><strong>实景光阴工坊</strong><span>18 件器物亲手陈设</span></figcaption>
-        </figure>
-        <figure class="phone-shot">
-          <div class="phone-frame">
-            <img src="./assets/screen-medals.webp" alt="值得么 42 枚白瓷金缮浮雕勋章殿堂实屏" loading="lazy" />
-          </div>
-          <figcaption><strong>42 枚瓷金勋章</strong><span>8 章光阴手札与段位</span></figcaption>
-        </figure>
-        <figure class="phone-shot">
-          <div class="phone-frame">
-            <img src="./assets/screen-circle.webp" alt="Worthii 国际版图文圈子审判庭实屏" loading="lazy" />
-          </div>
-          <figcaption><strong>图文审判庭 · Global</strong><span>晒图投票与小贴士</span></figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="shell">
-      <div class="callout-card">
         <div>
-          <p class="eyebrow">TRANSPARENT BY DESIGN · 版本与权益透明</p>
-          <h2>核心功能免费畅用，双版本边界清晰。</h2>
-          <p>流沙工时换算、3 个冷静舱位、收支记账、情绪报表、全部 42 项成就、手札第 1–2 章、2 辑黑胶声景、桌面小组件与 Apple iCloud 同步均<strong>免费提供且永久无广告</strong>。可选 Worthii Pro（月度 / 年度订阅或一次性永久买断）由 Apple StoreKit 2 统一安全结算。</p>
-          <p class="muted">Core work-hour conversion, 3 Cooling Pods, full reports, Emotion Almanac, all 42 achievements, Widgets, and private iCloud sync are free and ad-free. Optional Worthii Pro (Monthly, Yearly, or one-time Lifetime unlock) settles exclusively through Apple StoreKit 2.</p>
+          <p class="eyebrow" data-i18n="home.vinylEyebrow">ADAPTIVE VINYL SOUNDSCAPES · 6 辑治愈黑胶原声</p>
+          <h2 data-i18n="home.vinylTitle">挑一张黑胶落针，把浮躁的购物欲静下来。</h2>
+          <p class="vinyl-band-sub" data-i18n="home.vinylSub">Worthii 2.1 内置 6 辑原创工坊黑胶声景，随现实昼夜天光无缝流转。现在就能点选下方 4 张实装专辑封面直接试听（默认静音，不打扰你的专注）。</p>
 
-          <div class="edition-pills">
-            <div class="edition-box">
-              <strong>CN EDITION · 中国大陆版 值得么 (com.moyu.worthit.cn)</strong>
-              <small>纯净的个人冷静记账与私密感悟手账（含个人 iCloud 同步），不含公开社区动态上传。</small>
+          <div class="vinyl-shelf-grid">
+            <button class="vinyl-sleeve-btn active" type="button" data-track-pick="dawn" aria-pressed="false">
+              <span class="sleeve-art">
+                <img src="./assets/vinyl/dawn.webp" alt="" width="52" height="52" loading="lazy" />
+                <span class="sleeve-record" aria-hidden="true"></span>
+              </span>
+              <span class="sleeve-copy">
+                <strong data-track-title="dawn">晨露初醒</strong>
+                <span data-track-mood="dawn">清透木琴与窗台早光</span>
+              </span>
+            </button>
+
+            <button class="vinyl-sleeve-btn" type="button" data-track-pick="rain" aria-pressed="false">
+              <span class="sleeve-art">
+                <img src="./assets/vinyl/rain.webp" alt="" width="52" height="52" loading="lazy" />
+                <span class="sleeve-record" aria-hidden="true"></span>
+              </span>
+              <span class="sleeve-copy">
+                <strong data-track-title="rain">檐下听雨</strong>
+                <span data-track-mood="rain">玻璃雨滴与轻柔风铃</span>
+              </span>
+            </button>
+
+            <button class="vinyl-sleeve-btn" type="button" data-track-pick="dusk" aria-pressed="false">
+              <span class="sleeve-art">
+                <img src="./assets/vinyl/dusk.webp" alt="" width="52" height="52" loading="lazy" />
+                <span class="sleeve-record" aria-hidden="true"></span>
+              </span>
+              <span class="sleeve-copy">
+                <strong data-track-title="dusk">琥珀黄昏</strong>
+                <span data-track-mood="dusk">暖调电钢与归家暮色</span>
+              </span>
+            </button>
+
+            <button class="vinyl-sleeve-btn" type="button" data-track-pick="harp" aria-pressed="false">
+              <span class="sleeve-art">
+                <img src="./assets/vinyl/harp.webp" alt="" width="52" height="52" loading="lazy" />
+                <span class="sleeve-record" aria-hidden="true"></span>
+              </span>
+              <span class="sleeve-copy">
+                <strong data-track-title="harp">静室竖琴</strong>
+                <span data-track-mood="harp">温润拨弦与安静呼吸</span>
+              </span>
+            </button>
+          </div>
+          <p class="vinyl-note" data-i18n="home.vinylNote">提示：点击任意唱片封套即刻落针播放；开启声音后，切换展馆与工时试算还会附带细腻的五声音阶瓷触反馈。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Localized 2.1.0-Ultra Real iOS Screenshot Showcase -->
+    <section class="screens-section shell reveal" id="screens" aria-label="Localized 2.1 iOS Screenshots">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="home.screensEyebrow">REAL iOS 2.1 SHOWCASE · 五语种真机实屏画廊</p>
+        <h2 data-i18n="home.screensTitle">每一屏都是 2.1 真机直出，切换语言即刻同步实景。</h2>
+        <p data-i18n="home.screensSub">点开任意画面可全屏放大细看：从光阴瓷釉、黑金奢华、京都水彩工坊，到结霜冷静舱与 42 枚白瓷金缮勋章。</p>
+      </div>
+
+      <div class="screens-grid">
+        <button class="screen-card" type="button" data-screen-idx="0">
+          <div class="screen-media">
+            <img id="screen-img-0" src="./assets/screens/zh-Hans/01-hours.webp" alt="流沙工时主卡" loading="lazy" />
+            <span class="screen-zoom-badge" data-i18n="home.zoomHint">放大查看</span>
+          </div>
+          <div class="screen-caption">
+            <strong data-screen-title="0">流沙工时主卡 · 光阴瓷釉</strong>
+            <span data-screen-desc="0">3 秒把标价换算成真实工作日，水彩小柴在右上角实时给出清醒建议。</span>
+          </div>
+        </button>
+
+        <button class="screen-card" type="button" data-screen-idx="1">
+          <div class="screen-media">
+            <img id="screen-img-1" src="./assets/screens/zh-Hans/02-themes.webp" alt="10 套高定美学主题" loading="lazy" />
+            <span class="screen-zoom-badge" data-i18n="home.zoomHint">放大查看</span>
+          </div>
+          <div class="screen-caption">
+            <strong data-screen-title="1">10 套高定美学主题</strong>
+            <span data-screen-desc="1">黑曜石 24K 金、森禅青翠、瓷釉昼夜四季，一套软件十种心境。</span>
+          </div>
+        </button>
+
+        <button class="screen-card" type="button" data-screen-idx="2">
+          <div class="screen-media">
+            <img id="screen-img-2" src="./assets/screens/zh-Hans/03-atelier.webp" alt="14 只水彩伙伴与实景工坊" loading="lazy" />
+            <span class="screen-zoom-badge" data-i18n="home.zoomHint">放大查看</span>
+          </div>
+          <div class="screen-caption">
+            <strong data-screen-title="2">14 只水彩伙伴 · 42 套皮肤</strong>
+            <span data-screen-desc="2">120Hz 自然呼吸与耳尾微动，18 件手绘瓷铜器物亲手装扮实景工坊。</span>
+          </div>
+        </button>
+
+        <button class="screen-card" type="button" data-screen-idx="3">
+          <div class="screen-media">
+            <img id="screen-img-3" src="./assets/screens/zh-Hans/04-gifts.webp" alt="奢华手绘礼与巨型火箭" loading="lazy" />
+            <span class="screen-zoom-badge" data-i18n="home.zoomHint">放大查看</span>
+          </div>
+          <div class="screen-caption">
+            <strong data-screen-title="3">奢华手绘礼与巨型火箭</strong>
+            <span data-screen-desc="3">烛光夜色工坊中送出 6 款手绘好礼，巨型火箭霸屏升空庆祝克制。</span>
+          </div>
+        </button>
+
+        <button class="screen-card" type="button" data-screen-idx="4">
+          <div class="screen-media">
+            <img id="screen-img-4" src="./assets/screens/zh-Hans/05-cooling.webp" alt="结霜玻璃冷静舱与灵动岛" loading="lazy" />
+            <span class="screen-zoom-badge" data-i18n="home.zoomHint">放大查看</span>
+          </div>
+          <div class="screen-caption">
+            <strong data-screen-title="4">结霜玻璃冷静舱 &amp; 灵动岛</strong>
+            <span data-screen-desc="4">冰霜随倒计时温柔消融，锁屏与灵动岛全天候守护你的冷静期。</span>
+          </div>
+        </button>
+
+        <button class="screen-card" type="button" data-screen-idx="5">
+          <div class="screen-media">
+            <img id="screen-img-5" src="./assets/screens/zh-Hans/06-medals.webp" alt="42 枚白瓷金缮勋章殿堂" loading="lazy" />
+            <span class="screen-zoom-badge" data-i18n="home.zoomHint">放大查看</span>
+          </div>
+          <div class="screen-caption">
+            <strong data-screen-title="5">42 枚白瓷金缮勋章殿堂</strong>
+            <span data-screen-desc="5">立体浮雕瓷金工艺、8 章《光阴手札》与 8 阶炼金术师荣誉段位。</span>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- Six Core Craft Pillars -->
+    <section class="pillars-section shell reveal" aria-label="Six Core Pillars">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="home.pillarsEyebrow">CRAFTED FOR REAL LIFE · 六大原生体验</p>
+        <h2 data-i18n="home.pillarsTitle">不像冰冷的记账表，更像一座替你守住时间的工坊。</h2>
+        <p data-i18n="home.pillarsSub">本地优先架构、丝滑触感与克制审美结合，让“忍住不买”头一次变得有成就感。</p>
+      </div>
+
+      <div class="pillars-grid">
+        <article class="pillar-card"><span class="pillar-num">01</span><h3 data-pillar-title="0">GPU 液态流沙主卡</h3><p data-pillar-desc="0">输入价格瞬间倾泻流金沙漏，配五声音阶瓷触音效与 CoreHaptics 细腻震动，一键标记此刻情绪诱因。</p></article>
+        <article class="pillar-card"><span class="pillar-num">02</span><h3 data-pillar-title="1">结霜冷静舱 &amp; 灵动岛</h3><p data-pillar-desc="1">支持 12 小时至 14 天自定义冷却，霜层随时间融化；桌面/锁屏小组件与灵动岛实时提醒。</p></article>
+        <article class="pillar-card"><span class="pillar-num">03</span><h3 data-pillar-title="2">京都水彩工坊 &amp; 14 萌宠</h3><p data-pillar-desc="2">14 只独立人格伙伴、42 套手绘皮肤、18 件实景摆件与 Lv.1–10 亲笔水彩明信片。</p></article>
+        <article class="pillar-card"><span class="pillar-num">04</span><h3 data-pillar-title="3">42 枚勋章 &amp; 8 章手札</h3><p data-pillar-desc="3">真实克制解锁 42 枚白瓷金缮成就、8 阶段位、7–30 天自律航海与可珍藏的宝石信物柜。</p></article>
+        <article class="pillar-card"><span class="pillar-num">05</span><h3 data-pillar-title="4">6 辑自适应治愈黑胶</h3><p data-pillar-desc="4">晨露、午后、暮色、深夜、雨窗与静室竖琴，每辑配独立手绘唱片封套并随天光轮转。</p></article>
+        <article class="pillar-card"><span class="pillar-num">06</span><h3 data-pillar-title="5">100% 端侧隐私 &amp; 免费 iCloud</h3><p data-pillar-desc="5">情绪年鉴、月报与 Siri 算工时全部在设备本地完成，个人 iCloud 同步永久免费且零广告。</p></article>
+      </div>
+    </section>
+
+    <!-- Editions, Channels & Privacy Seal -->
+    <section class="platforms-section shell reveal" id="channels" aria-label="Platforms and Transparent Editions">
+      <div class="callout-panel">
+        <div>
+          <p class="eyebrow" data-i18n="home.platformsEyebrow">TRANSPARENT EDITIONS &amp; CHANNELS · 权益与平台矩阵</p>
+          <h2 data-i18n="home.platformsTitle">核心功能免费无广告，双版本与 Apple 生态规划清晰透明。</h2>
+          <p data-i18n="home.platformsBody">流沙工时换算、3 个冷静舱位、收支记账、情绪年鉴、全部 42 枚成就、手札第 1–2 章、2 辑黑胶、桌面小组件与 Apple 个人 iCloud 同步均<strong>永久免费且零广告</strong>。可选 Worthii Pro（月订 / 年订 / 一次性永久买断）仅由 Apple StoreKit 2 安全结算。</p>
+
+          <div class="editions-grid">
+            <div class="edition-tile">
+              <strong data-edition-title="0">中国大陆版 · 值得么</strong>
+              <code data-edition-id="0">com.moyu.worthit.cn</code>
+              <small data-edition-desc="0">纯净个人冷静记账与私密感悟手账，含免费 iCloud 同步，不含公开社区上传。</small>
             </div>
-            <div class="edition-box">
-              <strong>GLOBAL EDITION · 国际版 Worthii (com.moyu.worthit)</strong>
-              <small>包含全部核心体验与可选的 Worthii 圈子、好友互动、一对一私聊与友情券。</small>
+            <div class="edition-tile">
+              <strong data-edition-title="1">国际版 · Worthii</strong>
+              <code data-edition-id="1">com.moyu.worthit</code>
+              <small data-edition-desc="1">完整核心体验 + 可选 Worthii 圈子审判庭、好友互评、1 对 1 私聊与友情券。</small>
             </div>
+          </div>
+
+          <div class="channel-dock" aria-label="Bottom Download Channels">
+            <a class="channel-btn live-global" href="https://apps.apple.com/app/id6758259130" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-1.15 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33"/></svg>
+              <span class="channel-btn-text">
+                <small data-i18n="channels.globalSmall">App Store · 国际版</small>
+                <strong data-i18n="channels.globalMain">下载 Worthii</strong>
+              </span>
+            </a>
+
+            <a class="channel-btn live-cn" href="https://apps.apple.com/cn/app/id6759552701" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-1.15 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33"/></svg>
+              <span class="channel-btn-text">
+                <small data-i18n="channels.cnSmall">App Store · 中国大陆</small>
+                <strong data-i18n="channels.cnMain">下载 值得么</strong>
+              </span>
+            </a>
+
+            <div class="planned-anchor">
+              <button class="channel-btn planned" type="button" aria-expanded="false" aria-describedby="macos-tip-foot">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>
+                <span class="channel-btn-text">
+                  <small data-i18n="channels.macSmall">macOS 桌面版</small>
+                  <strong><span data-i18n="channels.macMain">macOS</span> <span class="planned-tag" data-i18n="channels.macBadge">规划中</span></strong>
+                </span>
+              </button>
+              <div id="macos-tip-foot" class="planned-tooltip" role="tooltip">
+                <strong data-i18n="channels.macTipTitle">macOS 桌面端 · 规划中</strong>
+                <p data-i18n="channels.macTipBody">macOS 原生版已在工坊路线图上排期，暂未上架。正式发布当天，这里会第一时间亮起并同步开放下载。</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="watch-strip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="6" width="10" height="12" rx="3"/><path d="M9 6V3h6v3M9 18v3h6v-3"/></svg>
+            <span data-i18n="home.watchNote">Apple 生态延展：当前已正式上架 iPhone &amp; iPad；macOS 桌面端与 Apple Watch 腕上冷静伴侣均在原生路线规划中，绝不套壳敷衍。</span>
           </div>
         </div>
 
-        <div class="ceramic-seal" aria-label="隐私与零广告承诺印章">
-          <span>本地优先 · 零追踪</span>
-          <strong>ZERO ADS<br />LOCAL FIRST</strong>
-          <small>NSPrivacyTracking = false<br />免费 iCloud 私有同步</small>
+        <div class="kintsugi-seal" aria-label="Privacy and Zero Ads Promise">
+          <img src="./assets/atelier/wax-seal.webp" alt="" width="72" height="72" loading="lazy" />
+          <span data-i18n="home.sealTop">本地优先 · 零跨应用追踪</span>
+          <strong data-i18n="home.sealMain">ZERO ADS<br />LOCAL FIRST</strong>
+          <small data-i18n="home.sealSub">NSPrivacyTracking = false<br />免费 iCloud PrivateDB</small>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer shell">
-    <span>© 2026 Worthii · 值得么</span>
-    <nav aria-label="页脚导航">
-      <a href="./privacy/">隐私政策 · Privacy</a>
-      <a href="./support/">使用支持 · Support</a>
-      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Apple Standard EULA</a>
-      <a href="mailto:moyuziya@163.com?subject=Worthii%20Support">联系 · Contact</a>
-    </nav>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div class="footer-brand">
+        <strong data-i18n="footer.copy">© 2026 Worthii · 值得么 · Kyoto Ceramic Studio</strong>
+        <small data-i18n="footer.tagline">零广告 · 本地优先 · 免费 iCloud 同步</small>
+      </div>
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="./" data-i18n="footer.home">首页</a>
+        <a href="./support/" data-i18n="footer.support">使用支持</a>
+        <a href="./privacy/" data-i18n="footer.privacy">隐私政策</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer" data-i18n="footer.eula">Apple 标准 EULA</a>
+        <a href="mailto:moyuziya@163.com?subject=Worthii%20Support" data-i18n="footer.contact">联系我们</a>
+      </nav>
+    </div>
   </footer>
 
-  <script>
-    (function () {
-      var priceEl = document.getElementById("calc-price");
-      var salaryEl = document.getElementById("calc-salary");
-      var outHours = document.getElementById("out-hours");
-      var outDetail = document.getElementById("out-detail");
-      var outBar = document.getElementById("out-bar");
-      var outVerdict = document.getElementById("out-verdict");
-      var presets = document.querySelectorAll(".preset-btn");
+  <!-- Fullscreen Lightbox for Localized 2.1 Screenshots -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Screenshot Zoom Viewer">
+    <div class="lightbox-dialog">
+      <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close Lightbox">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="./assets/screens/zh-Hans/01-hours.webp" alt="" />
+      </div>
+      <div class="lightbox-meta">
+        <span id="lightbox-counter" class="lightbox-counter">WORTHII 2.1 · 1 / 6</span>
+        <h3 id="lightbox-title">流沙工时主卡 · 光阴瓷釉</h3>
+        <p id="lightbox-desc">3 秒把标价换算成真实工作日，水彩小柴在右上角实时给出清醒建议。</p>
+        <div class="lightbox-nav">
+          <button id="lightbox-prev" class="lightbox-btn" type="button" aria-label="Previous Screenshot">←</button>
+          <button id="lightbox-next" class="lightbox-btn" type="button" aria-label="Next Screenshot">→</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
-      function update() {
-        var price = Math.max(0, parseFloat(priceEl.value) || 0);
-        var salary = Math.max(100, parseFloat(salaryEl.value) || 12000);
-        var hourly = salary / (22 * 8);
-        var hours = price / hourly;
-        var days = hours / 8;
-        var pct = (price / salary) * 100;
-
-        if (hours < 1) {
-          outHours.textContent = Math.max(1, Math.round(hours * 60)) + " 分钟";
-        } else {
-          outHours.textContent = hours.toFixed(1) + " 小时";
-        }
-        outDetail.textContent =
-          "约 " + days.toFixed(1) + " 个工作日 · 占月薪 " + pct.toFixed(1) + "%（时薪参考 " + hourly.toFixed(1) + "）";
-
-        var fill = Math.min(100, Math.max(4, pct));
-        outBar.style.width = fill.toFixed(1) + "%";
-
-        if (hours < 2) {
-          outVerdict.textContent = "小额愉悦消费：不到两小时的轻盈开销，开心享用就好，顺手记一笔也很治愈。";
-        } else if (hours < 16) {
-          outVerdict.textContent = "建议放进结霜冷静舱 24 小时：睡一觉醒来如果依然心动，再优雅下单也不迟。";
-        } else if (hours < 48) {
-          outVerdict.textContent = "放入结霜玻璃冷静舱 48 小时：这相当于你几天专注工作的时间；如果决定放弃，立刻铸造一枚「时光信物」。";
-        } else {
-          outVerdict.textContent = "重磅决策提醒（超过 1 周工时）：建议开启 7 天冷静舱并记录此刻情绪诱因，把人生时间留给真正热爱的事物。";
-        }
-      }
-
-      presets.forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          presets.forEach(function (b) { b.classList.remove("active"); });
-          btn.classList.add("active");
-          priceEl.value = btn.getAttribute("data-price");
-          update();
-        });
-      });
-
-      priceEl.addEventListener("input", function () {
-        presets.forEach(function (b) { b.classList.remove("active"); });
-        update();
-      });
-      salaryEl.addEventListener("input", update);
-      update();
-    })();
-  </script>
+  <script src="./i18n.js"></script>
+  <script src="./site.js"></script>
 </body>
 </html>
