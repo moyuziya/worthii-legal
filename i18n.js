@@ -318,6 +318,7 @@ window.WORTHII_I18N = {
         { label: "隐私架构", html: "100% 本地优先 · 免费 Apple iCloud PrivateDB · <code>NSPrivacyTracking = false</code> · 零第三方广告或统计 SDK" },
         { label: "国际版 App Store", html: "<a href='https://apps.apple.com/app/apple-store/id6758259130?pt=128446670&ct=worthii_us_site_press&mt=8' target='_blank' rel='noopener noreferrer'>Worthii Global（id6758259130）</a> · <code>com.moyu.worthit</code>" },
         { label: "中国大陆 App Store", html: "<a href='https://apps.apple.com/cn/app/apple-store/id6759552701?pt=128446670&ct=worthii_cn_site_press&mt=8' target='_blank' rel='noopener noreferrer'>值得么 中国大陆版（id6759552701）</a> · <code>com.moyu.worthit.cn</code>" },
+        { label: "官方 Pro 体验码", html: "1 个月免费体验（到期自动取消不续费）：国区 <a href='https://apps.apple.com/redeem?ctx=offercodes&id=6759552701&code=ZHIDEME2026' target='_blank' rel='noopener noreferrer'><code>ZHIDEME2026</code></a> · 海外 <a href='https://apps.apple.com/redeem?ctx=offercodes&id=6758259130&code=WORTHII2026' target='_blank' rel='noopener noreferrer'><code>WORTHII2026</code></a>" },
         { label: "媒体与评测联络", html: "<a href='mailto:moyuziya@163.com?subject=Worthii%202.1%20Press%20Inquiry'>moyuziya@163.com</a>" }
       ],
       pitchEyebrow: "STORY PITCH · 一键复制导语",
@@ -700,6 +701,7 @@ window.WORTHII_I18N = {
         { label: "Privacy", html: "100% Local-First · Free Apple iCloud PrivateDB · <code>NSPrivacyTracking = false</code> · Zero Ad/Analytics SDKs" },
         { label: "App Store (Global)", html: "<a href='https://apps.apple.com/app/apple-store/id6758259130?pt=128446670&ct=worthii_us_site_press&mt=8' target='_blank' rel='noopener noreferrer'>Worthii Global (id6758259130)</a> · <code>com.moyu.worthit</code>" },
         { label: "App Store (China)", html: "<a href='https://apps.apple.com/cn/app/apple-store/id6759552701?pt=128446670&ct=worthii_cn_site_press&mt=8' target='_blank' rel='noopener noreferrer'>值得么 Mainland China (id6759552701)</a> · <code>com.moyu.worthit.cn</code>" },
+        { label: "1-Month Pro Pass", html: "Official Apple Offer Code (auto-renew OFF): Global <a href='https://apps.apple.com/redeem?ctx=offercodes&id=6758259130&code=WORTHII2026' target='_blank' rel='noopener noreferrer'><code>WORTHII2026</code></a> · China <a href='https://apps.apple.com/redeem?ctx=offercodes&id=6759552701&code=ZHIDEME2026' target='_blank' rel='noopener noreferrer'><code>ZHIDEME2026</code></a>" },
         { label: "Press & Review Desk", html: "<a href='mailto:moyuziya@163.com?subject=Worthii%202.1%20Press%20Inquiry'>moyuziya@163.com</a>" }
       ],
       pitchEyebrow: "COPY-READY STORY PITCH",
@@ -1082,6 +1084,7 @@ window.WORTHII_I18N = {
         { label: "프라이버시", html: "100% 로컬 우선 · 무료 Apple iCloud PrivateDB · <code>NSPrivacyTracking = false</code> · 제3자 광고/분석 SDK 없음" },
         { label: "App Store (글로벌)", html: "<a href='https://apps.apple.com/app/apple-store/id6758259130?pt=128446670&ct=worthii_us_site_press&mt=8' target='_blank' rel='noopener noreferrer'>Worthii Global (id6758259130)</a> · <code>com.moyu.worthit</code>" },
         { label: "App Store (중국)", html: "<a href='https://apps.apple.com/cn/app/apple-store/id6759552701?pt=128446670&ct=worthii_cn_site_press&mt=8' target='_blank' rel='noopener noreferrer'>值得么 China Edition (id6759552701)</a> · <code>com.moyu.worthit.cn</code>" },
+        { label: "공식 1개월 Pro 패스", html: "Apple 공식 오퍼 코드 (자동 갱신 꺼짐): 글로벌 <a href='https://apps.apple.com/redeem?ctx=offercodes&id=6758259130&code=WORTHII2026' target='_blank' rel='noopener noreferrer'><code>WORTHII2026</code></a> · 중국 <a href='https://apps.apple.com/redeem?ctx=offercodes&id=6759552701&code=ZHIDEME2026' target='_blank' rel='noopener noreferrer'><code>ZHIDEME2026</code></a>" },
         { label: "보도 · 리뷰 문의", html: "<a href='mailto:moyuziya@163.com?subject=Worthii%202.1%20Press%20Inquiry'>moyuziya@163.com</a>" }
       ],
       pitchEyebrow: "COPY-READY STORY PITCH",
@@ -1464,6 +1467,7 @@ window.WORTHII_I18N = {
         { label: "プライバシー設計", html: "100% ローカル優先・無料 Apple iCloud PrivateDB・<code>NSPrivacyTracking = false</code>・第三者広告/分析SDK不使用" },
         { label: "App Store（グローバル）", html: "<a href='https://apps.apple.com/app/apple-store/id6758259130?pt=128446670&ct=worthii_us_site_press&mt=8' target='_blank' rel='noopener noreferrer'>Worthii Global（id6758259130）</a> · <code>com.moyu.worthit</code>" },
         { label: "App Store（中国本土）", html: "<a href='https://apps.apple.com/cn/app/apple-store/id6759552701?pt=128446670&ct=worthii_cn_site_press&mt=8' target='_blank' rel='noopener noreferrer'>值得么 中国本土版（id6759552701）</a> · <code>com.moyu.worthit.cn</code>" },
+        { label: "公式 1ヶ月 Pro パス", html: "Apple 公式オファーコード（自動更新オフ）：グローバル <a href='https://apps.apple.com/redeem?ctx=offercodes&id=6758259130&code=WORTHII2026' target='_blank' rel='noopener noreferrer'><code>WORTHII2026</code></a> ・中国本土 <a href='https://apps.apple.com/redeem?ctx=offercodes&id=6759552701&code=ZHIDEME2026' target='_blank' rel='noopener noreferrer'><code>ZHIDEME2026</code></a>" },
         { label: "取材・レビュー窓口", html: "<a href='mailto:moyuziya@163.com?subject=Worthii%202.1%20Press%20Inquiry'>moyuziya@163.com</a>" }
       ],
       pitchEyebrow: "COPY-READY STORY PITCH",
@@ -1846,6 +1850,7 @@ window.WORTHII_I18N = {
         { label: "隱私架構", html: "100% 裝置本機優先 · 免費 Apple iCloud PrivateDB · <code>NSPrivacyTracking = false</code> · 零第三方廣告與分析 SDK" },
         { label: "App Store（國際版）", html: "<a href='https://apps.apple.com/app/apple-store/id6758259130?pt=128446670&ct=worthii_us_site_press&mt=8' target='_blank' rel='noopener noreferrer'>Worthii Global（id6758259130）</a> · <code>com.moyu.worthit</code>" },
         { label: "App Store（大陸版）", html: "<a href='https://apps.apple.com/cn/app/apple-store/id6759552701?pt=128446670&ct=worthii_cn_site_press&mt=8' target='_blank' rel='noopener noreferrer'>值得么 中國大陸版（id6759552701）</a> · <code>com.moyu.worthit.cn</code>" },
+        { label: "官方 Pro 體驗碼", html: "1 個月免費體驗（到期自動取消不續訂）：國際版 <a href='https://apps.apple.com/redeem?ctx=offercodes&id=6758259130&code=WORTHII2026' target='_blank' rel='noopener noreferrer'><code>WORTHII2026</code></a> · 大陸版 <a href='https://apps.apple.com/redeem?ctx=offercodes&id=6759552701&code=ZHIDEME2026' target='_blank' rel='noopener noreferrer'><code>ZHIDEME2026</code></a>" },
         { label: "媒體與評測窗口", html: "<a href='mailto:moyuziya@163.com?subject=Worthii%202.1%20Press%20Inquiry'>moyuziya@163.com</a>" }
       ],
       pitchEyebrow: "COPY-READY STORY PITCH · 一鍵複製導語",
