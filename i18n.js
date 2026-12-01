@@ -8,7 +8,7 @@ window.WORTHII_I18N = {
     htmlLang: "zh-Hans",
     brandName: "值得么 · Worthii",
     brandSub: "Kyoto Ceramic · Time Atelier",
-    nav: { home: "首页", support: "支持", privacy: "隐私" },
+    nav: { home: "首页", press: "媒体包", support: "支持", privacy: "隐私" },
     audio: {
       mutedLabel: "声景 · 静音",
       playingLabel: "黑胶播放中",
@@ -163,16 +163,62 @@ window.WORTHII_I18N = {
       watchNote: "Apple 生态延展：当前已正式上架 iPhone & iPad；macOS 桌面端与 Apple Watch 腕上冷静伴侣均在原生路线规划中，绝不套壳敷衍。",
       sealTop: "本地优先 · 零跨应用追踪",
       sealMain: "ZERO ADS<br />LOCAL FIRST",
-      sealSub: "NSPrivacyTracking = false<br />免费 iCloud PrivateDB"
+      sealSub: "NSPrivacyTracking = false<br />免费 iCloud PrivateDB",
+
+      preview: {
+        eyebrow: "LIVE 2.1 VIDEO PREVIEW · 真机动态预告",
+        title: "30 秒直击 2.1 真机体验，看清每一帧瓷釉细节。",
+        lead: "不拼概念图，直接看 iPhone 上跑出来的流沙沙漏、结霜冷静舱与京都水彩工坊。切换语言会自动同步对应版本实录。",
+        reelZh: "Worthii 2.1 中文实机预告 · 540p H.264",
+        reelEn: "Worthii 2.1 English Live Preview · 540p H.264",
+        audioHint: "视频出声时会自动暂停工坊黑胶声景，互不串音",
+        highlights: [
+          { title: "3 秒把标价倒进流沙沙漏", desc: "键入金额即刻换算成真实工时与工作日，柴犬糯米在右上角实时给出一句大实话。" },
+          { title: "结霜冷静舱 + 灵动岛守护", desc: "犹豫的商品一键封进 12 小时至 14 天冰霜倒计时，锁屏与灵动岛陪你等热头降下来。" },
+          { title: "14 只水彩伙伴与 42 枚白瓷金缮勋章", desc: "每忍住一次冲动就凝结宝石与窑变勋章，100% 端侧隐私且免费 iCloud 同步。" }
+        ]
+      },
+
+      portfolio: {
+        eyebrow: "YU MO AI LAB · 墨羽工作室原生矩阵",
+        title: "同一座独立工坊，三件不同心境的 Apple 原生作品。",
+        sub: "从帮荷包清醒的京都瓷釉工坊，到 1897 荒野油画卡牌与 0 元点大餐的声景解压玩具，全部坚持零套壳手绘打磨。",
+        currentBadge: "当前浏览",
+        visitSite: "访问官网",
+        appStore: "App Store",
+        pressKit: "媒体资料包",
+        watchPreview: "看 2.1 实机视频",
+        items: [
+          {
+            genre: "理性消费 · 京都瓷釉工坊",
+            title: "值得么 · Worthii 2.1",
+            desc: "下单前 3 秒算清真实工时，搭配结霜冷静舱、14 只水彩萌宠与 42 枚白瓷金缮勋章。零广告、免费 iCloud。"
+          },
+          {
+            genre: "油画卡牌生存 · 策略建造",
+            title: "堆叠传说 · Stacking Legends",
+            desc: "1897 边境荒野里的手绘油画卡牌工坊：叠牌开荒、点亮火炉与火车桥，在寒夜里建起自己的聚落。"
+          },
+          {
+            genre: "声景解压玩具 · 0 元点大餐",
+            title: "外卖呢 · Takeout Odyssey",
+            desc: "深夜嘴馋又不想花钱？零元痛快下单 ¥28,888 满桌夜宵，配治愈雨声、拟真餐具音与轻 Lo-Fi 过足眼瘾。"
+          }
+        ]
+      }
     },
     footer: {
-      copy: "© 2026 Worthii · 值得么 · Kyoto Ceramic Studio",
+      copy: "© 2026 Worthii · 值得么 · YU MO AI LAB",
       tagline: "零广告 · 本地优先 · 免费 iCloud 同步",
       home: "首页",
+      press: "媒体包",
       support: "使用支持",
       privacy: "隐私政策",
       eula: "Apple 标准 EULA",
-      contact: "联系我们"
+      contact: "联系我们",
+      socialLabel: "YU MO AI LAB · 墨羽工作室官方认证频道",
+      douyinChip: "抖音 · 990588775",
+      douyinCopied: "已复制抖音号 990588775（墨羽AI实验室）"
     },
     privacy: {
       title: "隐私政策 · 值得么 Worthii",
@@ -250,7 +296,84 @@ window.WORTHII_I18N = {
       copyBtn: "复制邮箱 moyuziya@163.com",
       copiedMsg: "已复制 moyuziya@163.com 到剪贴板",
       deskBtn: "打开网页工单中心",
-      privacyLink: "查看隐私政策"
+      privacyLink: "查看隐私政策",
+      socialTitle: "YU MO AI LAB · 官方创作者与工作室频道"
+    },
+    press: {
+      title: "媒体资料包 · Press Kit · 值得么 Worthii 2.1",
+      description: "值得么 / Worthii 2.1 官方媒体与创作者资料包：核验档案、一键复制报道导语、高清图标与主视觉、多语言实屏图及双语实机预告视频直接下载。",
+      eyebrow: "OFFICIAL PRESS & CREATOR KIT · 媒体与创作者资料包",
+      h1: "值得么 · Worthii 2.1 媒体资料包",
+      lead: "给编辑、科技博主、UP 主与设计策展人准备的一站式素材库：包含核验产品档案、一键可复制的选题导语、高清无水印视觉、五语种 2.1 真机实屏及竖屏 App Store 预告视频。",
+      copyEmailBtn: "复制媒体联系邮箱 moyuziya@163.com",
+      copiedEmail: "已复制媒体邮箱 moyuziya@163.com",
+      factsEyebrow: "FACT SHEET · 核验档案",
+      factsTitle: "产品核心事实表",
+      facts: [
+        { label: "应用名称", html: "<strong>值得么 · Worthii</strong>（当前版本 v2.1）" },
+        { label: "开发工作室", html: "<strong>YU MO AI LAB / 墨羽工作室</strong>（曾泽竞 / Zejing Ceng）" },
+        { label: "平台支持", html: "iPhone &amp; iPadOS <strong>现已正式上架</strong>；macOS 桌面端与 Apple Watch 伴侣规划中" },
+        { label: "商业模式", html: "核心功能<strong>永久免费且零广告</strong> + 可选 Worthii Pro（月订 / 年订 / 一次性永久买断，Apple StoreKit 2 原生结算）" },
+        { label: "支持语言", html: "5 语种原生独立撰稿（简体中文 / English / 한국어 / 日本語 / 繁體中文）" },
+        { label: "隐私架构", html: "100% 本地优先 · 免费 Apple iCloud PrivateDB · <code>NSPrivacyTracking = false</code> · 零第三方广告或统计 SDK" },
+        { label: "国际版 App Store", html: "<a href='https://apps.apple.com/app/apple-store/id6758259130?pt=128446670&ct=worthii_us_site_press&mt=8' target='_blank' rel='noopener noreferrer'>Worthii Global（id6758259130）</a> · <code>com.moyu.worthit</code>" },
+        { label: "中国大陆 App Store", html: "<a href='https://apps.apple.com/cn/app/apple-store/id6759552701?pt=128446670&ct=worthii_cn_site_press&mt=8' target='_blank' rel='noopener noreferrer'>值得么 中国大陆版（id6759552701）</a> · <code>com.moyu.worthit.cn</code>" },
+        { label: "媒体与评测联络", html: "<a href='mailto:moyuziya@163.com?subject=Worthii%202.1%20Press%20Inquiry'>moyuziya@163.com</a>" }
+      ],
+      pitchEyebrow: "STORY PITCH · 一键复制导语",
+      pitchTitle: "可直接引用的报道文案与亮点",
+      pitchLabel: "核心导语 · ELEVATOR PITCH",
+      pitchText: "大多数记账软件只在钱花完之后提醒你超支。值得么（Worthii 2.1）把理性防线提前到下单前 3 秒：把任何商品标价倒进液态流沙沙漏，直接换算成你的真实工作小时与工作日；犹豫不决就封进 12 小时到 14 天的结霜玻璃冷静舱，让灵动岛和 14 只京都水彩萌宠替你守住时间。每忍住一次冲动，都会凝结成切面宝石与 42 枚白瓷金缮勋章。应用现已登陆 iPhone 与 iPad，核心功能免费无广告，采用本地优先架构（NSPrivacyTracking = false）并提供免费 Apple iCloud 同步。",
+      copyPitchBtn: "复制完整导语",
+      copiedPitch: "已复制媒体导语到剪贴板",
+      anglesLabel: "值得报道的 4 个切入点 · STORY ANGLES",
+      angles: [
+        { lead: "反内疚的理性消费设计：", text: "用真实工时替代说教式预算红字，让「忍住不买」成为有收集感与仪式感的正反馈。" },
+        { lead: "京都水彩与白瓷金缮审美：", text: "2.1 全面告别系统通用图标，实装 14 只水彩伙伴、42 套手绘皮肤、42 枚 3D 窑变金缮勋章与 6 辑黑胶声景。" },
+        { lead: "iOS 深度原生体验：", text: "120Hz 呼吸动效、GPU 液态流沙、CoreHaptics 瓷触震动、结霜灵动岛、锁屏小组件与离线 Siri 算工时。" },
+        { lead: "克制商业与零追踪隐私：", text: "不绑银行卡、零广告 SDK、零外部 AI 上传、免费个人 iCloud 同步，可选 Pro 含一次性永久买断。" }
+      ],
+      copyAnglesBtn: "复制 4 条核心亮点",
+      copiedAngles: "已复制核心亮点到剪贴板",
+      assetsEyebrow: "DIRECT-DOWNLOAD ASSETS · 高清媒体素材直下",
+      assetsTitle: "点击即可保存原档，免登录免网盘",
+      assetsSub: "所有图标、主视觉、角色器物、多语言实屏图与双语预告视频均已整理为可直接用于文章配图、视频封面与剪辑的高清文件。",
+      downloadBtn: "下载原档",
+      groupCore: "应用图标与旗舰主视觉",
+      groupCoreSub: "PNG / WebP / 1200×630 OG 横幅",
+      coreAssets: [
+        { title: "App 图标 · 浅色瓷釉版", meta: "PNG · 1024×1024 透明圆角适配" },
+        { title: "App 图标 · 深色黑曜石版", meta: "PNG · 1024×1024 暗色主视觉" },
+        { title: "京都水彩工坊主视觉", meta: "WebP · 宽幅 Hero 器物陈列" },
+        { title: "星夜烛光双宠主视觉", meta: "WebP · 夜色工坊与沙漏" },
+        { title: "社交分享 / 专栏头图", meta: "JPG · 1200×630 标准 OG 比例" }
+      ],
+      groupVideos: "Worthii 2.1 真机竖屏预告视频",
+      groupVideosSub: "540×1170 · H.264 MP4（+faststart）",
+      videoAssets: [
+        { title: "国际版英文实机预告（EN）", desc: "完整展示 2.1 英文界面工时换算、冷却舱与水彩工坊，适合 YouTube Shorts / TikTok / X 引用。", dl: "下载 preview-en.mp4" },
+        { title: "中文实机预告（ZH）", desc: "完整展示 2.1 中文界面人民币工时主卡、结霜冷静舱与勋章墙，适合 B 站 / 抖音 / 小红书引用。", dl: "下载 preview-zh.mp4" }
+      ],
+      groupArt: "旗舰京都水彩萌宠与白瓷金缮勋章",
+      groupArtSub: "适合做视频贴纸、封面元素与评测配图",
+      artAssets: [
+        { title: "柴犬 · 糯米（羽织）", meta: "京都水彩角色原画 · WebP" },
+        { title: "雪狐 · 栖月（针织）", meta: "京都水彩角色原画 · WebP" },
+        { title: "水豚 · 橘柚（经典）", meta: "京都水彩角色原画 · WebP" },
+        { title: "翼时金缮宗师（8 阶）", meta: "3D 白瓷金缮勋章 · WebP" },
+        { title: "光阴皇冠勋章", meta: "瓷金浮雕里程碑 · WebP" },
+        { title: "流金沙漏勋章", meta: "青瓷黄铜核心勋章 · WebP" }
+      ],
+      groupScreens: "五语种 2.1 iOS 真机实屏图",
+      groupScreensSub: "切换顶部语言即可同步切换 6 张对应语种原图下载",
+      rightsEyebrow: "USAGE RIGHTS & REVIEW CODES · 授权与评测码",
+      rightsTitle: "创作者素材授权与媒体评测支持",
+      rightsBoxTitle: "免版税媒体与创作者使用授权",
+      rightsBoxBody: "欢迎所有科技媒体、独立评测人、Newsletter 作者、YouTube / B 站 / 抖音 / TikTok / 小红书创作者在新闻报道、图文评测、视频混剪与封面制作中免费使用本页全部图标、截图、主视觉、角色勋章与预告视频，仅需保留「值得么 / Worthii（YU MO AI LAB）」署名，不得用于误导性商业广告或二次售卖素材包。",
+      reviewBoxTitle: "申请 Pro 永久版评测码 / 开发者专访",
+      reviewBoxBody: "如果你正在筹备深度评测、年度好物盘点或独立开发者访谈，欢迎直接写信告知你的频道链接或媒体名称。我们会尽快奉上 Worthii Pro 媒体评测兑换码、补充高分辨率透明 PNG，并配合产品设计思路问答。",
+      reviewBtn: "发邮件申请评测码",
+      socialTitle: "YU MO AI LAB · 官方创作者认证频道"
     },
     notfound: {
       title: "页面走失了 · 值得么 Worthii",
@@ -267,7 +390,7 @@ window.WORTHII_I18N = {
     htmlLang: "en",
     brandName: "Worthii · 值得么",
     brandSub: "Kyoto Ceramic · Time Atelier",
-    nav: { home: "Home", support: "Support", privacy: "Privacy" },
+    nav: { home: "Home", press: "Press", support: "Support", privacy: "Privacy" },
     audio: {
       mutedLabel: "Audio · Off",
       playingLabel: "Vinyl Playing",
@@ -422,16 +545,62 @@ window.WORTHII_I18N = {
       watchNote: "Apple Ecosystem Roadmap: Live today on iPhone & iPad; native macOS desktop edition and Apple Watch cooldown companion are planned natively—no lazy ports.",
       sealTop: "LOCAL-FIRST · ZERO TRACKING",
       sealMain: "ZERO ADS<br />LOCAL FIRST",
-      sealSub: "NSPrivacyTracking = false<br />Free iCloud PrivateDB"
+      sealSub: "NSPrivacyTracking = false<br />Free iCloud PrivateDB",
+
+      preview: {
+        eyebrow: "LIVE 2.1 VIDEO PREVIEW · REAL iOS BUILD",
+        title: "Watch Worthii 2.1 in motion—every grain of sand, zero mockups.",
+        lead: "Captured straight from iPhone: molten-gold work-hour math, frosted glass Cooling Pods, and Kyoto-watercolor craft. Switch languages to swap the localized App Store preview reel automatically.",
+        reelZh: "Worthii 2.1 Chinese Live Preview · 540p H.264",
+        reelEn: "Worthii 2.1 English Live Preview · 540p H.264",
+        audioHint: "Playing with sound automatically pauses the atelier vinyl soundtrack",
+        highlights: [
+          { title: "3-second work-hour conversion", desc: "Type any price to watch molten sand measure exact hours and workdays while Nomi the Shiba weighs in." },
+          { title: "Frosted Cooling Pods + Dynamic Island", desc: "Freeze a craving for 12 hours to 14 days—frost melts across your Lock Screen and Dynamic Island." },
+          { title: "14 watercolor companions & 42 kintsugi medals", desc: "Turn resisted buys into faceted gems and kiln-glazed medals with local-first privacy and free iCloud sync." }
+        ]
+      },
+
+      portfolio: {
+        eyebrow: "YU MO AI LAB · STUDIO PORTFOLIO",
+        title: "One independent studio. Three tactile native worlds.",
+        sub: "From a Kyoto porcelain spending atelier to an 1897 oil-painted frontier card sim and a zero-spend ASMR feast toy—handcrafted with zero generic filler.",
+        currentBadge: "Currently Viewing",
+        visitSite: "Official Site",
+        appStore: "App Store",
+        pressKit: "Press Kit",
+        watchPreview: "Watch 2.1 Preview",
+        items: [
+          {
+            genre: "Mindful Spending · Kyoto Atelier",
+            title: "Worthii · 值得么 2.1",
+            desc: "Translate price tags into real work hours in 3 seconds, paired with frosted Cooling Pods, 14 watercolor companions, and 42 kintsugi medals."
+          },
+          {
+            genre: "Oil-Painted Card Survival · Strategy",
+            title: "Stacking Legends: Card Craft",
+            desc: "An 1897 frontier card-stacking workshop painted in warm oils: spark furnaces, bridge mountain rails, and build a living homestead."
+          },
+          {
+            genre: "Cozy Audio Toy · Zero-Spend",
+            title: "Takeout Odyssey · 外卖呢",
+            desc: "Craving a late-night banquet without touching your wallet? Order lavish virtual feasts accompanied by rain foley, clinking bowls, and warm lo-fi."
+          }
+        ]
+      }
     },
     footer: {
-      copy: "© 2026 Worthii · 值得么 · Kyoto Ceramic Studio",
+      copy: "© 2026 Worthii · 值得么 · YU MO AI LAB",
       tagline: "Zero Ads · Local-First · Free iCloud Sync",
       home: "Home",
+      press: "Press Kit",
       support: "Support",
       privacy: "Privacy",
       eula: "Apple Standard EULA",
-      contact: "Contact"
+      contact: "Contact",
+      socialLabel: "YU MO AI LAB · Verified Official Channels",
+      douyinChip: "Douyin · 990588775",
+      douyinCopied: "Copied Douyin ID 990588775"
     },
     privacy: {
       title: "Privacy Policy · Worthii",
@@ -509,7 +678,84 @@ window.WORTHII_I18N = {
       copyBtn: "Copy moyuziya@163.com",
       copiedMsg: "Copied moyuziya@163.com to clipboard",
       deskBtn: "Open Support Desk",
-      privacyLink: "Read Privacy Policy"
+      privacyLink: "Read Privacy Policy",
+      socialTitle: "YU MO AI LAB · Verified Creator & Studio Channels"
+    },
+    press: {
+      title: "Press Kit · Worthii 2.1 Media & Creator Assets",
+      description: "Official Worthii 2.1 press kit by YU MO AI LAB: verified fact sheet, 1-click copyable story pitch, high-resolution icons, Kyoto key art, 5-language screenshots, and vertical H.264 preview videos.",
+      eyebrow: "OFFICIAL PRESS & CREATOR KIT",
+      h1: "Worthii 2.1 Press & Media Kit",
+      lead: "Everything journalists, reviewers, curators, and video creators need in one calm sheet—verified product facts, copy-ready editorial pitches, direct-download key art, 5-language 2.1 screenshots, and real iOS preview videos.",
+      copyEmailBtn: "Copy Press Email moyuziya@163.com",
+      copiedEmail: "Copied moyuziya@163.com to clipboard",
+      factsEyebrow: "FACT SHEET",
+      factsTitle: "Verified Product Profile",
+      facts: [
+        { label: "App Name", html: "<strong>Worthii</strong> / 值得么 (Release v2.1)" },
+        { label: "Studio", html: "<strong>YU MO AI LAB / 墨羽工作室</strong> (Zejing Ceng)" },
+        { label: "Platforms", html: "iPhone &amp; iPadOS <strong>Live on App Store</strong>; native macOS &amp; Apple Watch planned" },
+        { label: "Monetization", html: "<strong>Free Core Forever (Zero Ads)</strong> + Optional Worthii Pro (Monthly / Yearly / One-Time Lifetime via Apple StoreKit 2)" },
+        { label: "Languages", html: "5+ Native Authored Locales (English, Simplified Chinese, Korean, Japanese, Traditional Chinese)" },
+        { label: "Privacy", html: "100% Local-First · Free Apple iCloud PrivateDB · <code>NSPrivacyTracking = false</code> · Zero Ad/Analytics SDKs" },
+        { label: "App Store (Global)", html: "<a href='https://apps.apple.com/app/apple-store/id6758259130?pt=128446670&ct=worthii_us_site_press&mt=8' target='_blank' rel='noopener noreferrer'>Worthii Global (id6758259130)</a> · <code>com.moyu.worthit</code>" },
+        { label: "App Store (China)", html: "<a href='https://apps.apple.com/cn/app/apple-store/id6759552701?pt=128446670&ct=worthii_cn_site_press&mt=8' target='_blank' rel='noopener noreferrer'>值得么 Mainland China (id6759552701)</a> · <code>com.moyu.worthit.cn</code>" },
+        { label: "Press & Review Desk", html: "<a href='mailto:moyuziya@163.com?subject=Worthii%202.1%20Press%20Inquiry'>moyuziya@163.com</a>" }
+      ],
+      pitchEyebrow: "COPY-READY STORY PITCH",
+      pitchTitle: "Editorial Boilerplate & Key Angles",
+      pitchLabel: "ELEVATOR PITCH",
+      pitchText: "Most budgeting apps scold you only after an impulse buy hits your card. Worthii 2.1 steps in three seconds before checkout: drop any price tag into a liquid-sand hourglass to see how many real work hours and workdays it costs. Still tempted? Seal it inside a frosted glass Cooling Pod for 12 hours to 14 days while Dynamic Island and 14 hand-painted Kyoto-watercolor companions hold the line. Every resisted urge crystallizes into a faceted gem and unlocks 42 kiln-glazed porcelain kintsugi medals. Live now on iPhone and iPad with free core features, zero ads, local-first privacy (NSPrivacyTracking = false), and free Apple iCloud sync.",
+      copyPitchBtn: "Copy Story Pitch",
+      copiedPitch: "Copied story pitch to clipboard",
+      anglesLabel: "4 EDITORIAL STORY ANGLES",
+      angles: [
+        { lead: "Anti-guilt behavioral design:", text: "Replaces red-ink scolding with tangible work-hour clarity and rewarding keepsake collection when you choose not to buy." },
+        { lead: "Kyoto watercolor & kintsugi craft:", text: "Version 2.1 eliminates generic UI icons across 14 companions, 42 skins, 42 3D porcelain kintsugi medals, and 6 vinyl soundscapes." },
+        { lead: "Deep Apple-native tactility:", text: "120Hz breathing animations, GPU liquid sand, CoreHaptics ceramic chimes, frosted Dynamic Island countdowns, Widgets, and offline Siri." },
+        { lead: "Restrained business ethics:", text: "Zero bank linking, zero third-party ad/analytics SDKs, free personal iCloud sync, and an optional one-time Lifetime Pro unlock." }
+      ],
+      copyAnglesBtn: "Copy Story Highlights",
+      copiedAngles: "Copied story highlights to clipboard",
+      assetsEyebrow: "DIRECT-DOWNLOAD MEDIA ASSETS",
+      assetsTitle: "High-Resolution Assets — Zero Gatekeeping",
+      assetsSub: "Click any card to download clean, unwatermarked files straight to your desk—ready for articles, video thumbnails, B-roll, and social coverage.",
+      downloadBtn: "Download",
+      groupCore: "App Icons & Flagship Key Art",
+      groupCoreSub: "PNG / WebP / 1200×630 OG Cover",
+      coreAssets: [
+        { title: "App Icon · Light Ceramic", meta: "PNG · 1024×1024 Master Icon" },
+        { title: "App Icon · Obsidian Dark", meta: "PNG · 1024×1024 Dark Variant" },
+        { title: "Kyoto Atelier Key Art", meta: "WebP · Widescreen Hero Artwork" },
+        { title: "Dusk Sanctuary Duo", meta: "WebP · Evening Atelier Artwork" },
+        { title: "Social / OG Share Card", meta: "JPG · 1200×630 Editorial Banner" }
+      ],
+      groupVideos: "Vertical 2.1 App Store Preview Videos",
+      groupVideosSub: "540×1170 · H.264 MP4 (+faststart)",
+      videoAssets: [
+        { title: "English Live Preview (EN)", desc: "Real iOS 2.1 capture showcasing work-hour math, Cooling Pods, and Kyoto companions—sized cleanly for Shorts, Reels, and TikTok.", dl: "Download preview-en.mp4" },
+        { title: "Chinese Live Preview (ZH)", desc: "Real iOS 2.1 Chinese edition capture showing RMB hourglass cards, frosted Cooling Pods, and 42 porcelain medals.", dl: "Download preview-zh.mp4" }
+      ],
+      groupArt: "Flagship Companions & Porcelain Kintsugi Medals",
+      groupArtSub: "Clean studio renders for thumbnails, overlays, and callouts",
+      artAssets: [
+        { title: "Nomi the Shiba (Haori)", meta: "Kyoto Watercolor Companion · WebP" },
+        { title: "Luna the Snow Fox (Knit)", meta: "Kyoto Watercolor Companion · WebP" },
+        { title: "Yuzu the Capybara", meta: "Kyoto Watercolor Companion · WebP" },
+        { title: "Winged Kintsugi Master", meta: "Rank 8 Porcelain Medal · WebP" },
+        { title: "Imperial Time Crown", meta: "Milestone Porcelain Relief · WebP" },
+        { title: "Molten Hourglass Medal", meta: "Celadon & Brass Core Medal · WebP" }
+      ],
+      groupScreens: "Localized 2.1 iOS Screenshots",
+      groupScreensSub: "Use the top language switcher to pull all 6 matching localized screenshots",
+      rightsEyebrow: "USAGE RIGHTS & REVIEW CODES",
+      rightsTitle: "Royalty-Free Editorial License & Creator Support",
+      rightsBoxTitle: "Royalty-Free Press & Creator Usage Rights",
+      rightsBoxBody: "Journalists, reviewers, newsletter editors, YouTubers, TikTok/Bilibili creators, and design curators are granted a royalty-free license to publish, crop, and showcase every icon, screenshot, artwork, medal, companion render, and video on this page for editorial coverage and reviews with attribution to Worthii (YU MO AI LAB). Commercial ad resale or repackaging as standalone asset packs is not permitted.",
+      reviewBoxTitle: "Request Pro Review Codes or Founder Q&A",
+      reviewBoxBody: "Working on a review, app roundup, or indie craft feature? Drop us a quick note with your publication or channel URL—we gladly provide complimentary Worthii Pro review codes, custom transparent PNG exports, and direct answers on design & SwiftUI craft.",
+      reviewBtn: "Request Review Code",
+      socialTitle: "YU MO AI LAB · Verified Official Channels"
     },
     notfound: {
       title: "Page Not Found · Worthii",
@@ -526,7 +772,7 @@ window.WORTHII_I18N = {
     htmlLang: "ko",
     brandName: "Worthii · 워디",
     brandSub: "Kyoto Ceramic · Time Atelier",
-    nav: { home: "홈", support: "지원", privacy: "개인정보" },
+    nav: { home: "홈", press: "프레스", support: "지원", privacy: "개인정보" },
     audio: {
       mutedLabel: "사운드 · 꺼짐",
       playingLabel: "바이닐 재생 중",
@@ -681,16 +927,62 @@ window.WORTHII_I18N = {
       watchNote: "Apple 생태계 로드맵: 현재 iPhone·iPad 정식 출시 완료 · macOS 데스크톱과 Apple Watch 컴패니언도 네이티브 퀄리티로 준비 중입니다.",
       sealTop: "온디바이스 우선 · 추적 제로",
       sealMain: "ZERO ADS<br />LOCAL FIRST",
-      sealSub: "NSPrivacyTracking = false<br />무료 iCloud PrivateDB"
+      sealSub: "NSPrivacyTracking = false<br />무료 iCloud PrivateDB",
+
+      preview: {
+        eyebrow: "LIVE 2.1 VIDEO PREVIEW · 실기기 영상 프리뷰",
+        title: "2.1 실제 구동 화면을 30초 만에 생생하게 확인해 보세요.",
+        lead: "과장된 목업 대신 iPhone 실기기에서 바로 녹화한 황금 모래시계, 서리 냉정 캡슐, 교토 수채화 아틀리에입니다. 언어에 맞춰 프리뷰 영상이 자동으로 전환돼요.",
+        reelZh: "Worthii 2.1 중국어 실기기 프리뷰 · 540p H.264",
+        reelEn: "Worthii 2.1 영문 실기기 프리뷰 · 540p H.264",
+        audioHint: "영상 소리를 켜면 아틀리에 바이닐 BGM이 자동으로 잠시 멈춰요",
+        highlights: [
+          { title: "3초 만에 가격을 근무시간으로", desc: "금액을 넣는 즉시 황금 모래가 흐르며 실제 근무일을 보여 주고, 시바견 모찌가 솔직한 조언을 건네요." },
+          { title: "서리 냉정 캡슐 + Dynamic Island", desc: "고민되는 결제는 12시간~14일 캡슐에 얼려 두고, 잠금 화면과 Dynamic Island에서 차분히 지켜보세요." },
+          { title: "14종 수채화 펫 & 42개 백자 금선 메달", desc: "충동을 넘길 때마다 보석과 3D 백자 메달이 모이며, 온디바이스 프라이버시와 무료 iCloud를 지원해요." }
+        ]
+      },
+
+      portfolio: {
+        eyebrow: "YU MO AI LAB · 스튜디오 포트폴리오",
+        title: "하나의 인디 공방에서 빚어낸 세 가지 네이티브 작품.",
+        sub: "소비 습관을 다독이는 교토 도자기 공방부터 1897 유화 카드 서바이벌, 지출 제로 힐링 야식 토이까지 모두 직접 그려 만들었습니다.",
+        currentBadge: "현재 보는 중",
+        visitSite: "공식 사이트",
+        appStore: "App Store",
+        pressKit: "프레스 키트",
+        watchPreview: "2.1 영상 보기",
+        items: [
+          {
+            genre: "이성 소비 · 교토 도자기 아틀리에",
+            title: "Worthii · 值得么 2.1",
+            desc: "결제 전 3초 만에 실제 근무시간을 확인하고, 서리 냉정 캡슐·14종 수채화 펫·42개 백자 금선 메달로 충동을 즐겁게 막아 줍니다."
+          },
+          {
+            genre: "유화 카드 서바이벌 · 전략 크래프트",
+            title: "Stacking Legends: Card Craft",
+            desc: "1897년 개척 시대 유화 감성으로 그려낸 카드 크래프트: 카드를 쌓아 용광로를 켜고 산악 철교를 연결해 나만의 마을을 세우세요."
+          },
+          {
+            genre: "사운드스케이프 힐링 토이 · 지출 제로",
+            title: "Takeout Odyssey · 外卖呢",
+            desc: "밤늦게 야식이 당길 때 0원으로 호화 만찬을 주문하는 디지털 토이. 빗소리, 그릇 부딪히는 ASMR과 포근한 Lo-Fi가 함께해요."
+          }
+        ]
+      }
     },
     footer: {
-      copy: "© 2026 Worthii · 值得么 · Kyoto Ceramic Studio",
+      copy: "© 2026 Worthii · 值得么 · YU MO AI LAB",
       tagline: "광고 없음 · 로컬 우선 · 무료 iCloud 동기화",
       home: "홈",
+      press: "프레스 키트",
       support: "지원",
       privacy: "개인정보 처리방침",
       eula: "Apple 표준 EULA",
-      contact: "문의하기"
+      contact: "문의하기",
+      socialLabel: "YU MO AI LAB · 공식 인증 크리에이터 채널",
+      douyinChip: "Douyin · 990588775",
+      douyinCopied: "Douyin ID 990588775 복사 완료"
     },
     privacy: {
       title: "개인정보 처리방침 · Worthii",
@@ -768,7 +1060,84 @@ window.WORTHII_I18N = {
       copyBtn: "이메일 복사 moyuziya@163.com",
       copiedMsg: "moyuziya@163.com 복사 완료!",
       deskBtn: "웹 지원 센터 열기",
-      privacyLink: "개인정보 처리방침 보기"
+      privacyLink: "개인정보 처리방침 보기",
+      socialTitle: "YU MO AI LAB · 공식 인증 채널"
+    },
+    press: {
+      title: "프레스 키트 · Worthii 2.1 미디어 & 크리에이터 자료실",
+      description: "YU MO AI LAB Worthii 2.1 공식 프레스 키트: 제품 팩트시트, 원클릭 복사 보도 소개문, 고해상도 아이콘·키아트, 5개 언어 실기기 스크린샷 및 세로 프리뷰 영상 다운로드.",
+      eyebrow: "OFFICIAL PRESS & CREATOR KIT",
+      h1: "Worthii 2.1 프레스 & 미디어 키트",
+      lead: "에디터, IT 리뷰어, 유튜버, 디자인 큐레이터를 위한 공식 자료실입니다. 검증된 제품 정보, 바로 복사하는 기사 소개문, 워터마크 없는 고해상도 아트워크와 실기기 프리뷰 영상을 한 번에 받아 가세요.",
+      copyEmailBtn: "프레스 이메일 복사 moyuziya@163.com",
+      copiedEmail: "moyuziya@163.com 복사 완료",
+      factsEyebrow: "FACT SHEET",
+      factsTitle: "제품 핵심 팩트시트",
+      facts: [
+        { label: "앱 이름", html: "<strong>Worthii</strong> · 值得么 (버전 v2.1)" },
+        { label: "개발 스튜디오", html: "<strong>YU MO AI LAB / 墨羽工作室</strong> (Zejing Ceng)" },
+        { label: "지원 플랫폼", html: "iPhone &amp; iPadOS <strong>App Store 출시 완료</strong> · macOS 및 Apple Watch 준비 중" },
+        { label: "가격 정책", html: "<strong>핵심 기능 평생 무료(광고 제로)</strong> + 선택형 Worthii Pro (월간 / 연간 / 1회 평생 소장 · Apple StoreKit 2)" },
+        { label: "지원 언어", html: "5개 언어 네이티브 로컬라이징 (한국어 / English / 日本語 / 简体中文 / 繁體中文)" },
+        { label: "프라이버시", html: "100% 로컬 우선 · 무료 Apple iCloud PrivateDB · <code>NSPrivacyTracking = false</code> · 제3자 광고/분석 SDK 없음" },
+        { label: "App Store (글로벌)", html: "<a href='https://apps.apple.com/app/apple-store/id6758259130?pt=128446670&ct=worthii_us_site_press&mt=8' target='_blank' rel='noopener noreferrer'>Worthii Global (id6758259130)</a> · <code>com.moyu.worthit</code>" },
+        { label: "App Store (중국)", html: "<a href='https://apps.apple.com/cn/app/apple-store/id6759552701?pt=128446670&ct=worthii_cn_site_press&mt=8' target='_blank' rel='noopener noreferrer'>值得么 China Edition (id6759552701)</a> · <code>com.moyu.worthit.cn</code>" },
+        { label: "보도 · 리뷰 문의", html: "<a href='mailto:moyuziya@163.com?subject=Worthii%202.1%20Press%20Inquiry'>moyuziya@163.com</a>" }
+      ],
+      pitchEyebrow: "COPY-READY STORY PITCH",
+      pitchTitle: "원클릭 복사 소개문 & 핵심 포인트",
+      pitchLabel: "요약 소개문 · ELEVATOR PITCH",
+      pitchText: "기존 가계부 앱은 이미 결제가 끝난 뒤에야 후회를 남깁니다. Worthii 2.1은 결제 버튼을 누르기 3초 전에 개입해, 어떤 가격이든 황금 모래시계로 실제 근무시간과 근무일로 바꿔 보여 줍니다. 망설여지는 소비는 12시간~14일 서리 유리 냉정 캡슐에 넣어 두고 Dynamic Island와 14종 교토 수채화 펫과 함께 차분히 지켜볼 수 있어요. 충동을 참아낼 때마다 보석 결정과 42개 백자 금선 메달이 쌓입니다. 현재 iPhone·iPad 정식 출시 중이며 핵심 기능 무료·광고 제로·온디바이스 우선(NSPrivacyTracking = false)·무료 iCloud 동기화를 제공합니다.",
+      copyPitchBtn: "소개문 복사하기",
+      copiedPitch: "소개문을 클립보드에 복사했어요",
+      anglesLabel: "기사로 다루기 좋은 4가지 포인트",
+      angles: [
+        { lead: "죄책감 없는 절제 UX:", text: "빨간 경고 대신 내 근무시간을 직관적으로 보여 주고, 안 사기로 결정할 때 수집의 기쁨을 선물합니다." },
+        { lead: "교토 수채화 & 백자 금선 공예:", text: "2.1에서 기본 시스템 아이콘을 걷어내고 14종 펫, 42 스킨, 42개 3D 백자 금선 메달, 6종 바이닐을 완성했습니다." },
+        { lead: "깊이 있는 Apple 네이티브 감각:", text: "120Hz 호흡 모션, GPU 리퀴드 샌드, CoreHaptics 도자기 음향, 서리 Dynamic Island, 위젯, 오프라인 Siri." },
+        { lead: "투명한 비즈니스와 프라이버시:", text: "계좌 연동 없음, 제3자 광고·추적 SDK 없음, 무료 개인 iCloud, 1회 결제 평생 소장 Pro 선택지 제공." }
+      ],
+      copyAnglesBtn: "4가지 포인트 복사",
+      copiedAngles: "핵심 포인트를 복사했어요",
+      assetsEyebrow: "DIRECT-DOWNLOAD MEDIA ASSETS",
+      assetsTitle: "고해상도 에셋 바로 다운로드",
+      assetsSub: "별도 로그인 없이 클릭 한 번으로 원본 파일을 내려받을 수 있습니다. 기사 삽화, 썸네일, 쇼츠 편집에 바로 활용해 보세요.",
+      downloadBtn: "원본 받기",
+      groupCore: "앱 아이콘 & 대표 키아트",
+      groupCoreSub: "PNG / WebP / 1200×630 OG 배너",
+      coreAssets: [
+        { title: "앱 아이콘 · 라이트 세라믹", meta: "PNG · 1024×1024 마스터 아이콘" },
+        { title: "앱 아이콘 · 다크 옵시디언", meta: "PNG · 1024×1024 다크 버전" },
+        { title: "교토 아틀리에 대표 키아트", meta: "WebP · 와이드 히어로 일러스트" },
+        { title: "밤의 아틀리에 듀오 아트워크", meta: "WebP · 촛불 공방 & 모래시계" },
+        { title: "소셜 / OG 공유 배너", meta: "JPG · 1200×630 표준 썸네일" }
+      ],
+      groupVideos: "Worthii 2.1 세로 실기기 프리뷰 영상",
+      groupVideosSub: "540×1170 · H.264 MP4 (+faststart)",
+      videoAssets: [
+        { title: "영문 실기기 프리뷰 (EN)", desc: "2.1 영문 인터페이스의 근무시간 환산·냉정 캡슐·아틀리에 실제 구동 영상. YouTube Shorts·Reels·TikTok에 적합합니다.", dl: "preview-en.mp4 다운로드" },
+        { title: "중국어 실기기 프리뷰 (ZH)", desc: "2.1 중문 인터페이스 실기기 녹화 영상. 42개 백자 금선 메달과 서리 캡슐을 한눈에 보여 줍니다.", dl: "preview-zh.mp4 다운로드" }
+      ],
+      groupArt: "대표 교토 수채화 펫 & 백자 금선 메달",
+      groupArtSub: "썸네일·오버레이·리뷰 카드에 바로 얹기 좋은 스튜디오 렌더",
+      artAssets: [
+        { title: "시바견 · 모찌 (하오리)", meta: "교토 수채화 캐릭터 · WebP" },
+        { title: "눈여우 · 설화 (니트)", meta: "교토 수채화 캐릭터 · WebP" },
+        { title: "카피바라 · 유자", meta: "교토 수채화 캐릭터 · WebP" },
+        { title: "날개 모래시계 마스터", meta: "8단계 3D 백자 금선 메달 · WebP" },
+        { title: "임페리얼 크라운 메달", meta: "도자기 부조 마일스톤 · WebP" },
+        { title: "황금 모래시계 메달", meta: "청자·황동 코어 메달 · WebP" }
+      ],
+      groupScreens: "5개 언어 2.1 iOS 실기기 스크린샷",
+      groupScreensSub: "상단 언어 전환 버튼에 맞춰 6장의 해당 언어 원본 스크린샷이 자동 연동됩니다",
+      rightsEyebrow: "USAGE RIGHTS & REVIEW CODES",
+      rightsTitle: "로열티 프리 보도 라이선스 & 리뷰 코드 안내",
+      rightsBoxTitle: "미디어 · 크리에이터 무료 사용 허가",
+      rightsBoxBody: "언론사, 블로그, 뉴스레터, YouTube·TikTok·Bilibili 등 모든 크리에이터가 리뷰·기사·영상 제작 및 썸네일에 본 페이지의 아이콘, 스크린샷, 키아트, 캐릭터, 메달, 프리뷰 영상을 로열티 없이 자유롭게 사용하실 수 있습니다. 출처로 Worthii (YU MO AI LAB)만 표기해 주세요.",
+      reviewBoxTitle: "Pro 리뷰 코드 & 개발자 인터뷰 요청",
+      reviewBoxBody: "심층 리뷰, 추천 앱 큐레이션 또는 인디 개발자 인터뷰를 준비 중이시라면 채널이나 매체 링크와 함께 메일을 보내 주세요. Worthii Pro 무료 리뷰 코드와 추가 투명 PNG 리소스, 개발 비하인드 답변을 빠르게 챙겨 드립니다.",
+      reviewBtn: "리뷰 코드 메일 요청",
+      socialTitle: "YU MO AI LAB · 공식 인증 채널"
     },
     notfound: {
       title: "페이지를 찾을 수 없어요 · Worthii",
@@ -785,7 +1154,7 @@ window.WORTHII_I18N = {
     htmlLang: "ja",
     brandName: "Worthii · 值得么",
     brandSub: "Kyoto Ceramic · Time Atelier",
-    nav: { home: "ホーム", support: "サポート", privacy: "プライバシー" },
+    nav: { home: "ホーム", press: "プレス", support: "サポート", privacy: "プライバシー" },
     audio: {
       mutedLabel: "BGM · オフ",
       playingLabel: "レコード再生中",
@@ -940,16 +1309,62 @@ window.WORTHII_I18N = {
       watchNote: "Apple エコシステム計画：iPhone・iPad は本日公開中。macOS ネイティブ版と Apple Watch コンパニオンも丁寧に計画を進めています。",
       sealTop: "ローカル優先 · トラッキングゼロ",
       sealMain: "ZERO ADS<br />LOCAL FIRST",
-      sealSub: "NSPrivacyTracking = false<br />無料 iCloud PrivateDB"
+      sealSub: "NSPrivacyTracking = false<br />無料 iCloud PrivateDB",
+
+      preview: {
+        eyebrow: "LIVE 2.1 VIDEO PREVIEW · 実機プレビュー動画",
+        title: "2.1の心地よい手触りを、30秒の実機映像で。",
+        lead: "イメージ図ではなく、iPhone実機で動く黄金の砂時計、霜ガラス冷却ポッド、京都水彩アトリエをそのまま収録。言語に合わせてプレビュー映像も自動で切り替わります。",
+        reelZh: "Worthii 2.1 中国語実機プレビュー · 540p H.264",
+        reelEn: "Worthii 2.1 英語実機プレビュー · 540p H.264",
+        audioHint: "音声ありで再生するとアトリエBGMは自動で一時停止します",
+        highlights: [
+          { title: "値札を3秒で労働時間へ換算", desc: "金額を入れると黄金の砂が落ち、必要な勤務日数を表示。柴犬おもちがそばで穏やかに声をかけます。" },
+          { title: "霜ガラス冷却ポッド & Dynamic Island", desc: "迷う買い物を12時間〜14日預けてひと呼吸。霜が少しずつ溶ける様子をロック画面でも見守れます。" },
+          { title: "14匹の水彩の相棒 & 42枚の白磁金継ぎ勲章", desc: "見送った衝動が宝石や白磁勲章として残ります。端末内完結・広告ゼロ・無料iCloud同期対応。" }
+        ]
+      },
+
+      portfolio: {
+        eyebrow: "YU MO AI LAB · スタジオ作品一覧",
+        title: "ひとつの小さな工房から生まれた、3つのネイティブ作品。",
+        sub: "自分の時間を守る京都セラミック工坊から、1897年油絵カードサバイバル、0円で夜食を楽しむ癒やしトイまで、すべて手描きで丁寧に仕上げています。",
+        currentBadge: "現在閲覧中",
+        visitSite: "公式サイト",
+        appStore: "App Store",
+        pressKit: "プレスキット",
+        watchPreview: "2.1 動画を見る",
+        items: [
+          {
+            genre: "マインドフル消費 · 京都セラミック工房",
+            title: "Worthii · 值得么 2.1",
+            desc: "買う前に3秒で労働時間を可視化。霜ガラス冷却ポッド、14匹の水彩の相棒、42枚の白磁金継ぎ勲章で穏やかに衝動買いを整えます。"
+          },
+          {
+            genre: "油絵カードサバイバル · 戦略クラフト",
+            title: "Stacking Legends: Card Craft",
+            desc: "1897年の開拓地を油絵タッチで描いたカードクラフト。カードを重ねて炉に火を灯し、山岳鉄道の橋をつないで拠点を育てます。"
+          },
+          {
+            genre: "癒やしの音響トイ · 0円ごちそう注文",
+            title: "Takeout Odyssey · 外卖呢",
+            desc: "夜中にごちそうが恋しいけれど財布は開きたくないときに。雨音と器のASMR、やわらかなLo-Fiとともに豪華な架空デリバリーを満喫。"
+          }
+        ]
+      }
     },
     footer: {
-      copy: "© 2026 Worthii · 值得么 · Kyoto Ceramic Studio",
+      copy: "© 2026 Worthii · 值得么 · YU MO AI LAB",
       tagline: "広告ゼロ・ローカル優先・無料 iCloud 同期",
       home: "ホーム",
+      press: "プレスキット",
       support: "サポート",
       privacy: "プライバシーポリシー",
       eula: "Apple 標準 EULA",
-      contact: "お問い合わせ"
+      contact: "お問い合わせ",
+      socialLabel: "YU MO AI LAB · 公式認証チャンネル",
+      douyinChip: "Douyin · 990588775",
+      douyinCopied: "Douyin ID 990588775 をコピーしました"
     },
     privacy: {
       title: "プライバシーポリシー · Worthii",
@@ -1027,7 +1442,84 @@ window.WORTHII_I18N = {
       copyBtn: "メールアドレスをコピー",
       copiedMsg: "moyuziya@163.com をコピーしました",
       deskBtn: "サポートデスクを開く",
-      privacyLink: "プライバシーポリシーを見る"
+      privacyLink: "プライバシーポリシーを見る",
+      socialTitle: "YU MO AI LAB · 公式クリエイターチャンネル"
+    },
+    press: {
+      title: "プレスキット · Worthii 2.1 メディア & クリエイター素材集",
+      description: "YU MO AI LAB 公式 Worthii 2.1 プレスキット：製品ファクトシート、ワンクリックコピー紹介文、高解像度アイコン・キーアート、5言語実機スクリーンショット、縦型プレビュー動画を直接ダウンロード可能。",
+      eyebrow: "OFFICIAL PRESS & CREATOR KIT",
+      h1: "Worthii 2.1 プレス・メディアキット",
+      lead: "メディア編集者、アプリレビュアー、YouTube／SNSクリエイター向けの公式素材ページです。正確な製品データ、そのまま引用できる紹介文、透かしなしの高解像度アートと実機動画をすぐに保存できます。",
+      copyEmailBtn: "プレス窓口メールをコピー moyuziya@163.com",
+      copiedEmail: "moyuziya@163.com をコピーしました",
+      factsEyebrow: "FACT SHEET",
+      factsTitle: "製品ファクトシート",
+      facts: [
+        { label: "アプリ名", html: "<strong>Worthii</strong> · 值得么（バージョン v2.1）" },
+        { label: "開発スタジオ", html: "<strong>YU MO AI LAB / 墨羽工作室</strong>（Zejing Ceng）" },
+        { label: "対応プラットフォーム", html: "iPhone &amp; iPadOS <strong>App Store 公開中</strong>・macOS／Apple Watch ネイティブ版を計画中" },
+        { label: "料金体系", html: "<strong>基本機能ずっと無料・広告ゼロ</strong>＋任意の Worthii Pro（月額／年額／買い切り永久版・Apple StoreKit 2）" },
+        { label: "対応言語", html: "5言語ネイティブ執筆（日本語 / English / 한국어 / 简体中文 / 繁體中文）" },
+        { label: "プライバシー設計", html: "100% ローカル優先・無料 Apple iCloud PrivateDB・<code>NSPrivacyTracking = false</code>・第三者広告/分析SDK不使用" },
+        { label: "App Store（グローバル）", html: "<a href='https://apps.apple.com/app/apple-store/id6758259130?pt=128446670&ct=worthii_us_site_press&mt=8' target='_blank' rel='noopener noreferrer'>Worthii Global（id6758259130）</a> · <code>com.moyu.worthit</code>" },
+        { label: "App Store（中国本土）", html: "<a href='https://apps.apple.com/cn/app/apple-store/id6759552701?pt=128446670&ct=worthii_cn_site_press&mt=8' target='_blank' rel='noopener noreferrer'>值得么 中国本土版（id6759552701）</a> · <code>com.moyu.worthit.cn</code>" },
+        { label: "取材・レビュー窓口", html: "<a href='mailto:moyuziya@163.com?subject=Worthii%202.1%20Press%20Inquiry'>moyuziya@163.com</a>" }
+      ],
+      pitchEyebrow: "COPY-READY STORY PITCH",
+      pitchTitle: "記事用イントロダクション & 注目ポイント",
+      pitchLabel: "製品サマリー · ELEVATOR PITCH",
+      pitchText: "従来の家計簿アプリは、お金を使ったあとで後悔を記録するだけでした。Worthii 2.1 は購入ボタンの3秒前にそっと寄り添い、値札を黄金の砂時計でリアルな労働時間・営業日へ換算します。迷ったら12時間〜14日の霜ガラス冷却ポッドへ預け、Dynamic Island と14匹の京都水彩の相棒と静かにひと呼吸。見送った衝動は美しい時の結晶や42枚の白磁金継ぎ勲章として積み上がります。iPhone・iPad 向けに公開中。基本機能は広告なしで無料、端末内完結（NSPrivacyTracking = false）と無料 Apple iCloud 同期を備えています。",
+      copyPitchBtn: "紹介文をコピー",
+      copiedPitch: "紹介文をクリップボードにコピーしました",
+      anglesLabel: "記事・動画で映える 4 つの視点",
+      angles: [
+        { lead: "罪悪感に頼らない行動デザイン：", text: "厳しい節約警告ではなく労働時間の可視化とコレクション体験で、「買わない選択」を前向きな満足感へ変えます。" },
+        { lead: "京都水彩と白磁金継ぎの工芸美：", text: "2.1で汎用アイコンを排し、14匹の相棒・42着・42枚の3D白磁金継ぎ勲章・6枚の癒しレコードを一貫した世界観で制作。" },
+        { lead: "徹底した Apple ネイティブ手触り：", text: "120Hz呼吸アニメ、GPU砂時計、CoreHapticsの陶器音、霜が溶けるDynamic Island、ウィジェット、オフラインSiri。" },
+        { lead: "誠実な料金とゼロトラッキング：", text: "銀行口座連携なし、広告・分析SDKゼロ、個人iCloud無料、買い切り永久版 Pro を選べる透明な設計。" }
+      ],
+      copyAnglesBtn: "4 つの視点をコピー",
+      copiedAngles: "4 つの視点をコピーしました",
+      assetsEyebrow: "DIRECT-DOWNLOAD MEDIA ASSETS",
+      assetsTitle: "高解像度メディア素材をそのまま保存",
+      assetsSub: "ログイン不要でワンクリック保存。記事の挿絵、YouTube サムネイル、ショート動画の素材としてすぐお使いいただけます。",
+      downloadBtn: "ダウンロード",
+      groupCore: "アプリアイコン & キーアート",
+      groupCoreSub: "PNG / WebP / 1200×630 OG カバー",
+      coreAssets: [
+        { title: "アプリアイコン・ライト白磁", meta: "PNG · 1024×1024 マスター" },
+        { title: "アプリアイコン・ダーク黒曜", meta: "PNG · 1024×1024 ダーク版" },
+        { title: "京都アトリエ・メインキーアート", meta: "WebP · ワイドヒーローイラスト" },
+        { title: "星夜のキャンドル工房", meta: "WebP · 夜のアトリエ＆砂時計" },
+        { title: "SNS / OG 記事見出し画像", meta: "JPG · 1200×630 標準バナー" }
+      ],
+      groupVideos: "Worthii 2.1 縦型実機プレビュー動画",
+      groupVideosSub: "540×1170 · H.264 MP4（+faststart）",
+      videoAssets: [
+        { title: "英語版 実機プレビュー（EN）", desc: "2.1 英語UIの砂時計換算・冷却ポッド・アトリエ実機映像。YouTube Shorts／Reels／TikTok の紹介に最適です。", dl: "preview-en.mp4 を保存" },
+        { title: "中国語版 実機プレビュー（ZH）", desc: "2.1 中国語UIの実機キャプチャ映像。霜ガラス冷却ポッドと42枚の金継ぎ勲章を収録しています。", dl: "preview-zh.mp4 を保存" }
+      ],
+      groupArt: "代表京都水彩の相棒 & 白磁金継ぎ勲章",
+      groupArtSub: "サムネイルやレビュー図解に使いやすいスタジオレンダー",
+      artAssets: [
+        { title: "柴犬・おもち（藍羽織）", meta: "京都水彩キャラクター · WebP" },
+        { title: "雪狐・つきみ（ニット）", meta: "京都水彩キャラクター · WebP" },
+        { title: "カピバラ・ゆず", meta: "京都水彩キャラクター · WebP" },
+        { title: "翼の砂時計・金継ぎ宗師", meta: "8段階 3D 白磁金継ぎ勲章 · WebP" },
+        { title: "光陰の王冠勲章", meta: "白磁レリーフ達成勲章 · WebP" },
+        { title: "黄金の砂時計勲章", meta: "青磁・真鍮コア勲章 · WebP" }
+      ],
+      groupScreens: "5言語対応 2.1 iOS 実機スクリーンショット",
+      groupScreensSub: "ページ上部の言語切替に連動して、日本語を含む全6枚の実機画像を直接保存できます",
+      rightsEyebrow: "USAGE RIGHTS & REVIEW CODES",
+      rightsTitle: "ロイヤリティフリー使用許諾 & レビューコード",
+      rightsBoxTitle: "報道・クリエイター向け無償利用ガイドライン",
+      rightsBoxBody: "ニュース媒体、ブログ、ニュースレター、YouTube・TikTok・Bilibili 等のクリエイターの皆様は、記事紹介・アプリレビュー・サムネイル・動画編集において本ページの全アイコン・スクリーンショット・キーアート・キャラクター・勲章・動画をロイヤリティフリーでご利用いただけます。クレジットとして「Worthii (YU MO AI LAB)」を明記してください。",
+      reviewBoxTitle: "Pro レビューコード & 開発者取材のご案内",
+      reviewBoxBody: "詳細レビューや特集企画、個人開発者インタビューをご検討の際は、媒体名またはチャンネルURLを添えてメールでお知らせください。Worthii Pro 無料レビューコード、高解像度透過PNGのご用意、制作背景のご質問に迅速に対応いたします。",
+      reviewBtn: "レビューコードを問い合わせる",
+      socialTitle: "YU MO AI LAB · 公式認証チャンネル"
     },
     notfound: {
       title: "ページが見つかりません · Worthii",
@@ -1044,7 +1536,7 @@ window.WORTHII_I18N = {
     htmlLang: "zh-Hant",
     brandName: "值得嗎 · Worthii",
     brandSub: "Kyoto Ceramic · Time Atelier",
-    nav: { home: "首頁", support: "支援", privacy: "隱私" },
+    nav: { home: "首頁", press: "媒體包", support: "支援", privacy: "隱私" },
     audio: {
       mutedLabel: "聲景 · 靜音",
       playingLabel: "黑膠播放中",
@@ -1199,16 +1691,62 @@ window.WORTHII_I18N = {
       watchNote: "Apple 生態規劃：iPhone 與 iPad 現已正式上架；macOS 原生桌面版與 Apple Watch 腕上冷靜夥伴皆在規劃排程中，堅持原生體驗。",
       sealTop: "本機優先 · 零跨 App 追蹤",
       sealMain: "ZERO ADS<br />LOCAL FIRST",
-      sealSub: "NSPrivacyTracking = false<br />免費 iCloud PrivateDB"
+      sealSub: "NSPrivacyTracking = false<br />免費 iCloud PrivateDB",
+
+      preview: {
+        eyebrow: "LIVE 2.1 VIDEO PREVIEW · 實機動態預告",
+        title: "30 秒直看 2.1 實機體驗，每一幀瓷釉細節都眼見為憑。",
+        lead: "不用靜態概念圖唬人，直接看 iPhone 上真實運行的流沙沙漏、結霜冷靜艙與京都水彩工坊。切換語系時會自動連動對應版本的實機預告。",
+        reelZh: "Worthii 2.1 中文實機預告 · 540p H.264",
+        reelEn: "Worthii 2.1 英文實機預告 · 540p H.264",
+        audioHint: "影片開啟聲音播放時，會自動暫停工坊黑膠聲景不互相干擾",
+        highlights: [
+          { title: "3 秒把標價倒進流沙沙漏", desc: "輸入金額立刻換算成真實工時與工作日，水彩柴犬糯米馬上在右上角給你一句清醒提醒。" },
+          { title: "結霜冷靜艙 + 動態島即時陪伴", desc: "拿不定的購物車一鍵封進 12 小時到 14 天冰霜倒數，鎖定畫面與動態島陪你等衝動降溫。" },
+          { title: "14 隻水彩夥伴與 42 枚白瓷金繕勳章", desc: "每次克制不買都凝結成切面寶石與窯變勳章，100% 裝置本機隱私並享免費 iCloud 同步。" }
+        ]
+      },
+
+      portfolio: {
+        eyebrow: "YU MO AI LAB · 墨羽工作室作品矩陣",
+        title: "同一座獨立工坊，三件不同心境的 Apple 原生作品。",
+        sub: "從替荷包把關的京都瓷釉工坊，到 1897 荒野油畫卡牌生存與零花費宵夜聲景玩具，每一款都堅持手繪質感打造。",
+        currentBadge: "目前瀏覽",
+        visitSite: "造訪官網",
+        appStore: "App Store",
+        pressKit: "媒體資料包",
+        watchPreview: "看 2.1 實機影片",
+        items: [
+          {
+            genre: "理性消費 · 京都瓷釉工坊",
+            title: "值得嗎 · Worthii 2.1",
+            desc: "結帳前 3 秒換算真實工時，搭配結霜冷靜艙、14 隻水彩夥伴與 42 枚白瓷金繕勳章。零廣告、免費 iCloud。"
+          },
+          {
+            genre: "油畫卡牌生存 · 策略開拓",
+            title: "堆疊傳說 · Stacking Legends",
+            desc: "1897 邊境荒野裡的手繪油畫卡牌工坊：疊牌拓荒、點燃熔爐並架起山谷鐵橋，一步步築起屬於你的聚落。"
+          },
+          {
+            genre: "療癒聲景玩具 · 0 元點滿桌宵夜",
+            title: "外賣呢 · Takeout Odyssey",
+            desc: "深夜嘴饞又不想破費？零元暢快下單滿桌豐盛大餐，伴隨細雨聲、瓷碗清響與輕柔 Lo-Fi 過足癮。"
+          }
+        ]
+      }
     },
     footer: {
-      copy: "© 2026 Worthii · 值得嗎 · Kyoto Ceramic Studio",
+      copy: "© 2026 Worthii · 值得嗎 · YU MO AI LAB",
       tagline: "零廣告 · 本機優先 · 免費 iCloud 同步",
       home: "首頁",
+      press: "媒體資料包",
       support: "使用支援",
       privacy: "隱私權政策",
       eula: "Apple 標準 EULA",
-      contact: "聯絡我們"
+      contact: "聯絡我們",
+      socialLabel: "YU MO AI LAB · 墨羽工作室官方認證頻道",
+      douyinChip: "抖音 · 990588775",
+      douyinCopied: "已複製抖音號 990588775（墨羽AI實驗室）"
     },
     privacy: {
       title: "隱私權政策 · 值得嗎 Worthii",
@@ -1286,7 +1824,84 @@ window.WORTHII_I18N = {
       copyBtn: "複製信箱 moyuziya@163.com",
       copiedMsg: "已複製 moyuziya@163.com 到剪貼簿",
       deskBtn: "前往網頁支援中心",
-      privacyLink: "查看隱私權政策"
+      privacyLink: "查看隱私權政策",
+      socialTitle: "YU MO AI LAB · 官方創作者認證頻道"
+    },
+    press: {
+      title: "媒體資料包 · Press Kit · 值得嗎 Worthii 2.1",
+      description: "值得嗎 / Worthii 2.1 官方媒體與創作者資料包：產品核驗檔案、一鍵複製報導導語、高解析度圖示與主視覺、五語系實機截圖與雙語預告影片直接下載。",
+      eyebrow: "OFFICIAL PRESS & CREATOR KIT · 媒體與創作者資料包",
+      h1: "值得嗎 · Worthii 2.1 媒體資料包",
+      lead: "專為編輯、科技評測人、YouTuber 與設計策展人整理的一站式素材庫：收錄產品核驗事實表、一鍵可複製的報導簡介、無浮水印高解析度主視覺、五語系 2.1 實機截圖與直式 App Store 預告影片。",
+      copyEmailBtn: "複製媒體聯絡信箱 moyuziya@163.com",
+      copiedEmail: "已複製信箱 moyuziya@163.com",
+      factsEyebrow: "FACT SHEET · 核驗檔案",
+      factsTitle: "產品核心事實表",
+      facts: [
+        { label: "應用程式名稱", html: "<strong>值得嗎 · Worthii</strong>（版本 v2.1）" },
+        { label: "開發工作室", html: "<strong>YU MO AI LAB / 墨羽工作室</strong>（曾澤競 / Zejing Ceng）" },
+        { label: "支援平台", html: "iPhone &amp; iPadOS <strong>現已正式上架</strong>；macOS 桌面版與 Apple Watch 夥伴規劃中" },
+        { label: "定價與模式", html: "核心功能<strong>永久免費且零廣告</strong>＋可選 Worthii Pro（月訂／年訂／一次買斷永久版，Apple StoreKit 2 結算）" },
+        { label: "支援語系", html: "5 語系原生獨立撰稿（繁體中文 / English / 日本語 / 한국어 / 簡體中文）" },
+        { label: "隱私架構", html: "100% 裝置本機優先 · 免費 Apple iCloud PrivateDB · <code>NSPrivacyTracking = false</code> · 零第三方廣告與分析 SDK" },
+        { label: "App Store（國際版）", html: "<a href='https://apps.apple.com/app/apple-store/id6758259130?pt=128446670&ct=worthii_us_site_press&mt=8' target='_blank' rel='noopener noreferrer'>Worthii Global（id6758259130）</a> · <code>com.moyu.worthit</code>" },
+        { label: "App Store（大陸版）", html: "<a href='https://apps.apple.com/cn/app/apple-store/id6759552701?pt=128446670&ct=worthii_cn_site_press&mt=8' target='_blank' rel='noopener noreferrer'>值得么 中國大陸版（id6759552701）</a> · <code>com.moyu.worthit.cn</code>" },
+        { label: "媒體與評測窗口", html: "<a href='mailto:moyuziya@163.com?subject=Worthii%202.1%20Press%20Inquiry'>moyuziya@163.com</a>" }
+      ],
+      pitchEyebrow: "COPY-READY STORY PITCH · 一鍵複製導語",
+      pitchTitle: "可直接引用的報導簡介與亮點",
+      pitchLabel: "核心簡介 · ELEVATOR PITCH",
+      pitchText: "多數記帳軟體總在刷卡結帳之後才提醒超支。值得嗎（Worthii 2.1）把理性防線提前到下單前 3 秒：把任何商品標價倒進液態流沙沙漏，立刻看清要花多少真實工時與工作日；猶豫不決就先封進 12 小時到 14 天的結霜玻璃冷靜艙，由動態島與 14 隻京都水彩夥伴替你守住時間。每次決定不買，都會凝結成切面寶石並點亮 42 枚白瓷金繕勳章。現已於 iPhone 與 iPad 正式上架，核心功能免費且零廣告，採本機優先架構（NSPrivacyTracking = false）並支援免費 Apple iCloud 同步。",
+      copyPitchBtn: "複製完整簡介",
+      copiedPitch: "已複製媒體簡介到剪貼簿",
+      anglesLabel: "4 個值得切入的報導亮點",
+      angles: [
+        { lead: "擺脫罪惡感的行為設計：", text: "用具體有感的工時換算取代責備式紅字，讓「決定跳過」化為充滿成就感的寶石與勳章收藏。" },
+        { lead: "京都水彩與白瓷金繕工藝：", text: "2.1 全面汰換罐頭圖示，實裝 14 隻手繪夥伴、42 套造型、42 枚 3D 白瓷金繕勳章與 6 輯黑膠原聲。" },
+        { lead: "細膩的 Apple 原生手感：", text: "120Hz 呼吸動效、GPU 液態流沙、CoreHaptics 瓷觸震動、結霜動態島、主畫面小工具與離線 Siri 捷徑。" },
+        { lead: "克制商業與零追蹤承諾：", text: "不綁定銀行帳戶、零廣告分析 SDK、零外部 AI 傳送、免費個人 iCloud，並提供一次買斷的永久版選項。" }
+      ],
+      copyAnglesBtn: "複製 4 項核心亮點",
+      copiedAngles: "已複製核心亮點到剪貼簿",
+      assetsEyebrow: "DIRECT-DOWNLOAD MEDIA ASSETS · 高解析度素材直下",
+      assetsTitle: "點一下直接儲存原檔，免登入免雲端硬碟",
+      assetsSub: "所有圖示、主視覺、角色器物、多語系實機截圖與雙語預告影片皆已備妥，可直接用於專文配圖、影片封面與剪輯。",
+      downloadBtn: "下載原檔",
+      groupCore: "應用程式圖示與旗艦主視覺",
+      groupCoreSub: "PNG / WebP / 1200×630 OG 橫幅",
+      coreAssets: [
+        { title: "App 圖示 · 淺色瓷釉版", meta: "PNG · 1024×1024 主圖示原檔" },
+        { title: "App 圖示 · 深色黑曜石版", meta: "PNG · 1024×1024 深色外觀" },
+        { title: "京都水彩工坊旗艦主視覺", meta: "WebP · 寬幅 Hero 器物陳列" },
+        { title: "星夜燭光雙夥伴主視覺", meta: "WebP · 夜間工坊與沙漏" },
+        { title: "社群分享 / 專欄封面橫幅", meta: "JPG · 1200×630 標準 OG 尺寸" }
+      ],
+      groupVideos: "Worthii 2.1 直式實機預告影片",
+      groupVideosSub: "540×1170 · H.264 MP4（+faststart）",
+      videoAssets: [
+        { title: "國際版英文實機預告（EN）", desc: "完整呈現 2.1 英文介面工時換算、冷靜艙與水彩工坊，適合 YouTube Shorts / Reels / TikTok 剪輯引用。", dl: "下載 preview-en.mp4" },
+        { title: "中文實機預告（ZH）", desc: "完整呈現 2.1 中文介面流沙工時主卡、結霜冷靜艙與 42 枚白瓷金繕勳章牆。", dl: "下載 preview-zh.mp4" }
+      ],
+      groupArt: "代表京都水彩夥伴與白瓷金繕勳章",
+      groupArtSub: "適合用作影片貼圖、縮圖元素與評測重點配圖",
+      artAssets: [
+        { title: "柴犬 · 糯米（羽織）", meta: "京都水彩角色原畫 · WebP" },
+        { title: "雪狐 · 棲月（針織）", meta: "京都水彩角色原畫 · WebP" },
+        { title: "水豚 · 柚子（經典）", meta: "京都水彩角色原畫 · WebP" },
+        { title: "翼時金繕宗師（8 階）", meta: "3D 白瓷金繕勳章 · WebP" },
+        { title: "光陰皇冠勳章", meta: "瓷金浮雕里程碑 · WebP" },
+        { title: "流金沙漏勳章", meta: "青瓷黃銅核心勳章 · WebP" }
+      ],
+      groupScreens: "五語系 2.1 iOS 實機螢幕截圖",
+      groupScreensSub: "切換上方語系選單即可同步取得 6 張繁體中文或其他語系實機原圖",
+      rightsEyebrow: "USAGE RIGHTS & REVIEW CODES · 授權與評測碼",
+      rightsTitle: "免版稅報導授權與創作者評測支援",
+      rightsBoxTitle: "媒體與創作者免版稅使用授權",
+      rightsBoxBody: "歡迎所有科技媒體、評測作者、電子報編輯以及 YouTube / TikTok / Bilibili / IG 創作者，在新聞報導、深度評測、影片剪輯與封面縮圖中免費使用本頁所有圖示、截圖、主視覺、角色勳章與預告影片；僅需標註「Worthii / 值得嗎（YU MO AI LAB）」，不得用於誤導性商業廣告或重打包販售。",
+      reviewBoxTitle: "索取 Pro 評測兌換碼或開發者訪談",
+      reviewBoxBody: "若您正在籌備深度評測、年度 App 精選或獨立開發專訪，歡迎來信附上您的媒體或頻道連結。我們將盡快提供 Worthii Pro 免費評測碼、客製高解析度透明 PNG 並回覆產品設計細節。",
+      reviewBtn: "來信索取評測碼",
+      socialTitle: "YU MO AI LAB · 官方創作者認證頻道"
     },
     notfound: {
       title: "找不到這個頁面 · 值得嗎 Worthii",
