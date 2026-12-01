@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Worthii · 值得么 2.1 — Interactive Gallery, 5-Lang Switcher, Opt-In Vinyl
+   Worthii · 值得么 — Interactive Gallery, 5-Lang Switcher, Opt-In Vinyl
    Audio Engine, Planned-Channel Popover, Calculator & Lightbox Controller
    ========================================================================== */
 
@@ -625,7 +625,7 @@
     img.alt = sc.title;
     if (title) title.textContent = sc.title;
     if (desc) desc.textContent = sc.desc;
-    if (counter) counter.textContent = "WORTHII 2.1 · " + (lightboxIndex + 1) + " / " + SCREEN_FILES.length;
+    if (counter) counter.textContent = "WORTHII · " + (lightboxIndex + 1) + " / " + SCREEN_FILES.length;
   }
 
   function openLightbox(idx, trigger) {
@@ -799,7 +799,7 @@
   }
 
   /* ========================================================================
-     Live 2.1 Video Preview Controller (Locale Reel Swap + BGM Auto-Pause)
+     Live iOS Video Preview Controller (Locale Reel Swap + BGM Auto-Pause)
      ======================================================================== */
 
   function bindVideoAudioGuard(video) {
@@ -1028,22 +1028,6 @@
       setText("[data-edition-id='" + idx + "']", ed.id);
       setText("[data-edition-desc='" + idx + "']", ed.desc);
     });
-
-    if (h.portfolio) {
-      setText("[data-i18n='home.portfolio.eyebrow']", h.portfolio.eyebrow);
-      setText("[data-i18n='home.portfolio.title']", h.portfolio.title);
-      setText("[data-i18n='home.portfolio.sub']", h.portfolio.sub);
-      setText("[data-i18n='home.portfolio.currentBadge']", h.portfolio.currentBadge);
-      setText("[data-i18n='home.portfolio.visitSite']", h.portfolio.visitSite);
-      setText("[data-i18n='home.portfolio.appStore']", h.portfolio.appStore);
-      setText("[data-i18n='home.portfolio.pressKit']", h.portfolio.pressKit);
-      setText("[data-i18n='home.portfolio.watchPreview']", h.portfolio.watchPreview);
-      (h.portfolio.items || []).forEach(function (item, idx) {
-        setText("[data-portfolio-genre='" + idx + "']", item.genre);
-        setText("[data-portfolio-title='" + idx + "']", item.title);
-        setText("[data-portfolio-desc='" + idx + "']", item.desc);
-      });
-    }
   }
 
   function renderPress(pack) {
@@ -1119,7 +1103,7 @@
       }
       if (dl) {
         dl.href = asset(rel);
-        dl.setAttribute("download", "worthii-21-" + currentLang + "-" + SCREEN_FILES[idx]);
+        dl.setAttribute("download", "worthii-" + currentLang + "-" + SCREEN_FILES[idx]);
       }
       setText("[data-press-screen-title='" + idx + "']", sc.title);
       setText("[data-press-screen-meta='" + idx + "']", currentLang + " · " + SCREEN_FILES[idx]);
@@ -1223,6 +1207,10 @@
     else if (PAGE === "privacy") renderPrivacy(pack);
     else if (PAGE === "support") renderSupport(pack);
     else if (PAGE === "404") render404(pack);
+
+    try {
+      window.dispatchEvent(new CustomEvent("studio-portfolio:lang", { detail: currentLang }));
+    } catch (_) {}
 
     if (persistAndSyncUrl) {
       try { localStorage.setItem(STORAGE_LANG, currentLang); } catch (_) {}

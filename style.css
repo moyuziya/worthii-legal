@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Worthii · 值得么 2.1 — Kyoto-Watercolor & Kintsugi Ceramic Gallery System
+   Worthii · 值得么 — Kyoto-Watercolor & Kintsugi Ceramic Gallery System
    ========================================================================== */
 
 :root {
@@ -112,7 +112,6 @@ body::before {
 .screens-grid > *,
 .editions-grid > *,
 .pillars-grid > *,
-.portfolio-grid > *,
 .press-spread > *,
 .press-assets-grid > *,
 .press-video-grid > *,
@@ -1477,7 +1476,7 @@ html[lang="ko"] p {
 }
 
 /* ==========================================================================
-   Localized 2.1.0-Ultra Real iOS Screenshot Showcase + Lightbox
+   Localized Real iOS Screenshot Showcase + Lightbox
    ========================================================================== */
 
 .screens-section {
@@ -2156,7 +2155,7 @@ html[lang="ko"] p {
 }
 
 /* ==========================================================================
-   Live 2.1 Video Preview Theater (#preview)
+   Live iOS Video Preview Theater (#preview)
    ========================================================================== */
 
 .preview-section {
@@ -2364,175 +2363,17 @@ html[lang="ko"] p {
 }
 
 /* ==========================================================================
-   3-Product Studio Cross-Promo Matrix (#studio-portfolio)
+   Dynamic Studio Portfolio Dual-Row Marquee (#studio-portfolio)
    ========================================================================== */
 
 .portfolio-section {
+  width: 100%;
+  overflow-x: clip;
   padding-bottom: clamp(58px, 7vw, 90px);
 }
 
-.portfolio-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
-}
-
-.portfolio-card {
-  display: flex;
-  flex-direction: column;
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  background: var(--porcelain);
-  border: 1px solid var(--line);
-  box-shadow: var(--shadow-sm);
-  transition: transform 220ms ease, box-shadow 220ms ease, border-color 180ms ease;
-}
-
-.portfolio-card:hover {
-  transform: translateY(-4px);
-  border-color: var(--line-gold);
-  box-shadow: var(--shadow-md);
-}
-
-.portfolio-card.is-current {
-  border-color: var(--line-gold);
-  box-shadow: 0 18px 44px rgba(169, 124, 49, 0.14);
-}
-
-.portfolio-banner {
-  position: relative;
-  aspect-ratio: 16 / 9;
-  overflow: hidden;
-  background: var(--obsidian);
-}
-
-.portfolio-banner img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.portfolio-card:hover .portfolio-banner img {
-  transform: scale(1.045);
-}
-
-.portfolio-current-pill {
-  position: absolute;
-  top: 12px;
-  right: 12px;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 5px 11px;
-  border-radius: 999px;
-  background: rgba(19, 26, 26, 0.84);
-  border: 1px solid rgba(227, 190, 119, 0.55);
-  color: var(--gold-bright);
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  backdrop-filter: blur(8px);
-}
-
-.portfolio-body {
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-  gap: 12px;
-  padding: 18px 18px 20px;
-}
-
-.portfolio-title-row {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.portfolio-icon {
-  width: 48px;
-  height: 48px;
-  border-radius: 12px;
-  object-fit: cover;
-  flex-shrink: 0;
-  border: 1px solid var(--line-gold);
-  box-shadow: 0 6px 16px rgba(19, 26, 26, 0.14);
-}
-
-.portfolio-heading {
-  display: grid;
-  gap: 2px;
-  min-width: 0;
-}
-
-.portfolio-genre {
-  font-size: 11px;
-  font-weight: 780;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--gold);
-}
-
-.portfolio-heading h3 {
-  margin: 0;
-  font-size: 16px;
-  font-weight: 800;
-  line-height: 1.28;
-}
-
-.portfolio-desc {
-  margin: 0;
-  color: var(--ink-soft);
-  font-size: 13.5px;
-  line-height: 1.6;
-  flex: 1;
-}
-
-.portfolio-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  padding-top: 6px;
-}
-
-.portfolio-btn {
-  min-height: 38px;
-  padding: 0 13px;
-  border-radius: 11px;
-  border: 1px solid var(--line-strong);
-  background: var(--porcelain-solid);
-  color: var(--ink);
-  font-size: 12.5px;
-  font-weight: 740;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  cursor: pointer;
-  transition: transform 150ms ease, border-color 160ms ease, background 160ms ease;
-}
-
-.portfolio-btn:hover {
-  transform: translateY(-1px);
-  border-color: var(--gold);
-  background: var(--washi-warm);
-}
-
-.portfolio-btn.primary {
-  background: linear-gradient(135deg, var(--celadon), var(--celadon-deep));
-  color: #fefcf8;
-  border-color: transparent;
-}
-
-.portfolio-btn.primary:hover {
-  background: linear-gradient(135deg, var(--celadon-bright), var(--celadon));
-}
-
-.portfolio-btn svg {
-  width: 14px;
-  height: 14px;
-  flex-shrink: 0;
+.portfolio-section .sp-title {
+  font-family: var(--font-display);
 }
 
 /* ==========================================================================
@@ -3230,10 +3071,6 @@ html[lang="ko"] p {
     grid-template-columns: 1fr;
   }
 
-  .portfolio-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
   .press-assets-grid,
   .press-screens-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -3415,7 +3252,6 @@ html[lang="ko"] p {
     width: min(264px, 100%);
   }
 
-  .portfolio-grid,
   .press-assets-grid,
   .press-screens-grid,
   .vinyl-shelf-grid,
@@ -3462,7 +3298,7 @@ html[lang="ko"] p {
     padding: 5px 10px;
   }
 
-  /* Mobile horizontal snap carousel for 2.1 localized screenshots */
+  /* Mobile horizontal snap carousel for localized screenshots */
   .screens-grid {
     display: flex;
     overflow-x: auto;
