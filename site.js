@@ -770,6 +770,22 @@
       });
     });
 
+    document.querySelectorAll("[data-copy-xhs]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-copy-xhs") || "495286617";
+        var pack = getPack();
+        var msg = (pack.footer && pack.footer.xhsCopied) || id;
+        var strip = btn.closest(".social-hub-strip");
+        var toast = strip ? strip.querySelector(".social-copy-toast") : null;
+        copyStringToClipboard(id, function () {
+          btn.classList.add("is-copied");
+          showToast(toast, msg);
+          setTimeout(function () { btn.classList.remove("is-copied"); }, 2200);
+        });
+        playStampSfx(2);
+      });
+    });
+
     document.querySelectorAll("[data-copy-pitch]").forEach(function (btn) {
       btn.addEventListener("click", function () {
         var pack = getPack();

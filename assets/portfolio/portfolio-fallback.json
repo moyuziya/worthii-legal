@@ -5,13 +5,60 @@
   "updated_at": "2026-12-02",
   "studio": {
     "id": "yumo-ai-lab",
+    "cn_name": "墨羽AI工作室",
+    "en_name": "YU MO AI LAB",
+    "motto": "Small Experiments. Real Builds.",
     "email": "moyuziya@163.com",
     "names": {
-      "zh-Hans": "墨羽工作室 · YU MO AI LAB",
-      "en": "YU MO AI LAB · Indie Studio",
-      "ko": "YU MO AI LAB · 인디 스튜디오",
-      "ja": "YU MO AI LAB · インディースタジオ",
-      "zh-Hant": "墨羽工作室 · YU MO AI LAB"
+      "zh-Hans": "墨羽AI工作室 · YU MO AI LAB",
+      "en": "YU MO AI LAB · 墨羽AI工作室",
+      "ko": "YU MO AI LAB · 모우 AI 스튜디오",
+      "ja": "YU MO AI LAB · 墨羽AIスタジオ",
+      "zh-Hant": "墨羽AI工作室 · YU MO AI LAB"
+    },
+    "brand_media": {
+      "emblem": "assets/brand/studio-ym-emblem.webp",
+      "favicon": "assets/brand/favicon.png",
+      "hero_bg": "assets/brand/studio-hero-atelier-bg.webp",
+      "gallery_bg": "assets/brand/studio-craft-gallery-bg.webp",
+      "banner_en": "assets/brand/studio-banner-platform.webp",
+      "og_card": "assets/brand/og-studio.jpg"
+    },
+    "audio_tracks": [
+      {
+        "id": "atelier-harp",
+        "work_slug": "worthii-legal",
+        "file": "assets/audio/atelier-harp.mp3"
+      },
+      {
+        "id": "midnight-rain",
+        "work_slug": "takeout-odyssey",
+        "file": "assets/audio/midnight-rain.mp3"
+      },
+      {
+        "id": "frontier-night",
+        "work_slug": "stacking-legends",
+        "file": "assets/audio/frontier-night.mp3"
+      },
+      {
+        "id": "old-oak-waltz",
+        "work_slug": "pickpocket-papa",
+        "file": "assets/audio/old-oak-waltz.m4a"
+      }
+    ],
+    "audio_sfx": {
+      "click": {
+        "file": "assets/audio/sfx-click.mp3"
+      },
+      "vinyl": {
+        "file": "assets/audio/sfx-vinyl.mp3"
+      },
+      "bell": {
+        "file": "assets/audio/sfx-bell.m4a"
+      },
+      "reveal": {
+        "file": "assets/audio/sfx-reveal.mp3"
+      }
     },
     "socials": [
       {
@@ -23,8 +70,15 @@
       {
         "id": "bilibili",
         "label": "Bilibili",
-        "handle": "墨羽AI实验室",
+        "handle": "墨羽AI工作室",
         "url": "https://space.bilibili.com/38190304"
+      },
+      {
+        "id": "xiaohongshu",
+        "label": "Xiaohongshu",
+        "name": "墨羽AI工作室",
+        "handle": "495286617",
+        "copy_only": true
       },
       {
         "id": "tiktok",

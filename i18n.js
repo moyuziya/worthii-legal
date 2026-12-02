@@ -190,7 +190,9 @@ window.WORTHII_I18N = {
       contact: "联系我们",
       socialLabel: "YU MO AI LAB · 墨羽工作室官方认证频道",
       douyinChip: "抖音 · 990588775",
-      douyinCopied: "已复制抖音号 990588775（墨羽AI实验室）"
+      douyinCopied: "已复制抖音号 990588775",
+      xhsChip: "小红书 · 495286617",
+      xhsCopied: "已复制小红书号 495286617（墨羽AI工作室）"
     },
     privacy: {
       title: "隐私政策 · 值得么 Worthii",
@@ -545,7 +547,9 @@ window.WORTHII_I18N = {
       contact: "Contact",
       socialLabel: "YU MO AI LAB · Verified Official Channels",
       douyinChip: "Douyin · 990588775",
-      douyinCopied: "Copied Douyin ID 990588775"
+      douyinCopied: "Copied Douyin ID 990588775",
+      xhsChip: "RedNote · 495286617",
+      xhsCopied: "Copied RedNote ID 495286617 (墨羽AI工作室)"
     },
     privacy: {
       title: "Privacy Policy · Worthii",
@@ -900,7 +904,9 @@ window.WORTHII_I18N = {
       contact: "문의하기",
       socialLabel: "YU MO AI LAB · 공식 인증 크리에이터 채널",
       douyinChip: "Douyin · 990588775",
-      douyinCopied: "Douyin ID 990588775 복사 완료"
+      douyinCopied: "Douyin ID 990588775 복사 완료",
+      xhsChip: "RedNote · 495286617",
+      xhsCopied: "샤오홍슈 ID 495286617 복사 완료"
     },
     privacy: {
       title: "개인정보 처리방침 · Worthii",
@@ -1255,7 +1261,9 @@ window.WORTHII_I18N = {
       contact: "お問い合わせ",
       socialLabel: "YU MO AI LAB · 公式認証チャンネル",
       douyinChip: "Douyin · 990588775",
-      douyinCopied: "Douyin ID 990588775 をコピーしました"
+      douyinCopied: "Douyin ID 990588775 をコピーしました",
+      xhsChip: "RED · 495286617",
+      xhsCopied: "RED(小紅書) ID 495286617 をコピーしました"
     },
     privacy: {
       title: "プライバシーポリシー · Worthii",
@@ -1610,7 +1618,9 @@ window.WORTHII_I18N = {
       contact: "聯絡我們",
       socialLabel: "YU MO AI LAB · 墨羽工作室官方認證頻道",
       douyinChip: "抖音 · 990588775",
-      douyinCopied: "已複製抖音號 990588775（墨羽AI實驗室）"
+      douyinCopied: "已複製抖音號 990588775",
+      xhsChip: "小紅書 · 495286617",
+      xhsCopied: "已複製小紅書號 495286617（墨羽AI工作室）"
     },
     privacy: {
       title: "隱私權政策 · 值得嗎 Worthii",
