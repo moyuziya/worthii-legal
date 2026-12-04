@@ -840,9 +840,11 @@
     var reelBadge = document.getElementById("preview-reel-label");
     if (!video || !source || !pack.home || !pack.home.preview) return;
 
+    var supported = { "zh-Hans": "zh-Hans", en: "en", ko: "ko", ja: "ja", "zh-Hant": "zh-Hant" };
+    var vloc = supported[currentLang] || "en";
     var isZh = currentLang === "zh-Hans" || currentLang === "zh-Hant";
-    var nextSrc = asset(isZh ? "/assets/video/preview-zh.mp4" : "/assets/video/preview-en.mp4");
-    var nextPoster = asset(isZh ? "/assets/video/preview-zh-poster.webp" : "/assets/video/preview-en-poster.webp");
+    var nextSrc = asset("/assets/video/preview-" + vloc + ".mp4");
+    var nextPoster = asset("/assets/video/preview-" + vloc + "-poster.webp");
 
     if (video.getAttribute("poster") !== nextPoster) {
       video.setAttribute("poster", nextPoster);
